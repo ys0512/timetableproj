@@ -63,6 +63,15 @@
     {
       "icon": "mdi-alarm-plus",
       "liveId": [
+        712
+      ],
+      "date": "11/22",
+      "message": "LEADING SHIBUYA CIRCUIT (11/28 @渋谷 アイドル) に対応しました。",
+      "message_en": "LEADING SHIBUYA CIRCUIT (11/28 IDOL) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
+      "liveId": [
         711
       ],
       "date": "11/22",
@@ -527,15 +536,6 @@
       "date": "7/23",
       "message": "HNGSONIC2026 (7/25-26 @さいたま アイドル) に対応しました。",
       "message_en": "HNGSONIC2026 (7/25-26 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        626
-      ],
-      "date": "7/22",
-      "message": "ガルデラ道場 (7/25 @新宿 アイドル) に対応しました。",
-      "message_en": "ガルデラ道場 (7/25 IDOL) is supported."
     }
   ]
 }
