@@ -63,6 +63,15 @@
     {
       "icon": "mdi-alarm-plus",
       "liveId": [
+        711
+      ],
+      "date": "11/22",
+      "message": "MOGUMOGUmusic in 五反田 (11/29 @五反田 アイドル) に対応しました。",
+      "message_en": "MOGUMOGUmusic in 五反田 (11/29 IDOL) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
+      "liveId": [
         710
       ],
       "date": "11/8",
@@ -527,15 +536,6 @@
       "date": "7/22",
       "message": "ガルデラ道場 (7/25 @新宿 アイドル) に対応しました。",
       "message_en": "ガルデラ道場 (7/25 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        623
-      ],
-      "date": "7/16",
-      "message": "RAD JAM大作戦 (7/18 @名古屋 アイドル) に対応しました。",
-      "message_en": "RAD JAM大作戦 (7/18 IDOL) is supported."
     }
   ]
 }
