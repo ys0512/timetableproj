@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 713,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -1209,7 +1209,7 @@
       "stageId": 0,
       "stageName": "ベルサール秋葉原",
       "stageNameShort": "ベルサール秋葉原",
-      "colorName": "stage-pink",
+      "colorName": "stage-red",
       "stageOrder": 0,
       "type": "ライブ"
     },
@@ -1217,7 +1217,7 @@
       "stageId": 1,
       "stageName": "秋葉原コンベンションホールA",
       "stageNameShort": "秋葉原コンベンションホールA",
-      "colorName": "stage-pink",
+      "colorName": "stage-blue",
       "stageOrder": 1,
       "type": "ライブ"
     },
@@ -1225,7 +1225,7 @@
       "stageId": 2,
       "stageName": "秋葉原コンベンションホールB",
       "stageNameShort": "秋葉原コンベンションホールB",
-      "colorName": "stage-pink",
+      "colorName": "stage-green",
       "stageOrder": 2,
       "type": "ライブ"
     },
@@ -1233,7 +1233,7 @@
       "stageId": 3,
       "stageName": "パームス秋葉原",
       "stageNameShort": "パームス秋葉原",
-      "colorName": "stage-pink",
+      "colorName": "stage-orange",
       "stageOrder": 3,
       "type": "ライブ"
     },
@@ -1241,7 +1241,7 @@
       "stageId": 4,
       "stageName": "AOHARIUM TOKYO",
       "stageNameShort": "AOHARIUM TOKYO",
-      "colorName": "stage-pink",
+      "colorName": "stage-purple",
       "stageOrder": 4,
       "type": "ライブ"
     },
@@ -1249,7 +1249,7 @@
       "stageId": 5,
       "stageName": "AKIBAカルチャーズ劇場",
       "stageNameShort": "AKIBAカルチャーズ劇場",
-      "colorName": "stage-pink",
+      "colorName": "stage-teal",
       "stageOrder": 5,
       "type": "ライブ"
     }
