@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 712,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -281,64 +281,64 @@
     },
     {
       "stageId": 2,
-      "stageName": "特典会A(WWW X)",
-      "stageNameShort": "A(WWW X)",
+      "stageName": "特典会A(SHIBUYA WWWX 2F)",
+      "stageNameShort": "A(WWWX2F)",
       "colorName": "stage-grey",
       "stageOrder": 2,
       "type": "特典会"
     },
     {
       "stageId": 3,
-      "stageName": "特典会A(CAMELOT)",
-      "stageNameShort": "A(CAMELOT)",
+      "stageName": "特典会A(アットビジネスセンターサテライト渋谷宇田川502)",
+      "stageNameShort": "A(502)",
       "colorName": "stage-grey",
       "stageOrder": 6,
       "type": "特典会"
     },
     {
       "stageId": 4,
-      "stageName": "特典会B(WWW X)",
-      "stageNameShort": "B(WWW X)",
+      "stageName": "特典会B(アットビジネスセンター渋谷宇田川405)",
+      "stageNameShort": "B(405)",
       "colorName": "stage-grey",
       "stageOrder": 3,
       "type": "特典会"
     },
     {
       "stageId": 5,
-      "stageName": "特典会B(CAMELOT)",
-      "stageNameShort": "B(CAMELOT)",
+      "stageName": "特典会B(アットビジネスセンターサテライト渋谷宇田川502)",
+      "stageNameShort": "B(502)",
       "colorName": "stage-grey",
       "stageOrder": 7,
       "type": "特典会"
     },
     {
       "stageId": 6,
-      "stageName": "特典会C(CAMELOT)",
-      "stageNameShort": "C(CAMELOT)",
+      "stageName": "特典会C(アットビジネスセンターサテライト渋谷宇田川502)",
+      "stageNameShort": "C(502)",
       "colorName": "stage-grey",
       "stageOrder": 8,
       "type": "特典会"
     },
     {
       "stageId": 7,
-      "stageName": "特典会C(WWW X)",
-      "stageNameShort": "C(WWW X)",
+      "stageName": "特典会C(アットビジネスセンター渋谷宇田川405)",
+      "stageNameShort": "C(405)",
       "colorName": "stage-grey",
       "stageOrder": 4,
       "type": "特典会"
     },
     {
       "stageId": 8,
-      "stageName": "特典会D(CAMELOT)",
-      "stageNameShort": "D(CAMELOT)",
+      "stageName": "特典会D(アットビジネスセンターサテライト渋谷宇田川502)",
+      "stageNameShort": "D(502)",
       "colorName": "stage-grey",
       "stageOrder": 9,
       "type": "特典会"
     },
     {
       "stageId": 9,
-      "stageName": "特典会D(WWW X)",
-      "stageNameShort": "D(WWW X)",
+      "stageName": "特典会D(アットビジネスセンター渋谷宇田川405)",
+      "stageNameShort": "D(405)",
       "colorName": "stage-grey",
       "stageOrder": 5,
       "type": "特典会"
