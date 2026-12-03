@@ -1,0 +1,1074 @@
+﻿{
+  "liveId": 717,
+  "jsonVersion": 1,
+  "notificationVersion": "1",
+  "notification": "",
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
+  "openTime": "14",
+  "closeTime": "24",
+  "artList": [
+    {
+      "artId": 0,
+      "name": "Milkiss",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 1,
+      "name": "Nox:0ff",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 2,
+      "name": "Dream:0n",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 3,
+      "name": "Kakigori Project",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 4,
+      "name": "Sora! Sora!",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 5,
+      "name": "Yami Yami",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 6,
+      "name": "IKINARI TELL ME",
+      "groupId": 549,
+      "aliasId": 617
+    },
+    {
+      "artId": 7,
+      "name": "Stellagrima",
+      "groupId": 3176,
+      "aliasId": 3541
+    },
+    {
+      "artId": 8,
+      "name": "中井優月",
+      "groupId": 136325,
+      "aliasId": 163567
+    },
+    {
+      "artId": 9,
+      "name": "HAPPY CREATORS",
+      "groupId": 493,
+      "aliasId": 554
+    },
+    {
+      "artId": 10,
+      "name": "THE+BETH",
+      "groupId": 1210,
+      "aliasId": 1375
+    },
+    {
+      "artId": 11,
+      "name": "Rons week",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 12,
+      "name": "Groove Sauce",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 13,
+      "name": "てのひらえる",
+      "groupId": 4433,
+      "aliasId": 4776
+    },
+    {
+      "artId": 14,
+      "name": "DENSHI220",
+      "groupId": 3172,
+      "aliasId": 3537
+    },
+    {
+      "artId": 15,
+      "name": "AI♡RARA",
+      "groupId": 87,
+      "aliasId": 92
+    },
+    {
+      "artId": 16,
+      "name": "SUMOMO",
+      "groupId": 3154,
+      "aliasId": 3519
+    },
+    {
+      "artId": 17,
+      "name": "吉橋亜理砂",
+      "groupId": 121852,
+      "aliasId": 146987
+    },
+    {
+      "artId": 18,
+      "name": "唯美人形",
+      "groupId": 2459,
+      "aliasId": 2829
+    },
+    {
+      "artId": 19,
+      "name": "アイドルカレッジ",
+      "groupId": 1953,
+      "aliasId": 2244
+    },
+    {
+      "artId": 20,
+      "name": "FES☆TIVE",
+      "groupId": 411,
+      "aliasId": 459
+    },
+    {
+      "artId": 21,
+      "name": "Euphonie☆",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 22,
+      "name": "Task have Fun",
+      "groupId": 1224,
+      "aliasId": 1392
+    },
+    {
+      "artId": 23,
+      "name": "アーバンギャルド（TECHNOPOP SET）",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 24,
+      "name": "Mikoshi Procession by 100 Idol Singers",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 25,
+      "name": "愛Ris",
+      "groupId": 146474,
+      "aliasId": 176699
+    },
+    {
+      "artId": 26,
+      "name": "5%BERMUDA",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 27,
+      "name": "READY TO KISS",
+      "groupId": 1010,
+      "aliasId": 1143
+    },
+    {
+      "artId": 28,
+      "name": "dela",
+      "groupId": 1395,
+      "aliasId": 1582
+    },
+    {
+      "artId": 29,
+      "name": "SANSEI '26",
+      "groupId": 144166,
+      "aliasId": 173843
+    },
+    {
+      "artId": 30,
+      "name": "ようなぴ",
+      "groupId": 108292,
+      "aliasId": 129639
+    },
+    {
+      "artId": 31,
+      "name": "ハニースパイスRe.",
+      "groupId": 2210,
+      "aliasId": 2544
+    },
+    {
+      "artId": 32,
+      "name": "SAY-LA",
+      "groupId": 1088,
+      "aliasId": 1235
+    },
+    {
+      "artId": 33,
+      "name": "Lucky Draw by Mitsubishi Electric",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 34,
+      "name": "Lucky Draw by AirAsia",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 35,
+      "name": "Risky Melody",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 36,
+      "name": "EDM DJ Set",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 37,
+      "name": "Bowkylion",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 38,
+      "name": "URBOYTJ",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 39,
+      "name": "Nox:Off",
+      "groupId": null,
+      "aliasId": null
+    },
+    {
+      "artId": 40,
+      "name": "miko",
+      "groupId": 3474,
+      "aliasId": 3835
+    },
+    {
+      "artId": 41,
+      "name": "山口沙也加",
+      "groupId": null,
+      "aliasId": null
+    }
+  ],
+  "stageList": [
+    {
+      "stageId": 0,
+      "stageName": "2nd stage",
+      "stageNameShort": "2nd stage",
+      "colorName": "stage-blue",
+      "stageOrder": 1,
+      "type": "ライブ"
+    },
+    {
+      "stageId": 1,
+      "stageName": "MAIN stage",
+      "stageNameShort": "MAIN stage",
+      "colorName": "stage-red",
+      "stageOrder": 0,
+      "type": "ライブ"
+    },
+    {
+      "stageId": 2,
+      "stageName": "特典会A",
+      "stageNameShort": "特典会A",
+      "colorName": "stage-grey",
+      "stageOrder": 2,
+      "type": "特典会"
+    },
+    {
+      "stageId": 3,
+      "stageName": "特典会B",
+      "stageNameShort": "特典会B",
+      "colorName": "stage-grey",
+      "stageOrder": 3,
+      "type": "特典会"
+    },
+    {
+      "stageId": 4,
+      "stageName": "特典会C",
+      "stageNameShort": "特典会C",
+      "colorName": "stage-grey",
+      "stageOrder": 4,
+      "type": "特典会"
+    },
+    {
+      "stageId": 5,
+      "stageName": "特典会D",
+      "stageNameShort": "特典会D",
+      "colorName": "stage-grey",
+      "stageOrder": 5,
+      "type": "特典会"
+    },
+    {
+      "stageId": 6,
+      "stageName": "特典会E",
+      "stageNameShort": "特典会E",
+      "colorName": "stage-grey",
+      "stageOrder": 6,
+      "type": "特典会"
+    }
+  ],
+  "turnList": [
+    {
+      "turnId": 0,
+      "startTime": "15:00",
+      "min": 15,
+      "artId": 0,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 1,
+      "startTime": "15:15",
+      "min": 15,
+      "artId": 1,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 2,
+      "startTime": "15:30",
+      "min": 15,
+      "artId": 2,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 3,
+      "startTime": "15:45",
+      "min": 15,
+      "artId": 3,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 4,
+      "startTime": "16:00",
+      "min": 15,
+      "artId": 4,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 5,
+      "startTime": "16:15",
+      "min": 15,
+      "artId": 5,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 6,
+      "startTime": "16:35",
+      "min": 15,
+      "artId": 6,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 7,
+      "startTime": "16:50",
+      "min": 15,
+      "artId": 7,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 8,
+      "startTime": "17:05",
+      "min": 20,
+      "artId": 8,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        8
+      ],
+      "title": "Yutsuki Nakai"
+    },
+    {
+      "turnId": 9,
+      "startTime": "17:25",
+      "min": 20,
+      "artId": 9,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 10,
+      "startTime": "17:45",
+      "min": 20,
+      "artId": 10,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 11,
+      "startTime": "18:05",
+      "min": 20,
+      "artId": 11,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 12,
+      "startTime": "18:25",
+      "min": 30,
+      "artId": 12,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 13,
+      "startTime": "19:00",
+      "min": 20,
+      "artId": 13,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        13
+      ],
+      "title": "TENOHIRA EL"
+    },
+    {
+      "turnId": 14,
+      "startTime": "19:20",
+      "min": 20,
+      "artId": 14,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 15,
+      "startTime": "19:40",
+      "min": 20,
+      "artId": 15,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 16,
+      "startTime": "20:00",
+      "min": 15,
+      "artId": 16,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 17,
+      "startTime": "20:15",
+      "min": 20,
+      "artId": 17,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        17
+      ],
+      "title": "Yoshihashi Arisa"
+    },
+    {
+      "turnId": 18,
+      "startTime": "20:35",
+      "min": 20,
+      "artId": 18,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        18
+      ],
+      "title": "Yubiningyou"
+    },
+    {
+      "turnId": 19,
+      "startTime": "20:55",
+      "min": 20,
+      "artId": 19,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        19
+      ],
+      "title": "IDOL COLLEGE"
+    },
+    {
+      "turnId": 20,
+      "startTime": "21:15",
+      "min": 20,
+      "artId": 20,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        20
+      ],
+      "title": "FES☆TIVE Thailand SP Unit",
+      "isCombineArrTitle": false
+    },
+    {
+      "turnId": 21,
+      "startTime": "21:35",
+      "min": 15,
+      "artId": 21,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 22,
+      "startTime": "21:50",
+      "min": 20,
+      "artId": 22,
+      "stageId": 0,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 23,
+      "startTime": "22:10",
+      "min": 20,
+      "artId": 23,
+      "stageId": 0,
+      "type": "ライブ",
+      "collabArtList": [
+        23
+      ],
+      "title": "Urbangarde"
+    },
+    {
+      "turnId": 24,
+      "startTime": "15:10",
+      "min": 60,
+      "artId": 24,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 25,
+      "startTime": "16:10",
+      "min": 15,
+      "artId": 25,
+      "stageId": 1,
+      "type": "ライブ",
+      "collabArtList": [
+        25
+      ],
+      "title": "AiRiS"
+    },
+    {
+      "turnId": 26,
+      "startTime": "16:25",
+      "min": 15,
+      "artId": 26,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 27,
+      "startTime": "16:40",
+      "min": 15,
+      "artId": 14,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 28,
+      "startTime": "16:55",
+      "min": 20,
+      "artId": 27,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 29,
+      "startTime": "17:15",
+      "min": 20,
+      "artId": 15,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 30,
+      "startTime": "17:35",
+      "min": 20,
+      "artId": 28,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 31,
+      "startTime": "17:55",
+      "min": 15,
+      "artId": 29,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 32,
+      "startTime": "18:10",
+      "min": 15,
+      "artId": 30,
+      "stageId": 1,
+      "type": "ライブ",
+      "collabArtList": [
+        30
+      ],
+      "title": "Younapi"
+    },
+    {
+      "turnId": 33,
+      "startTime": "18:25",
+      "min": 15,
+      "artId": 21,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 34,
+      "startTime": "18:40",
+      "min": 20,
+      "artId": 31,
+      "stageId": 1,
+      "type": "ライブ",
+      "collabArtList": [
+        31
+      ],
+      "title": "Honey Spice Re."
+    },
+    {
+      "turnId": 35,
+      "startTime": "19:00",
+      "min": 20,
+      "artId": 32,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 36,
+      "startTime": "19:20",
+      "min": 5,
+      "artId": 33,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 37,
+      "startTime": "19:25",
+      "min": 5,
+      "artId": 34,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 38,
+      "startTime": "19:35",
+      "min": 20,
+      "artId": 35,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 39,
+      "startTime": "19:55",
+      "min": 20,
+      "artId": 23,
+      "stageId": 1,
+      "type": "ライブ",
+      "collabArtList": [
+        23
+      ],
+      "title": "Urbangarde"
+    },
+    {
+      "turnId": 40,
+      "startTime": "20:15",
+      "min": 15,
+      "artId": 36,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 41,
+      "startTime": "20:30",
+      "min": 45,
+      "artId": 37,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 42,
+      "startTime": "21:15",
+      "min": 15,
+      "artId": 36,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 43,
+      "startTime": "21:30",
+      "min": 60,
+      "artId": 38,
+      "stageId": 1,
+      "type": "ライブ"
+    },
+    {
+      "turnId": 44,
+      "startTime": "15:30",
+      "min": 60,
+      "artId": 0,
+      "stageId": 2,
+      "type": "特典会"
+    },
+    {
+      "turnId": 45,
+      "startTime": "16:30",
+      "min": 60,
+      "artId": 25,
+      "stageId": 2,
+      "type": "特典会",
+      "collabArtList": [
+        25
+      ],
+      "title": "AiRiS"
+    },
+    {
+      "turnId": 46,
+      "startTime": "17:30",
+      "min": 60,
+      "artId": 27,
+      "stageId": 2,
+      "type": "特典会"
+    },
+    {
+      "turnId": 47,
+      "startTime": "18:30",
+      "min": 60,
+      "artId": 15,
+      "stageId": 2,
+      "type": "特典会"
+    },
+    {
+      "turnId": 48,
+      "startTime": "19:30",
+      "min": 55,
+      "artId": 21,
+      "stageId": 2,
+      "type": "特典会"
+    },
+    {
+      "turnId": 49,
+      "startTime": "20:25",
+      "min": 65,
+      "artId": 35,
+      "stageId": 2,
+      "type": "特典会"
+    },
+    {
+      "turnId": 50,
+      "startTime": "21:30",
+      "min": 55,
+      "artId": 18,
+      "stageId": 2,
+      "type": "特典会",
+      "collabArtList": [
+        18
+      ],
+      "title": "Yubiningyou"
+    },
+    {
+      "turnId": 51,
+      "startTime": "15:30",
+      "min": 60,
+      "artId": 39,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 52,
+      "startTime": "16:30",
+      "min": 60,
+      "artId": 5,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 53,
+      "startTime": "17:30",
+      "min": 60,
+      "artId": 7,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 54,
+      "startTime": "18:30",
+      "min": 55,
+      "artId": 11,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 55,
+      "startTime": "19:25",
+      "min": 65,
+      "artId": 32,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 56,
+      "startTime": "20:30",
+      "min": 60,
+      "artId": 23,
+      "stageId": 3,
+      "type": "特典会",
+      "collabArtList": [
+        23
+      ],
+      "title": "Urbangarde"
+    },
+    {
+      "turnId": 57,
+      "startTime": "21:30",
+      "min": 60,
+      "artId": 16,
+      "stageId": 3,
+      "type": "特典会"
+    },
+    {
+      "turnId": 58,
+      "startTime": "16:05",
+      "min": 55,
+      "artId": 2,
+      "stageId": 4,
+      "type": "特典会"
+    },
+    {
+      "turnId": 59,
+      "startTime": "17:00",
+      "min": 60,
+      "artId": 26,
+      "stageId": 4,
+      "type": "特典会"
+    },
+    {
+      "turnId": 60,
+      "startTime": "18:00",
+      "min": 60,
+      "artId": 8,
+      "stageId": 4,
+      "type": "特典会",
+      "collabArtList": [
+        8
+      ],
+      "title": "Yutsuki Nakai"
+    },
+    {
+      "turnId": 61,
+      "startTime": "19:00",
+      "min": 60,
+      "artId": 9,
+      "stageId": 4,
+      "type": "特典会"
+    },
+    {
+      "turnId": 62,
+      "startTime": "20:00",
+      "min": 60,
+      "artId": 22,
+      "stageId": 4,
+      "type": "特典会"
+    },
+    {
+      "turnId": 63,
+      "startTime": "21:00",
+      "min": 60,
+      "artId": 17,
+      "stageId": 4,
+      "type": "特典会",
+      "collabArtList": [
+        17,
+        29
+      ]
+    },
+    {
+      "turnId": 64,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 65,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 66,
+      "startTime": "15:30",
+      "min": 60,
+      "artId": 40,
+      "stageId": 5,
+      "type": "特典会",
+      "collabArtList": [
+        40,
+        41
+      ]
+    },
+    {
+      "turnId": 67,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 68,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 69,
+      "startTime": "16:30",
+      "min": 60,
+      "artId": 4,
+      "stageId": 5,
+      "type": "特典会"
+    },
+    {
+      "turnId": 70,
+      "startTime": "17:30",
+      "min": 55,
+      "artId": 14,
+      "stageId": 5,
+      "type": "特典会"
+    },
+    {
+      "turnId": 71,
+      "startTime": "18:25",
+      "min": 65,
+      "artId": 28,
+      "stageId": 5,
+      "type": "特典会"
+    },
+    {
+      "turnId": 72,
+      "startTime": "19:30",
+      "min": 55,
+      "artId": 31,
+      "stageId": 5,
+      "type": "特典会",
+      "collabArtList": [
+        31
+      ],
+      "title": "Honeyspice Re."
+    },
+    {
+      "turnId": 73,
+      "startTime": "20:25",
+      "min": 65,
+      "artId": 15,
+      "stageId": 5,
+      "type": "特典会"
+    },
+    {
+      "turnId": 74,
+      "startTime": "21:30",
+      "min": 55,
+      "artId": 19,
+      "stageId": 5,
+      "type": "特典会",
+      "collabArtList": [
+        19
+      ],
+      "title": "Idol College"
+    },
+    {
+      "turnId": 75,
+      "startTime": "16:30",
+      "min": 60,
+      "artId": 3,
+      "stageId": 6,
+      "type": "特典会"
+    },
+    {
+      "turnId": 76,
+      "startTime": "17:30",
+      "min": 60,
+      "artId": 6,
+      "stageId": 6,
+      "type": "特典会"
+    },
+    {
+      "turnId": 77,
+      "startTime": "18:30",
+      "min": 55,
+      "artId": 10,
+      "stageId": 6,
+      "type": "特典会"
+    },
+    {
+      "turnId": 78,
+      "startTime": "19:25",
+      "min": 65,
+      "artId": 30,
+      "stageId": 6,
+      "type": "特典会",
+      "collabArtList": [
+        30,
+        13
+      ]
+    },
+    {
+      "turnId": 79,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 80,
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
+    },
+    {
+      "turnId": 81,
+      "startTime": "20:30",
+      "min": 60,
+      "artId": 14,
+      "stageId": 6,
+      "type": "特典会"
+    },
+    {
+      "turnId": 82,
+      "startTime": "21:30",
+      "min": 60,
+      "artId": 20,
+      "stageId": 6,
+      "type": "特典会",
+      "collabArtList": [
+        20
+      ],
+      "title": "FES☆TIVE Thailand SP Unit"
+    }
+  ]
+}
