@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 704,
-  "jsonVersion": 3,
+  "jsonVersion": 4,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -72,8 +72,8 @@
     {
       "artId": 10,
       "name": "ama9選抜キャスト",
-      "groupId": 144454,
-      "aliasId": 174131
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 11,
@@ -155,27 +155,27 @@
     },
     {
       "artId": 24,
-      "name": "シャルロット",
-      "groupId": 2106,
-      "aliasId": 2417
-    },
-    {
-      "artId": 25,
-      "name": "MiX BeRRY",
-      "groupId": 798,
-      "aliasId": 905
-    },
-    {
-      "artId": 26,
       "name": "OBP",
       "groupId": 891,
       "aliasId": 1014
     },
     {
-      "artId": 27,
+      "artId": 25,
       "name": "I'mew（あいみゅう）",
       "groupId": 570,
       "aliasId": 3266
+    },
+    {
+      "artId": 26,
+      "name": "シャルロット",
+      "groupId": 2106,
+      "aliasId": 2417
+    },
+    {
+      "artId": 27,
+      "name": "MiX BeRRY",
+      "groupId": 798,
+      "aliasId": 905
     }
   ],
   "stageList": [
@@ -785,7 +785,7 @@
       "turnId": 63,
       "startTime": "13:15",
       "min": 15,
-      "artId": 26,
+      "artId": 24,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -817,7 +817,7 @@
       "turnId": 67,
       "startTime": "13:45",
       "min": 60,
-      "artId": 26,
+      "artId": 24,
       "stageId": 4,
       "type": "特典会"
     },
@@ -905,7 +905,7 @@
       "turnId": 78,
       "startTime": "15:20",
       "min": 15,
-      "artId": 27,
+      "artId": 25,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -945,7 +945,7 @@
       "turnId": 83,
       "startTime": "15:55",
       "min": 60,
-      "artId": 27,
+      "artId": 25,
       "stageId": 4,
       "type": "特典会"
     },
@@ -985,7 +985,7 @@
       "turnId": 88,
       "startTime": "16:45",
       "min": 15,
-      "artId": 24,
+      "artId": 26,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1001,7 +1001,7 @@
       "turnId": 90,
       "startTime": "17:00",
       "min": 15,
-      "artId": 25,
+      "artId": 27,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1025,7 +1025,7 @@
       "turnId": 93,
       "startTime": "17:15",
       "min": 60,
-      "artId": 24,
+      "artId": 26,
       "stageId": 6,
       "type": "特典会"
     },
@@ -1041,7 +1041,7 @@
       "turnId": 95,
       "startTime": "17:50",
       "min": 60,
-      "artId": 25,
+      "artId": 27,
       "stageId": 8,
       "type": "特典会"
     },
@@ -1065,7 +1065,7 @@
       "turnId": 98,
       "startTime": "19:45",
       "min": 20,
-      "artId": 24,
+      "artId": 26,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1073,7 +1073,7 @@
       "turnId": 99,
       "startTime": "20:05",
       "min": 20,
-      "artId": 25,
+      "artId": 27,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1081,7 +1081,7 @@
       "turnId": 100,
       "startTime": "20:25",
       "min": 20,
-      "artId": 26,
+      "artId": 24,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1089,13 +1089,13 @@
       "turnId": 101,
       "startTime": "20:50",
       "min": 60,
-      "artId": 24,
+      "artId": 26,
       "stageId": 11,
       "type": "特典会",
       "collabArtList": [
-        24,
-        25,
-        26
+        26,
+        27,
+        24
       ]
     }
   ]
