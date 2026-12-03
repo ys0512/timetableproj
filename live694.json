@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 694,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -204,8 +204,8 @@
     {
       "artId": 32,
       "name": "IQプロジェクト研究生",
-      "groupId": 3456,
-      "aliasId": 3817
+      "groupId": 557,
+      "aliasId": null
     },
     {
       "artId": 33,
