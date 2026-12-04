@@ -1,8 +1,8 @@
 ﻿{
   "liveId": 717,
-  "jsonVersion": 2,
-  "notificationVersion": "1",
-  "notification": "",
+  "jsonVersion": 3,
+  "notificationVersion": "2",
+  "notification": "アイドル名称を一部英語と日本語で併記している関係で、タイテの長押しでは全ステージの一覧が表示されない場合があります。\n左下メニューの「検索」からアイドル名で探すと、全ステージを確認できます。\nご不便をおかけし、申し訳ありません。",
   "setListButton": {
     "url": "https://idol-schedule.com/setlist/events/"
   },
