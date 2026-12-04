@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 718,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -749,15 +749,11 @@
     },
     {
       "turnId": 45,
-      "startTime": "18:00",
-      "min": 60,
-      "artId": 43,
-      "stageId": 2,
-      "type": "特典会",
-      "collabArtList": [
-        43,
-        44
-      ]
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 46,
@@ -978,6 +974,18 @@
         35
       ],
       "title": "Yoshihashi Arisa"
+    },
+    {
+      "turnId": 69,
+      "startTime": "18:00",
+      "min": 60,
+      "artId": 43,
+      "stageId": 2,
+      "type": "特典会",
+      "collabArtList": [
+        43,
+        44
+      ]
     }
   ]
 }

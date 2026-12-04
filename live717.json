@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 717,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -888,15 +888,11 @@
     },
     {
       "turnId": 63,
-      "startTime": "21:00",
-      "min": 60,
-      "artId": 17,
-      "stageId": 4,
-      "type": "特典会",
-      "collabArtList": [
-        17,
-        29
-      ]
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 64,
@@ -916,15 +912,11 @@
     },
     {
       "turnId": 66,
-      "startTime": "15:30",
-      "min": 60,
-      "artId": 40,
-      "stageId": 5,
-      "type": "特典会",
-      "collabArtList": [
-        40,
-        41
-      ]
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 67,
@@ -1024,15 +1016,11 @@
     },
     {
       "turnId": 78,
-      "startTime": "19:25",
-      "min": 65,
-      "artId": 30,
-      "stageId": 6,
-      "type": "特典会",
-      "collabArtList": [
-        30,
-        13
-      ]
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 79,
@@ -1069,6 +1057,44 @@
         20
       ],
       "title": "FES☆TIVE Thailand SP Unit"
+    },
+    {
+      "turnId": 83,
+      "startTime": "21:00",
+      "min": 60,
+      "artId": 17,
+      "stageId": 4,
+      "type": "特典会",
+      "collabArtList": [
+        17,
+        29
+      ],
+      "title": "Yoshihashi Arisa"
+    },
+    {
+      "turnId": 84,
+      "startTime": "15:30",
+      "min": 60,
+      "artId": 40,
+      "stageId": 5,
+      "type": "特典会",
+      "collabArtList": [
+        40,
+        41
+      ]
+    },
+    {
+      "turnId": 85,
+      "startTime": "19:25",
+      "min": 65,
+      "artId": 30,
+      "stageId": 6,
+      "type": "特典会",
+      "collabArtList": [
+        30,
+        13
+      ],
+      "title": "Younapi"
     }
   ]
 }

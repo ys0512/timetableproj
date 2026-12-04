@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 716,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
@@ -388,8 +388,7 @@
       "min": 35,
       "artId": 11,
       "stageId": 0,
-      "type": "ライブ",
-      "title": "Opening Ceremony"
+      "type": "ライブ"
     },
     {
       "turnId": 11,
@@ -618,15 +617,11 @@
     },
     {
       "turnId": 35,
-      "startTime": "18:00",
-      "min": 60,
-      "artId": 34,
-      "stageId": 2,
-      "type": "特典会",
-      "collabArtList": [
-        34,
-        35
-      ]
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 36,
@@ -814,23 +809,19 @@
     },
     {
       "turnId": 56,
-      "startTime": "17:30",
-      "min": 60,
-      "artId": 6,
-      "stageId": 6,
-      "type": "特典会",
-      "collabArtList": [
-        6
-      ],
-      "title": "Izuta Rina"
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 57,
-      "startTime": "17:30",
-      "min": 60,
-      "artId": 7,
-      "stageId": 6,
-      "type": "特典会"
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 58,
@@ -855,6 +846,31 @@
       "artId": 27,
       "stageId": 6,
       "type": "特典会"
+    },
+    {
+      "turnId": 61,
+      "startTime": "18:00",
+      "min": 60,
+      "artId": 34,
+      "stageId": 2,
+      "type": "特典会",
+      "collabArtList": [
+        34,
+        35
+      ]
+    },
+    {
+      "turnId": 62,
+      "startTime": "17:30",
+      "min": 60,
+      "artId": 6,
+      "stageId": 6,
+      "type": "特典会",
+      "collabArtList": [
+        6,
+        7
+      ],
+      "title": "Izuta Rina"
     }
   ]
 }
