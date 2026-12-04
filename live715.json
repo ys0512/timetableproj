@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 715,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "",
   "notification": "",
   "setListButton": {
@@ -419,7 +419,7 @@
       "stageId": 7,
       "stageName": "SHIBUYA TAKE OFF 7",
       "stageNameShort": "SHIBUYA TAKE OFF 7",
-      "colorName": "stage-grey",
+      "colorName": "stage-teal",
       "stageOrder": 7,
       "type": "ライブ"
     },
