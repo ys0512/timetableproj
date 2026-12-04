@@ -1,8 +1,8 @@
 ﻿{
   "liveId": 714,
-  "jsonVersion": 4,
-  "notificationVersion": "3",
-  "notification": "（12/4）縁日を反映しました。\n（12/3）最新のタイムテーブルと特典会情報を反映しました。",
+  "jsonVersion": 5,
+  "notificationVersion": "4",
+  "notification": "（12/4）最新のライブタイテと縁日を反映しました。\n特典会も変更がありますが今しばらくお待ちください。",
   "setListButton": {
     "url": "https://idol-schedule.com/setlist/events/"
   },
@@ -2471,7 +2471,7 @@
     },
     {
       "turnId": 138,
-      "startTime": "19:25",
+      "startTime": "19:40",
       "min": 15,
       "artId": 138,
       "stageId": 5,
@@ -2479,7 +2479,7 @@
     },
     {
       "turnId": 139,
-      "startTime": "19:40",
+      "startTime": "19:55",
       "min": 15,
       "artId": 139,
       "stageId": 5,
@@ -2487,7 +2487,7 @@
     },
     {
       "turnId": 140,
-      "startTime": "19:55",
+      "startTime": "20:10",
       "min": 15,
       "artId": 140,
       "stageId": 5,
@@ -2495,7 +2495,7 @@
     },
     {
       "turnId": 141,
-      "startTime": "20:10",
+      "startTime": "20:35",
       "min": 15,
       "artId": 141,
       "stageId": 5,
@@ -2503,7 +2503,7 @@
     },
     {
       "turnId": 142,
-      "startTime": "20:35",
+      "startTime": "19:25",
       "min": 15,
       "artId": 142,
       "stageId": 5,
