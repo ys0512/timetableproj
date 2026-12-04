@@ -63,6 +63,15 @@
     {
       "icon": "mdi-alarm-plus",
       "liveId": [
+        719
+      ],
+      "date": "12/4",
+      "message": "Oaiko FES (12/6 @渋谷 バンド&アイドル) に対応しました。",
+      "message_en": "Oaiko FES (12/6 BAND) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
+      "liveId": [
         716,
         717,
         718
@@ -527,16 +536,6 @@
       "date": "7/27",
       "message": "IDOL SUMMER JUNGLE 2026 (8/7-9 @お台場 アイドル) に対応しました。",
       "message_en": "IDOL SUMMER JUNGLE 2026 (8/7-9 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        630,
-        631
-      ],
-      "date": "7/25",
-      "message": "TOKYO GIRLS GIRLS 6th Anniversary (7/25-26 @品川 アイドル) に対応しました。",
-      "message_en": "TOKYO GIRLS GIRLS 6th Anniversary (7/25-26 IDOL) is supported."
     }
   ]
 }
