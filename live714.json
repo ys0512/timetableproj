@@ -1,8 +1,8 @@
 ﻿{
   "liveId": 714,
-  "jsonVersion": 5,
-  "notificationVersion": "4",
-  "notification": "（12/4）最新のライブタイテと縁日を反映しました。\n特典会も変更がありますが今しばらくお待ちください。",
+  "jsonVersion": 6,
+  "notificationVersion": "5",
+  "notification": "（12/4）最新の特典会情報を反映しました。\n（12/4）最新のライブタイテと縁日を反映しました。",
   "setListButton": {
     "url": "https://idol-schedule.com/setlist/events/"
   },
@@ -949,266 +949,266 @@
     },
     {
       "stageId": 6,
-      "stageName": "特典会1",
-      "stageNameShort": "特典会1",
+      "stageName": "ベルサール秋葉原会場内(1)",
+      "stageNameShort": "ベルサール秋葉原会場内(1)",
       "colorName": "stage-grey",
       "stageOrder": 6,
       "type": "特典会"
     },
     {
       "stageId": 7,
-      "stageName": "特典会2",
-      "stageNameShort": "特典会2",
+      "stageName": "ベルサール秋葉原会場内(2)",
+      "stageNameShort": "ベルサール秋葉原会場内(2)",
       "colorName": "stage-grey",
       "stageOrder": 7,
       "type": "特典会"
     },
     {
       "stageId": 8,
-      "stageName": "特典会3",
-      "stageNameShort": "特典会3",
+      "stageName": "ベルサール秋葉原会場内(3)",
+      "stageNameShort": "ベルサール秋葉原会場内(3)",
       "colorName": "stage-grey",
       "stageOrder": 8,
       "type": "特典会"
     },
     {
       "stageId": 9,
-      "stageName": "特典会4",
-      "stageNameShort": "特典会4",
+      "stageName": "ベルサール秋葉原会場内(4)",
+      "stageNameShort": "ベルサール秋葉原会場内(4)",
       "colorName": "stage-grey",
       "stageOrder": 9,
       "type": "特典会"
     },
     {
       "stageId": 10,
-      "stageName": "特典会5",
-      "stageNameShort": "特典会5",
+      "stageName": "秋葉原コンベンションホール5F(5)",
+      "stageNameShort": "秋葉原コンベンションホール5F(5)",
       "colorName": "stage-grey",
       "stageOrder": 10,
       "type": "特典会"
     },
     {
       "stageId": 11,
-      "stageName": "特典会6",
-      "stageNameShort": "特典会6",
+      "stageName": "秋葉原コンベンションホール5F(6)",
+      "stageNameShort": "秋葉原コンベンションホール5F(6)",
       "colorName": "stage-grey",
       "stageOrder": 11,
       "type": "特典会"
     },
     {
       "stageId": 12,
-      "stageName": "特典会7",
-      "stageNameShort": "特典会7",
+      "stageName": "秋葉原コンベンションホール5F(7)",
+      "stageNameShort": "秋葉原コンベンションホール5F(7)",
       "colorName": "stage-grey",
       "stageOrder": 12,
       "type": "特典会"
     },
     {
       "stageId": 13,
-      "stageName": "特典会8",
-      "stageNameShort": "特典会8",
+      "stageName": "秋葉原コンベンションホール5F(8)",
+      "stageNameShort": "秋葉原コンベンションホール5F(8)",
       "colorName": "stage-grey",
       "stageOrder": 13,
       "type": "特典会"
     },
     {
       "stageId": 14,
-      "stageName": "特典会9",
-      "stageNameShort": "特典会9",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 14,
       "type": "特典会"
     },
     {
       "stageId": 15,
-      "stageName": "特典会10",
-      "stageNameShort": "特典会10",
+      "stageName": "YOYO秋葉原(10)",
+      "stageNameShort": "YOYO秋葉原(10)",
       "colorName": "stage-grey",
       "stageOrder": 15,
       "type": "特典会"
     },
     {
       "stageId": 16,
-      "stageName": "特典会11",
-      "stageNameShort": "特典会11",
+      "stageName": "YOYO秋葉原(11)",
+      "stageNameShort": "YOYO秋葉原(11)",
       "colorName": "stage-grey",
       "stageOrder": 16,
       "type": "特典会"
     },
     {
       "stageId": 17,
-      "stageName": "特典会12",
-      "stageNameShort": "特典会12",
+      "stageName": "YOYO秋葉原(12)",
+      "stageNameShort": "YOYO秋葉原(12)",
       "colorName": "stage-grey",
       "stageOrder": 17,
       "type": "特典会"
     },
     {
       "stageId": 18,
-      "stageName": "特典会13",
-      "stageNameShort": "特典会13",
+      "stageName": "YOYO秋葉原(13)",
+      "stageNameShort": "YOYO秋葉原(13)",
       "colorName": "stage-grey",
       "stageOrder": 18,
       "type": "特典会"
     },
     {
       "stageId": 19,
-      "stageName": "特典会14",
-      "stageNameShort": "特典会14",
+      "stageName": "秋葉原コンベンションホール5F(14)",
+      "stageNameShort": "秋葉原コンベンションホール5F(14)",
       "colorName": "stage-grey",
       "stageOrder": 19,
       "type": "特典会"
     },
     {
       "stageId": 20,
-      "stageName": "特典会15",
-      "stageNameShort": "特典会15",
+      "stageName": "秋葉原コンベンションホール5F(15)",
+      "stageNameShort": "秋葉原コンベンションホール5F(15)",
       "colorName": "stage-grey",
       "stageOrder": 20,
       "type": "特典会"
     },
     {
       "stageId": 21,
-      "stageName": "特典会16",
-      "stageNameShort": "特典会16",
+      "stageName": "Aivicスペース秋葉原(14)",
+      "stageNameShort": "Aivicスペース秋葉原(14)",
       "colorName": "stage-grey",
       "stageOrder": 21,
       "type": "特典会"
     },
     {
       "stageId": 22,
-      "stageName": "特典会17",
-      "stageNameShort": "特典会17",
+      "stageName": "Aivicスペース秋葉原(15)",
+      "stageNameShort": "Aivicスペース秋葉原(15)",
       "colorName": "stage-grey",
       "stageOrder": 22,
       "type": "特典会"
     },
     {
       "stageId": 23,
-      "stageName": "特典会18",
-      "stageNameShort": "特典会18",
+      "stageName": "BUSINESS SYNDICATE KANDA BASE(16)",
+      "stageNameShort": "BUSINESS SYNDICATE KANDA BASE(16)",
       "colorName": "stage-grey",
       "stageOrder": 23,
       "type": "特典会"
     },
     {
       "stageId": 24,
-      "stageName": "特典会19",
-      "stageNameShort": "特典会19",
+      "stageName": "BUSINESS SYNDICATE KANDA BASE(17)",
+      "stageNameShort": "BUSINESS SYNDICATE KANDA BASE(17)",
       "colorName": "stage-grey",
       "stageOrder": 24,
       "type": "特典会"
     },
     {
       "stageId": 25,
-      "stageName": "特典会20",
-      "stageNameShort": "特典会20",
+      "stageName": "GARAGE AKIHABARA(18)",
+      "stageNameShort": "GARAGE AKIHABARA(18)",
       "colorName": "stage-grey",
       "stageOrder": 25,
       "type": "特典会"
     },
     {
       "stageId": 26,
-      "stageName": "特典会21",
-      "stageNameShort": "特典会21",
+      "stageName": "GARAGE AKIHABARA(19)",
+      "stageNameShort": "GARAGE AKIHABARA(19)",
       "colorName": "stage-grey",
       "stageOrder": 26,
       "type": "特典会"
     },
     {
       "stageId": 27,
-      "stageName": "特典会22",
-      "stageNameShort": "特典会22",
+      "stageName": "アキバステラキューブ会場内(20)",
+      "stageNameShort": "アキバステラキューブ会場内(20)",
       "colorName": "stage-grey",
       "stageOrder": 27,
       "type": "特典会"
     },
     {
       "stageId": 28,
-      "stageName": "特典会23",
-      "stageNameShort": "特典会23",
+      "stageName": "アキバステラキューブ会場内(21)",
+      "stageNameShort": "アキバステラキューブ会場内(21)",
       "colorName": "stage-grey",
       "stageOrder": 28,
       "type": "特典会"
     },
     {
       "stageId": 29,
-      "stageName": "特典会24",
-      "stageNameShort": "特典会24",
+      "stageName": "アキバステラキューブ会場内(22)",
+      "stageNameShort": "アキバステラキューブ会場内(22)",
       "colorName": "stage-grey",
       "stageOrder": 29,
       "type": "特典会"
     },
     {
       "stageId": 30,
-      "stageName": "特典会25",
-      "stageNameShort": "特典会25",
+      "stageName": "524_SpemoLounge秋葉原(23)",
+      "stageNameShort": "524_SpemoLounge秋葉原(23)",
       "colorName": "stage-grey",
       "stageOrder": 30,
       "type": "特典会"
     },
     {
       "stageId": 31,
-      "stageName": "特典会26",
-      "stageNameShort": "特典会26",
+      "stageName": "524_SpemoLounge秋葉原(24)",
+      "stageNameShort": "524_SpemoLounge秋葉原(24)",
       "colorName": "stage-grey",
       "stageOrder": 31,
       "type": "特典会"
     },
     {
       "stageId": 32,
-      "stageName": "特典会27",
-      "stageNameShort": "特典会27",
+      "stageName": "524_SpemoLounge秋葉原(25)",
+      "stageNameShort": "524_SpemoLounge秋葉原(25)",
       "colorName": "stage-grey",
       "stageOrder": 32,
       "type": "特典会"
     },
     {
       "stageId": 33,
-      "stageName": "特典会28",
-      "stageNameShort": "特典会28",
+      "stageName": "ミーティングスペースAP秋葉原(26)",
+      "stageNameShort": "ミーティングスペースAP秋葉原(26)",
       "colorName": "stage-grey",
       "stageOrder": 33,
       "type": "特典会"
     },
     {
       "stageId": 34,
-      "stageName": "特典会29",
-      "stageNameShort": "特典会29",
-      "colorName": "stage-grey",
-      "stageOrder": 34,
-      "type": "特典会"
-    },
-    {
-      "stageId": 35,
-      "stageName": "特典会30",
-      "stageNameShort": "特典会30",
+      "stageName": "ミーティングスペースAP秋葉原(27)",
+      "stageNameShort": "ミーティングスペースAP秋葉原(27)",
       "colorName": "stage-grey",
       "stageOrder": 35,
       "type": "特典会"
     },
     {
-      "stageId": 36,
-      "stageName": "特典会31",
-      "stageNameShort": "特典会31",
-      "colorName": "stage-grey",
-      "stageOrder": 36,
-      "type": "特典会"
-    },
-    {
-      "stageId": 37,
-      "stageName": "特典会32",
-      "stageNameShort": "特典会32",
+      "stageId": 35,
+      "stageName": "ミーティングスペースAP秋葉原(28)",
+      "stageNameShort": "ミーティングスペースAP秋葉原(28)",
       "colorName": "stage-grey",
       "stageOrder": 37,
       "type": "特典会"
     },
     {
-      "stageId": 38,
-      "stageName": "特典会33",
-      "stageNameShort": "特典会33",
+      "stageId": 36,
+      "stageName": "ミーティングスペースAP秋葉原(29)",
+      "stageNameShort": "ミーティングスペースAP秋葉原(29)",
       "colorName": "stage-grey",
-      "stageOrder": 38,
+      "stageOrder": 39,
+      "type": "特典会"
+    },
+    {
+      "stageId": 37,
+      "stageName": "ミーティングスペースAP秋葉原(30)",
+      "stageNameShort": "ミーティングスペースAP秋葉原(30)",
+      "colorName": "stage-grey",
+      "stageOrder": 41,
+      "type": "特典会"
+    },
+    {
+      "stageId": 38,
+      "stageName": "ふれあい貸し会議室 秋葉原No.53(31)",
+      "stageNameShort": "ふれあい貸し会議室 秋葉原No.53(31)",
+      "colorName": "stage-grey",
+      "stageOrder": 43,
       "type": "特典会"
     },
     {
@@ -1216,151 +1216,191 @@
       "stageName": "終演後",
       "stageNameShort": "終演後",
       "colorName": "stage-grey",
-      "stageOrder": 39,
-      "type": "特典会"
-    },
-    {
-      "stageId": 40,
-      "stageName": "縁日1",
-      "stageNameShort": "縁日1",
-      "colorName": "stage-blueGrey",
-      "stageOrder": 40,
-      "type": "特典会"
-    },
-    {
-      "stageId": 41,
-      "stageName": "縁日2",
-      "stageNameShort": "縁日2",
-      "colorName": "stage-blueGrey",
-      "stageOrder": 41,
-      "type": "特典会"
-    },
-    {
-      "stageId": 42,
-      "stageName": "縁日3",
-      "stageNameShort": "縁日3",
-      "colorName": "stage-blueGrey",
-      "stageOrder": 42,
-      "type": "特典会"
-    },
-    {
-      "stageId": 43,
-      "stageName": "縁日4",
-      "stageNameShort": "縁日4",
-      "colorName": "stage-blueGrey",
-      "stageOrder": 43,
-      "type": "特典会"
-    },
-    {
-      "stageId": 44,
-      "stageName": "縁日5",
-      "stageNameShort": "縁日5",
-      "colorName": "stage-blueGrey",
       "stageOrder": 44,
       "type": "特典会"
     },
     {
-      "stageId": 45,
-      "stageName": "縁日6",
-      "stageNameShort": "縁日6",
+      "stageId": 40,
+      "stageName": "ベルサール秋葉原2F(1)",
+      "stageNameShort": "ベルサール秋葉原2F(1)",
       "colorName": "stage-blueGrey",
       "stageOrder": 45,
       "type": "特典会"
     },
     {
-      "stageId": 46,
-      "stageName": "縁日7",
-      "stageNameShort": "縁日7",
+      "stageId": 41,
+      "stageName": "ベルサール秋葉原2F(2)",
+      "stageNameShort": "ベルサール秋葉原2F(2)",
       "colorName": "stage-blueGrey",
       "stageOrder": 46,
       "type": "特典会"
     },
     {
-      "stageId": 47,
-      "stageName": "縁日8",
-      "stageNameShort": "縁日8",
+      "stageId": 42,
+      "stageName": "ベルサール秋葉原2F(3)",
+      "stageNameShort": "ベルサール秋葉原2F(3)",
       "colorName": "stage-blueGrey",
       "stageOrder": 47,
       "type": "特典会"
     },
     {
-      "stageId": 48,
-      "stageName": "縁日9",
-      "stageNameShort": "縁日9",
+      "stageId": 43,
+      "stageName": "ベルサール秋葉原2F(4)",
+      "stageNameShort": "ベルサール秋葉原2F(4)",
       "colorName": "stage-blueGrey",
       "stageOrder": 48,
       "type": "特典会"
     },
     {
-      "stageId": 49,
-      "stageName": "縁日10",
-      "stageNameShort": "縁日10",
+      "stageId": 44,
+      "stageName": "ベルサール秋葉原2F(5)",
+      "stageNameShort": "ベルサール秋葉原2F(5)",
       "colorName": "stage-blueGrey",
       "stageOrder": 49,
       "type": "特典会"
     },
     {
-      "stageId": 50,
-      "stageName": "縁日11",
-      "stageNameShort": "縁日11",
+      "stageId": 45,
+      "stageName": "ベルサール秋葉原2F(6)",
+      "stageNameShort": "ベルサール秋葉原2F(6)",
       "colorName": "stage-blueGrey",
       "stageOrder": 50,
       "type": "特典会"
     },
     {
-      "stageId": 51,
-      "stageName": "縁日12",
-      "stageNameShort": "縁日12",
+      "stageId": 46,
+      "stageName": "ベルサール秋葉原2F(7)",
+      "stageNameShort": "ベルサール秋葉原2F(7)",
       "colorName": "stage-blueGrey",
       "stageOrder": 51,
       "type": "特典会"
     },
     {
-      "stageId": 52,
-      "stageName": "縁日13",
-      "stageNameShort": "縁日13",
+      "stageId": 47,
+      "stageName": "ベルサール秋葉原2F(8)",
+      "stageNameShort": "ベルサール秋葉原2F(8)",
       "colorName": "stage-blueGrey",
       "stageOrder": 52,
       "type": "特典会"
     },
     {
-      "stageId": 53,
-      "stageName": "縁日14",
-      "stageNameShort": "縁日14",
+      "stageId": 48,
+      "stageName": "ベルサール秋葉原2F(9)",
+      "stageNameShort": "ベルサール秋葉原2F(9)",
       "colorName": "stage-blueGrey",
       "stageOrder": 53,
       "type": "特典会"
     },
     {
-      "stageId": 54,
-      "stageName": "縁日15",
-      "stageNameShort": "縁日15",
+      "stageId": 49,
+      "stageName": "ベルサール秋葉原2F(10)",
+      "stageNameShort": "ベルサール秋葉原2F(10)",
       "colorName": "stage-blueGrey",
       "stageOrder": 54,
       "type": "特典会"
     },
     {
-      "stageId": 55,
-      "stageName": "縁日16",
-      "stageNameShort": "縁日16",
+      "stageId": 50,
+      "stageName": "ベルサール秋葉原2F(11)",
+      "stageNameShort": "ベルサール秋葉原2F(11)",
       "colorName": "stage-blueGrey",
       "stageOrder": 55,
       "type": "特典会"
     },
     {
-      "stageId": 56,
-      "stageName": "縁日17",
-      "stageNameShort": "縁日17",
+      "stageId": 51,
+      "stageName": "ベルサール秋葉原2F(12)",
+      "stageNameShort": "ベルサール秋葉原2F(12)",
       "colorName": "stage-blueGrey",
       "stageOrder": 56,
       "type": "特典会"
     },
     {
-      "stageId": 57,
-      "stageName": "縁日18",
-      "stageNameShort": "縁日18",
+      "stageId": 52,
+      "stageName": "ベルサール秋葉原2F(13)",
+      "stageNameShort": "ベルサール秋葉原2F(13)",
       "colorName": "stage-blueGrey",
       "stageOrder": 57,
+      "type": "特典会"
+    },
+    {
+      "stageId": 53,
+      "stageName": "ベルサール秋葉原2F(14)",
+      "stageNameShort": "ベルサール秋葉原2F(14)",
+      "colorName": "stage-blueGrey",
+      "stageOrder": 58,
+      "type": "特典会"
+    },
+    {
+      "stageId": 54,
+      "stageName": "ベルサール秋葉原2F(15)",
+      "stageNameShort": "ベルサール秋葉原2F(15)",
+      "colorName": "stage-blueGrey",
+      "stageOrder": 59,
+      "type": "特典会"
+    },
+    {
+      "stageId": 55,
+      "stageName": "ベルサール秋葉原2F(16)",
+      "stageNameShort": "ベルサール秋葉原2F(16)",
+      "colorName": "stage-blueGrey",
+      "stageOrder": 60,
+      "type": "特典会"
+    },
+    {
+      "stageId": 56,
+      "stageName": "ベルサール秋葉原2F(17)",
+      "stageNameShort": "ベルサール秋葉原2F(17)",
+      "colorName": "stage-blueGrey",
+      "stageOrder": 61,
+      "type": "特典会"
+    },
+    {
+      "stageId": 57,
+      "stageName": "ベルサール秋葉原2F(18)",
+      "stageNameShort": "ベルサール秋葉原2F(18)",
+      "colorName": "stage-blueGrey",
+      "stageOrder": 62,
+      "type": "特典会"
+    },
+    {
+      "stageId": 58,
+      "stageName": "RAUM KANDA(26)",
+      "stageNameShort": "RAUM KANDA(26)",
+      "colorName": "stage-grey",
+      "stageOrder": 34,
+      "type": "特典会"
+    },
+    {
+      "stageId": 59,
+      "stageName": "RAUM KANDA(27)",
+      "stageNameShort": "RAUM KANDA(27)",
+      "colorName": "stage-grey",
+      "stageOrder": 36,
+      "type": "特典会"
+    },
+    {
+      "stageId": 60,
+      "stageName": "VILLENT秋葉原(28)",
+      "stageNameShort": "VILLENT秋葉原(28)",
+      "colorName": "stage-grey",
+      "stageOrder": 38,
+      "type": "特典会"
+    },
+    {
+      "stageId": 61,
+      "stageName": "VILLENT秋葉原(29)",
+      "stageNameShort": "VILLENT秋葉原(29)",
+      "colorName": "stage-grey",
+      "stageOrder": 40,
+      "type": "特典会"
+    },
+    {
+      "stageId": 62,
+      "stageName": "ふれあい貸し会議室 秋葉原No.53(30)",
+      "stageNameShort": "ふれあい貸し会議室 秋葉原No.53(30)",
+      "colorName": "stage-grey",
+      "stageOrder": 42,
       "type": "特典会"
     }
   ],
@@ -2751,7 +2791,7 @@
     },
     {
       "turnId": 173,
-      "startTime": "19:35",
+      "startTime": "19:45",
       "min": 60,
       "artId": 23,
       "stageId": 9,
@@ -2807,10 +2847,10 @@
     },
     {
       "turnId": 180,
-      "startTime": "18:15",
+      "startTime": "18:20",
       "min": 60,
       "artId": 53,
-      "stageId": 10,
+      "stageId": 12,
       "type": "特典会"
     },
     {
@@ -2855,18 +2895,18 @@
     },
     {
       "turnId": 186,
-      "startTime": "17:05",
+      "startTime": "17:10",
       "min": 60,
       "artId": 50,
-      "stageId": 11,
+      "stageId": 12,
       "type": "特典会"
     },
     {
       "turnId": 187,
-      "startTime": "18:35",
+      "startTime": "18:45",
       "min": 60,
       "artId": 54,
-      "stageId": 11,
+      "stageId": 13,
       "type": "特典会"
     },
     {
@@ -2911,18 +2951,18 @@
     },
     {
       "turnId": 193,
-      "startTime": "17:25",
+      "startTime": "17:35",
       "min": 60,
       "artId": 51,
-      "stageId": 12,
+      "stageId": 13,
       "type": "特典会"
     },
     {
       "turnId": 194,
-      "startTime": "19:00",
+      "startTime": "19:05",
       "min": 60,
       "artId": 55,
-      "stageId": 12,
+      "stageId": 10,
       "type": "特典会"
     },
     {
@@ -2967,10 +3007,10 @@
     },
     {
       "turnId": 200,
-      "startTime": "17:50",
+      "startTime": "17:00",
       "min": 60,
       "artId": 58,
-      "stageId": 13,
+      "stageId": 11,
       "type": "特典会"
     },
     {
@@ -2978,31 +3018,31 @@
       "startTime": "17:55",
       "min": 60,
       "artId": 52,
-      "stageId": 13,
+      "stageId": 10,
       "type": "特典会"
     },
     {
       "turnId": 202,
-      "startTime": "19:10",
+      "startTime": "19:30",
       "min": 60,
       "artId": 56,
-      "stageId": 13,
+      "stageId": 12,
       "type": "特典会"
     },
     {
       "turnId": 203,
-      "startTime": "17:35",
+      "startTime": "19:55",
       "min": 60,
       "artId": 57,
-      "stageId": 14,
+      "stageId": 13,
       "type": "特典会"
     },
     {
       "turnId": 204,
-      "startTime": "18:45",
-      "min": 55,
+      "startTime": "18:10",
+      "min": 60,
       "artId": 59,
-      "stageId": 14,
+      "stageId": 11,
       "type": "特典会"
     },
     {
@@ -3586,15 +3626,15 @@
       "startTime": "18:55",
       "min": 60,
       "artId": 135,
-      "stageId": 33,
+      "stageId": 58,
       "type": "特典会"
     },
     {
       "turnId": 278,
-      "startTime": "20:05",
+      "startTime": "20:20",
       "min": 60,
       "artId": 139,
-      "stageId": 33,
+      "stageId": 59,
       "type": "特典会"
     },
     {
@@ -3610,15 +3650,15 @@
       "startTime": "19:10",
       "min": 60,
       "artId": 136,
-      "stageId": 34,
+      "stageId": 59,
       "type": "特典会"
     },
     {
       "turnId": 281,
-      "startTime": "20:20",
+      "startTime": "20:45",
       "min": 60,
       "artId": 140,
-      "stageId": 34,
+      "stageId": 60,
       "type": "特典会"
     },
     {
@@ -3634,15 +3674,15 @@
       "startTime": "19:35",
       "min": 60,
       "artId": 137,
-      "stageId": 35,
+      "stageId": 60,
       "type": "特典会"
     },
     {
       "turnId": 284,
-      "startTime": "20:45",
+      "startTime": "21:00",
       "min": 60,
       "artId": 141,
-      "stageId": 35,
+      "stageId": 61,
       "type": "特典会"
     },
     {
@@ -3655,18 +3695,18 @@
     },
     {
       "turnId": 286,
-      "startTime": "19:50",
+      "startTime": "20:05",
       "min": 60,
       "artId": 138,
-      "stageId": 36,
+      "stageId": 58,
       "type": "特典会"
     },
     {
       "turnId": 287,
-      "startTime": "21:00",
+      "startTime": "19:50",
       "min": 60,
       "artId": 142,
-      "stageId": 36,
+      "stageId": 61,
       "type": "特典会"
     },
     {
@@ -3682,7 +3722,7 @@
       "startTime": "19:50",
       "min": 60,
       "artId": 145,
-      "stageId": 37,
+      "stageId": 62,
       "type": "特典会"
     },
     {
@@ -3690,7 +3730,7 @@
       "startTime": "21:15",
       "min": 60,
       "artId": 143,
-      "stageId": 37,
+      "stageId": 62,
       "type": "特典会"
     },
     {
@@ -3719,8 +3759,7 @@
       "collabArtList": [
         25,
         26,
-        27,
-        28
+        27
       ]
     },
     {
@@ -3749,11 +3788,11 @@
     },
     {
       "turnId": 297,
-      "startTime": "",
-      "min": 0,
-      "artId": 0,
-      "stageId": 0,
-      "type": ""
+      "startTime": "19:00",
+      "min": 40,
+      "artId": 28,
+      "stageId": 9,
+      "type": "特典会"
     },
     {
       "turnId": 298,

@@ -1,8 +1,8 @@
 ﻿{
   "liveId": 713,
-  "jsonVersion": 6,
-  "notificationVersion": "5",
-  "notification": "（12/4）最新の特典会情報を反映島sた。\n（12/4）最新のライブタイテと縁日を反映しました。",
+  "jsonVersion": 7,
+  "notificationVersion": "6",
+  "notification": "（12/4）最新の特典会情報を反映しました。\n（12/4）最新のライブタイテと縁日を反映しました。",
   "setListButton": {
     "url": "https://idol-schedule.com/setlist/events/"
   },
