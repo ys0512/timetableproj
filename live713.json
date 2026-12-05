@@ -1,8 +1,8 @@
 ﻿{
   "liveId": 713,
-  "jsonVersion": 7,
-  "notificationVersion": "6",
-  "notification": "（12/4）最新の特典会情報を反映しました。\n（12/4）最新のライブタイテと縁日を反映しました。",
+  "jsonVersion": 8,
+  "notificationVersion": "7",
+  "notification": "（12/5）縁日の会場を更新しました。\n（12/4）最新の特典会情報を反映しました。\n（12/4）最新のライブタイテと縁日を反映しました。",
   "setListButton": {
     "url": "https://idol-schedule.com/setlist/events/"
   },
@@ -1543,16 +1543,16 @@
     },
     {
       "stageId": 42,
-      "stageName": "秋葉原UDX 403(4)",
-      "stageNameShort": "秋葉原UDX 403(4)",
+      "stageName": "秋葉原コンベンションホール2Fホワイエ(4)",
+      "stageNameShort": "秋葉原コンベンションホール2Fホワイエ(4)",
       "colorName": "stage-blueGrey",
       "stageOrder": 47,
       "type": "特典会"
     },
     {
       "stageId": 43,
-      "stageName": "秋葉原UDX 403(5)",
-      "stageNameShort": "秋葉原UDX 403(5)",
+      "stageName": "秋葉原コンベンションホール2Fホワイエ(5)",
+      "stageNameShort": "秋葉原コンベンションホール2Fホワイエ(5)",
       "colorName": "stage-blueGrey",
       "stageOrder": 48,
       "type": "特典会"
@@ -1631,32 +1631,32 @@
     },
     {
       "stageId": 53,
-      "stageName": "秋葉原UDX 403(15)",
-      "stageNameShort": "秋葉原UDX 403(15)",
+      "stageName": "ベルサール1F(15)",
+      "stageNameShort": "ベルサール1F(15)",
       "colorName": "stage-blueGrey",
       "stageOrder": 58,
       "type": "特典会"
     },
     {
       "stageId": 54,
-      "stageName": "秋葉原UDX 403(16)",
-      "stageNameShort": "秋葉原UDX 403(16)",
+      "stageName": "ベルサール1F(16)",
+      "stageNameShort": "ベルサール1F(16)",
       "colorName": "stage-blueGrey",
       "stageOrder": 59,
       "type": "特典会"
     },
     {
       "stageId": 55,
-      "stageName": "秋葉原UDX 403(17)",
-      "stageNameShort": "秋葉原UDX 403(17)",
+      "stageName": "ベルサール1F(17)",
+      "stageNameShort": "ベルサール1F(17)",
       "colorName": "stage-blueGrey",
       "stageOrder": 60,
       "type": "特典会"
     },
     {
       "stageId": 56,
-      "stageName": "秋葉原UDX 403(18)",
-      "stageNameShort": "秋葉原UDX 403(18)",
+      "stageName": "ベルサール1F(18)",
+      "stageNameShort": "ベルサール1F(18)",
       "colorName": "stage-blueGrey",
       "stageOrder": 61,
       "type": "特典会"
