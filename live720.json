@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 720,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "",
   "notification": "",
   "setListButton": {
@@ -1331,7 +1331,7 @@
       "stageId": 1,
       "stageName": "Spotify O-WEST",
       "stageNameShort": "Spotify O-WEST",
-      "colorName": "stage-red",
+      "colorName": "stage-pink",
       "stageOrder": 1,
       "type": "ライブ"
     },
@@ -1347,7 +1347,7 @@
       "stageId": 3,
       "stageName": "club asia",
       "stageNameShort": "club asia",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-deep-purple",
       "stageOrder": 3,
       "type": "ライブ"
     },
@@ -1379,7 +1379,7 @@
       "stageId": 7,
       "stageName": "SHIBUYA VIDENT",
       "stageNameShort": "SHIBUYA VIDENT",
-      "colorName": "stage-red",
+      "colorName": "#ff12b4-#FFFFFF",
       "stageOrder": 7,
       "type": "ライブ"
     },
@@ -1387,7 +1387,7 @@
       "stageId": 8,
       "stageName": "Shibuya eggman",
       "stageNameShort": "Shibuya eggman",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-blue2",
       "stageOrder": 8,
       "type": "ライブ"
     },
