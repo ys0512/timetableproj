@@ -63,6 +63,16 @@
     {
       "icon": "mdi-alarm-plus",
       "liveId": [
+        721,
+        722
+      ],
+      "date": "12/17",
+      "message": "RAD JAM-WINTER- (12/19-20 @愛知 アイドル) に対応しました。",
+      "message_en": "RAD JAM-WINTER- (12/19-20 IDOL) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
+      "liveId": [
         720
       ],
       "date": "12/15",
@@ -525,15 +535,6 @@
       "date": "8/5",
       "message": "超宴祭 (8/16 @渋谷 アイドル) に対応しました。",
       "message_en": "超宴祭 (8/16 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        635
-      ],
-      "date": "7/30",
-      "message": "NEO KASSEN 2026 (8/10 @渋谷 アイドル) に対応しました。",
-      "message_en": "NEO KASSEN 2026 (8/10 IDOL) is supported."
     }
   ]
 }
