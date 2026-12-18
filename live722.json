@@ -1,8 +1,11 @@
 ﻿{
   "liveId": 722,
-  "jsonVersion": 2,
+  "jsonVersion": 3,
   "notificationVersion": 1,
   "notification": "（12/18）最新のタイムテーブルを反映しました。",
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
   "openTime": "10",
   "closeTime": "24",
   "artList": [
