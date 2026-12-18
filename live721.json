@@ -1,8 +1,11 @@
 ﻿{
   "liveId": 721,
-  "jsonVersion": 1,
+  "jsonVersion": 2,
   "notificationVersion": "",
   "notification": "",
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
   "openTime": "11",
   "closeTime": "24",
   "artList": [
@@ -194,7 +197,7 @@
     },
     {
       "artId": 31,
-      "name": "DaTuRa -ダチュラ-",
+      "name": "DaTuRa",
       "groupId": 99524,
       "aliasId": null
     },
@@ -340,8 +343,8 @@
   "stageList": [
     {
       "stageId": 0,
-      "stageName": "NAGOYA ReNY limited",
-      "stageNameShort": "NAGOYA ReNY limited",
+      "stageName": "ReNY limited",
+      "stageNameShort": "ReNY limited",
       "colorName": "stage-red",
       "stageOrder": 0,
       "type": "ライブ"
