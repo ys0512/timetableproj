@@ -1,15 +1,15 @@
 ﻿{
   "liveId": 722,
-  "jsonVersion": 1,
-  "notificationVersion": "",
-  "notification": "",
+  "jsonVersion": 2,
+  "notificationVersion": 1,
+  "notification": "（12/18）最新のタイムテーブルを反映しました。",
   "openTime": "10",
   "closeTime": "24",
   "artList": [
     {
       "artId": 0,
-      "name": "AIBECK",
-      "groupId": 83,
+      "name": "PLYDE",
+      "groupId": 928,
       "aliasId": null
     },
     {
@@ -20,14 +20,14 @@
     },
     {
       "artId": 2,
-      "name": "PLYDE",
-      "groupId": 928,
+      "name": "lonlium",
+      "groupId": 1452,
       "aliasId": null
     },
     {
       "artId": 3,
-      "name": "lonlium",
-      "groupId": 1452,
+      "name": "AIBECK",
+      "groupId": 83,
       "aliasId": null
     },
     {
@@ -170,8 +170,8 @@
     },
     {
       "artId": 27,
-      "name": "EMPATHY",
-      "groupId": 383,
+      "name": "RED-i",
+      "groupId": 1013,
       "aliasId": null
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "artId": 30,
-      "name": "AZ-ON",
-      "groupId": 117,
+      "name": "OROCHI",
+      "groupId": 3774,
       "aliasId": null
     },
     {
@@ -200,26 +200,26 @@
     },
     {
       "artId": 32,
+      "name": "AZ-ON",
+      "groupId": 117,
+      "aliasId": null
+    },
+    {
+      "artId": 33,
+      "name": "EMPATHY",
+      "groupId": 383,
+      "aliasId": null
+    },
+    {
+      "artId": 34,
       "name": "LEIWAN",
       "groupId": 626,
       "aliasId": null
     },
     {
-      "artId": 33,
-      "name": "RED-i",
-      "groupId": 1013,
-      "aliasId": null
-    },
-    {
-      "artId": 34,
+      "artId": 35,
       "name": "戦国アニマル極楽浄土",
       "groupId": 2558,
-      "aliasId": null
-    },
-    {
-      "artId": 35,
-      "name": "Velvet Soda Muse",
-      "groupId": 143454,
       "aliasId": null
     },
     {
@@ -236,14 +236,14 @@
     },
     {
       "artId": 38,
-      "name": "PURE ME",
-      "groupId": 6381,
+      "name": "Velvet Soda Muse",
+      "groupId": 143454,
       "aliasId": null
     },
     {
       "artId": 39,
-      "name": "#ジューロック",
-      "groupId": 15,
+      "name": "PURE ME",
+      "groupId": 6381,
       "aliasId": null
     },
     {
@@ -254,32 +254,32 @@
     },
     {
       "artId": 41,
+      "name": "#ジューロック",
+      "groupId": 15,
+      "aliasId": null
+    },
+    {
+      "artId": 42,
       "name": "MIRA DOLL",
       "groupId": 143793,
       "aliasId": null
     },
     {
-      "artId": 42,
-      "name": "DaTuRa -ダチュラ-",
+      "artId": 43,
+      "name": "DaTuRa",
       "groupId": 99524,
       "aliasId": null
     },
     {
-      "artId": 43,
-      "name": "OROCHI",
-      "groupId": 3774,
-      "aliasId": null
-    },
-    {
       "artId": 44,
-      "name": "白黒アリス",
-      "groupId": 2663,
+      "name": "Re:bellious",
+      "groupId": 6098,
       "aliasId": null
     },
     {
       "artId": 45,
-      "name": "Re:bellious",
-      "groupId": 6098,
+      "name": "白黒アリス",
+      "groupId": 2663,
       "aliasId": null
     },
     {
@@ -296,8 +296,8 @@
     },
     {
       "artId": 48,
-      "name": "NO❤AF",
-      "groupId": 856,
+      "name": "Coloration",
+      "groupId": 310,
       "aliasId": null
     },
     {
@@ -314,8 +314,8 @@
     },
     {
       "artId": 51,
-      "name": "Coloration",
-      "groupId": 310,
+      "name": "NO❤AF",
+      "groupId": 856,
       "aliasId": null
     },
     {
@@ -340,8 +340,8 @@
   "stageList": [
     {
       "stageId": 0,
-      "stageName": "NAGOYA ReNY limited",
-      "stageNameShort": "NAGOYA ReNY limited",
+      "stageName": "ReNY limited",
+      "stageNameShort": "ReNY limited",
       "colorName": "stage-red",
       "stageOrder": 0,
       "type": "ライブ"
