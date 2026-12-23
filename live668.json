@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 668,
-  "jsonVersion": 6,
+  "jsonVersion": 7,
   "notificationVersion": "6",
   "notification": "（13:15）追加出演者に対応しました。\n\n出演辞退を受け、公式から09:56に案内のあったタイムテーブルを反映しております。\nまた追加でのステージ出演により、以下グループは特典会時間とライブ時間が重複しております。\n正しい情報は公式からの案内をご確認ください。\nHzMe、MAGICAL SPEC、My_Stage、myojou、SEKAIE☆、STAiNY、煌めき☆アンフォレント、ぜろから☆すた→と\n\n以下グループが出演辞退となっています。\nAFTERS、ai*ai、α＋、AZATOY、BNSI、Bunny La Crew、COLOR of COLOR、Cosmoslay、diig、【eN】、FES☆TIVE、HEAVENLY、JamsCollection、KAIJU ON THE STAGE、KissBee、LEVEL7、LOVE 9 LOVE、mementoa、#Mooove!、MyDresscode、O₂、OCHA NORMA、Onephony、OS☆U、P1QUE、ParaLulu、Payrin's、Rain Tree、ROOKEY♡ROOKEYS、SAI²Rium、SAKURADOLL、SITUASION、Sophià la Mode、WASURENA、XINXIN、アイドルカレッジ、あくまで天使、アストレイル、甘いものには毒がある。、アルテミスの翼、奏音コレクト、仮面女子、君と見るそら、キミニハネ、キュータルチェ、クマリデパート、シークレットシャノワール、シャルロット、しろもん、スポポポポニー、清麗使命女子、太陽と踊れ月夜に唄え、ドラマチックレコード、なんキニ！、にっぽんワチャチャ、花いろは、ハニースパイス Re.、フィルフェリーチェ、星のカケラ、僕が見たかった青空、まねきケチャ、メイビーME、#よーよーよー、ワンダーウィード 天",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "9",
   "closeTime": "22",

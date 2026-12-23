@@ -1,379 +1,379 @@
 ﻿{
   "liveId": 670,
-  "jsonVersion": 4,
+  "jsonVersion": 5,
   "notificationVersion": "4",
   "notification": "（9/22）メインステージ争奪戦の結果と追加出演者を反映しました。\n（9/22）HEROINESの特典会情報を更新しました。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "9",
   "closeTime": "22",
   "artList": [
     {
       "artId": 0,
-      "name": "シンデレラ宣言！",
-      "groupId": 2113,
-      "aliasId": 2424
-    },
-    {
-      "artId": 1,
-      "name": "ハレとハレ！",
-      "groupId": 2212,
-      "aliasId": 2546
-    },
-    {
-      "artId": 2,
-      "name": "ワガママなラストノート",
-      "groupId": 2377,
-      "aliasId": 2740
-    },
-    {
-      "artId": 3,
-      "name": "君に、胸キュン。",
-      "groupId": 2454,
-      "aliasId": 2823
-    },
-    {
-      "artId": 4,
-      "name": "ラストシーン",
-      "groupId": 2335,
-      "aliasId": 2687
-    },
-    {
-      "artId": 5,
-      "name": "AOAO",
-      "groupId": 101,
-      "aliasId": 111
-    },
-    {
-      "artId": 6,
-      "name": "Kolokol",
-      "groupId": 617,
-      "aliasId": 700
-    },
-    {
-      "artId": 7,
-      "name": "PIGMONZ",
-      "groupId": 921,
-      "aliasId": 1046
-    },
-    {
-      "artId": 8,
-      "name": "ジエメイ",
-      "groupId": 2118,
-      "aliasId": 2430
-    },
-    {
-      "artId": 9,
-      "name": "AKANECLUB.",
-      "groupId": 6459,
-      "aliasId": 6883
-    },
-    {
-      "artId": 10,
-      "name": "ドレスコード",
-      "groupId": 2189,
-      "aliasId": 2517
-    },
-    {
-      "artId": 11,
-      "name": "かすみ草とステラ",
-      "groupId": 1643,
-      "aliasId": 1863
-    },
-    {
-      "artId": 12,
-      "name": "アンスリューム",
-      "groupId": 2004,
-      "aliasId": 2305
-    },
-    {
-      "artId": 13,
-      "name": "カラフルスクリーム",
-      "groupId": 2037,
-      "aliasId": 2342
-    },
-    {
-      "artId": 14,
-      "name": "ナナコロビヤオキ",
-      "groupId": 2193,
-      "aliasId": 2521
-    },
-    {
-      "artId": 15,
-      "name": "衛星とカラテア",
-      "groupId": 2742,
-      "aliasId": 3179
-    },
-    {
-      "artId": 16,
-      "name": "HzMe",
-      "groupId": 5974,
-      "aliasId": 6347
-    },
-    {
-      "artId": 17,
-      "name": "AsIs",
-      "groupId": 165,
-      "aliasId": 184
-    },
-    {
-      "artId": 18,
-      "name": "二丁目の魁カミングアウト",
-      "groupId": 2888,
-      "aliasId": 3282
-    },
-    {
-      "artId": 19,
-      "name": "fishbowl",
-      "groupId": 1409,
-      "aliasId": 1599
-    },
-    {
-      "artId": 20,
-      "name": "VVSiS",
-      "groupId": 1274,
-      "aliasId": 1448
-    },
-    {
-      "artId": 21,
-      "name": "ポンコツコンポ",
-      "groupId": 2280,
-      "aliasId": 2624
-    },
-    {
-      "artId": 22,
-      "name": "うゆさきな",
-      "groupId": 97176,
-      "aliasId": 115374
-    },
-    {
-      "artId": 23,
-      "name": "amini",
-      "groupId": 1359,
-      "aliasId": 1542
-    },
-    {
-      "artId": 24,
-      "name": "点染テンセイ少女。",
-      "groupId": 2638,
-      "aliasId": 3052
-    },
-    {
-      "artId": 25,
-      "name": "アップアップガールズ（２）",
-      "groupId": 1982,
-      "aliasId": 2278
-    },
-    {
-      "artId": 26,
-      "name": "サクヤコノハナ",
-      "groupId": 2093,
-      "aliasId": 2404
-    },
-    {
-      "artId": 27,
-      "name": "パラディーク",
-      "groupId": 2228,
-      "aliasId": 2565
-    },
-    {
-      "artId": 28,
-      "name": "HelloYouth",
-      "groupId": 522,
-      "aliasId": 588
-    },
-    {
-      "artId": 29,
-      "name": "MixVeil",
-      "groupId": 100135,
-      "aliasId": 118333
-    },
-    {
-      "artId": 30,
-      "name": "Sweet Alley",
-      "groupId": 1189,
-      "aliasId": 1349
-    },
-    {
-      "artId": 31,
-      "name": "ウメコマチ",
-      "groupId": 6650,
-      "aliasId": 7085
-    },
-    {
-      "artId": 32,
-      "name": "テンシンランマン",
-      "groupId": 2171,
-      "aliasId": 2498
-    },
-    {
-      "artId": 33,
-      "name": "手羽先センセーション",
-      "groupId": 2561,
-      "aliasId": 2955
-    },
-    {
-      "artId": 34,
-      "name": "キングサリ",
-      "groupId": 2070,
-      "aliasId": 2378
-    },
-    {
-      "artId": 35,
-      "name": "RePLAY",
-      "groupId": 1053,
-      "aliasId": 1195
-    },
-    {
-      "artId": 36,
-      "name": "Axelight",
-      "groupId": 171,
-      "aliasId": 190
-    },
-    {
-      "artId": 37,
-      "name": "いつかの夜に僕たちが、",
-      "groupId": 2824,
-      "aliasId": 6173
-    },
-    {
-      "artId": 38,
-      "name": "selfish",
-      "groupId": 1508,
-      "aliasId": 1712
-    },
-    {
-      "artId": 39,
-      "name": "myojou",
-      "groupId": 1480,
-      "aliasId": 1679
-    },
-    {
-      "artId": 40,
       "name": "chuLa",
       "groupId": 1382,
       "aliasId": 1568
     },
     {
-      "artId": 41,
+      "artId": 1,
       "name": "なみだ色の消しごむ",
       "groupId": 1751,
       "aliasId": 1990
     },
     {
-      "artId": 42,
+      "artId": 2,
       "name": "ラフ×ラフ",
       "groupId": 2340,
       "aliasId": 2695
     },
     {
-      "artId": 43,
+      "artId": 3,
       "name": "REIRIE",
       "groupId": 1014,
       "aliasId": 1147
     },
     {
-      "artId": 44,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "artId": 4,
+      "name": "Lって何のLですか？",
+      "groupId": 713,
+      "aliasId": 812
     },
     {
-      "artId": 45,
+      "artId": 5,
       "name": "TENRIN",
       "groupId": 1203,
       "aliasId": 1367
     },
     {
-      "artId": 46,
+      "artId": 6,
       "name": "INUWASI",
       "groupId": 553,
       "aliasId": 622
     },
     {
-      "artId": 47,
+      "artId": 7,
       "name": "THE ORCHESTRA TOKYO",
       "groupId": 1207,
       "aliasId": 1371
     },
     {
-      "artId": 48,
+      "artId": 8,
       "name": "夜光性アミューズ",
       "groupId": 2467,
       "aliasId": 2838
     },
     {
-      "artId": 49,
+      "artId": 9,
       "name": "Devil ANTHEM.",
       "groupId": 358,
       "aliasId": 394
     },
     {
-      "artId": 50,
+      "artId": 10,
       "name": "Merry BAD TUNE.",
       "groupId": 793,
       "aliasId": 899
     },
     {
-      "artId": 51,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "artId": 11,
+      "name": "ON THE AIR",
+      "groupId": 5973,
+      "aliasId": 6346
     },
     {
-      "artId": 52,
+      "artId": 12,
       "name": "Palette Parade",
       "groupId": 948,
       "aliasId": 1075
     },
     {
-      "artId": 53,
+      "artId": 13,
       "name": "ハルニシオン",
       "groupId": 2211,
       "aliasId": 2545
     },
     {
-      "artId": 54,
+      "artId": 14,
       "name": "高嶺のなでしこ",
       "groupId": 2804,
       "aliasId": 3246
     },
     {
-      "artId": 55,
+      "artId": 15,
       "name": "NEO JAPONISM",
       "groupId": 840,
       "aliasId": 952
     },
     {
-      "artId": 56,
+      "artId": 16,
       "name": "MEGAFON",
       "groupId": 734,
       "aliasId": 837
     },
     {
-      "artId": 57,
+      "artId": 17,
       "name": "UtaGe!",
       "groupId": 1263,
       "aliasId": 1437
     },
     {
-      "artId": 58,
+      "artId": 18,
       "name": "iON!",
       "groupId": 1427,
       "aliasId": 1618
     },
     {
-      "artId": 59,
+      "artId": 19,
       "name": "わーすた",
       "groupId": 1942,
       "aliasId": 2225
     },
     {
-      "artId": 60,
+      "artId": 20,
       "name": "Appare!",
       "groupId": 156,
       "aliasId": 173
+    },
+    {
+      "artId": 21,
+      "name": "シンデレラ宣言！",
+      "groupId": 2113,
+      "aliasId": 2424
+    },
+    {
+      "artId": 22,
+      "name": "ハレとハレ！",
+      "groupId": 2212,
+      "aliasId": 2546
+    },
+    {
+      "artId": 23,
+      "name": "ワガママなラストノート",
+      "groupId": 2377,
+      "aliasId": 2740
+    },
+    {
+      "artId": 24,
+      "name": "君に、胸キュン。",
+      "groupId": 2454,
+      "aliasId": 2823
+    },
+    {
+      "artId": 25,
+      "name": "ラストシーン",
+      "groupId": 2335,
+      "aliasId": 2687
+    },
+    {
+      "artId": 26,
+      "name": "AOAO",
+      "groupId": 101,
+      "aliasId": 111
+    },
+    {
+      "artId": 27,
+      "name": "Kolokol",
+      "groupId": 617,
+      "aliasId": 700
+    },
+    {
+      "artId": 28,
+      "name": "PIGMONZ",
+      "groupId": 921,
+      "aliasId": 1046
+    },
+    {
+      "artId": 29,
+      "name": "ジエメイ",
+      "groupId": 2118,
+      "aliasId": 2430
+    },
+    {
+      "artId": 30,
+      "name": "AKANECLUB.",
+      "groupId": 6459,
+      "aliasId": 6883
+    },
+    {
+      "artId": 31,
+      "name": "ドレスコード",
+      "groupId": 2189,
+      "aliasId": 2517
+    },
+    {
+      "artId": 32,
+      "name": "かすみ草とステラ",
+      "groupId": 1643,
+      "aliasId": 1863
+    },
+    {
+      "artId": 33,
+      "name": "アンスリューム",
+      "groupId": 2004,
+      "aliasId": 2305
+    },
+    {
+      "artId": 34,
+      "name": "カラフルスクリーム",
+      "groupId": 2037,
+      "aliasId": 2342
+    },
+    {
+      "artId": 35,
+      "name": "ナナコロビヤオキ",
+      "groupId": 2193,
+      "aliasId": 2521
+    },
+    {
+      "artId": 36,
+      "name": "衛星とカラテア",
+      "groupId": 2742,
+      "aliasId": 3179
+    },
+    {
+      "artId": 37,
+      "name": "HzMe",
+      "groupId": 5974,
+      "aliasId": 6347
+    },
+    {
+      "artId": 38,
+      "name": "AsIs",
+      "groupId": 165,
+      "aliasId": 184
+    },
+    {
+      "artId": 39,
+      "name": "二丁目の魁カミングアウト",
+      "groupId": 2888,
+      "aliasId": 3282
+    },
+    {
+      "artId": 40,
+      "name": "fishbowl",
+      "groupId": 1409,
+      "aliasId": 1599
+    },
+    {
+      "artId": 41,
+      "name": "VVSiS",
+      "groupId": 1274,
+      "aliasId": 1448
+    },
+    {
+      "artId": 42,
+      "name": "ポンコツコンポ",
+      "groupId": 2280,
+      "aliasId": 2624
+    },
+    {
+      "artId": 43,
+      "name": "うゆさきな",
+      "groupId": 97176,
+      "aliasId": 115374
+    },
+    {
+      "artId": 44,
+      "name": "amini",
+      "groupId": 1359,
+      "aliasId": 1542
+    },
+    {
+      "artId": 45,
+      "name": "点染テンセイ少女。",
+      "groupId": 2638,
+      "aliasId": 3052
+    },
+    {
+      "artId": 46,
+      "name": "アップアップガールズ（２）",
+      "groupId": 1982,
+      "aliasId": 2278
+    },
+    {
+      "artId": 47,
+      "name": "サクヤコノハナ",
+      "groupId": 2093,
+      "aliasId": 2404
+    },
+    {
+      "artId": 48,
+      "name": "パラディーク",
+      "groupId": 2228,
+      "aliasId": 2565
+    },
+    {
+      "artId": 49,
+      "name": "HelloYouth",
+      "groupId": 522,
+      "aliasId": 588
+    },
+    {
+      "artId": 50,
+      "name": "MixVeil",
+      "groupId": 100135,
+      "aliasId": 118333
+    },
+    {
+      "artId": 51,
+      "name": "Sweet Alley",
+      "groupId": 1189,
+      "aliasId": 1349
+    },
+    {
+      "artId": 52,
+      "name": "ウメコマチ",
+      "groupId": 6650,
+      "aliasId": 7085
+    },
+    {
+      "artId": 53,
+      "name": "テンシンランマン",
+      "groupId": 2171,
+      "aliasId": 2498
+    },
+    {
+      "artId": 54,
+      "name": "手羽先センセーション",
+      "groupId": 2561,
+      "aliasId": 2955
+    },
+    {
+      "artId": 55,
+      "name": "キングサリ",
+      "groupId": 2070,
+      "aliasId": 2378
+    },
+    {
+      "artId": 56,
+      "name": "RePLAY",
+      "groupId": 1053,
+      "aliasId": 1195
+    },
+    {
+      "artId": 57,
+      "name": "Axelight",
+      "groupId": 171,
+      "aliasId": 190
+    },
+    {
+      "artId": 58,
+      "name": "いつかの夜に僕たちが、",
+      "groupId": 2824,
+      "aliasId": 6173
+    },
+    {
+      "artId": 59,
+      "name": "selfish",
+      "groupId": 1508,
+      "aliasId": 1712
+    },
+    {
+      "artId": 60,
+      "name": "myojou",
+      "groupId": 1480,
+      "aliasId": 1679
     },
     {
       "artId": 61,
@@ -419,9 +419,9 @@
     },
     {
       "artId": 68,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "name": "PATI PATI CANDY...☆",
+      "groupId": 916,
+      "aliasId": 1041
     },
     {
       "artId": 69,
@@ -491,9 +491,9 @@
     },
     {
       "artId": 80,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "name": "泡沫パーティーズ",
+      "groupId": 2632,
+      "aliasId": 3044
     },
     {
       "artId": 81,
@@ -557,9 +557,9 @@
     },
     {
       "artId": 91,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "name": "Aproof",
+      "groupId": 157,
+      "aliasId": 175
     },
     {
       "artId": 92,
@@ -647,9 +647,9 @@
     },
     {
       "artId": 106,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
+      "name": "neOen",
+      "groupId": 1483,
+      "aliasId": 1682
     },
     {
       "artId": 107,
@@ -683,393 +683,321 @@
     },
     {
       "artId": 112,
-      "name": "HATE and TEARS",
-      "groupId": 495,
-      "aliasId": 558
-    },
-    {
-      "artId": 113,
-      "name": "きゅんﾀﾋに一生を⁉",
-      "groupId": 1668,
-      "aliasId": 1893
-    },
-    {
-      "artId": 114,
-      "name": "文翠麗",
-      "groupId": 2568,
-      "aliasId": 2963
-    },
-    {
-      "artId": 115,
-      "name": "Cheriecla",
-      "groupId": 297,
-      "aliasId": 330
-    },
-    {
-      "artId": 116,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 117,
-      "name": "anemoreel",
-      "groupId": 1360,
-      "aliasId": 1543
-    },
-    {
-      "artId": 118,
-      "name": "玉響storage",
-      "groupId": 2650,
-      "aliasId": 3285
-    },
-    {
-      "artId": 119,
-      "name": "エイアイカ",
-      "groupId": 2017,
-      "aliasId": 2321
-    },
-    {
-      "artId": 120,
-      "name": "CoTei",
-      "groupId": 307,
-      "aliasId": 341
-    },
-    {
-      "artId": 121,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 122,
-      "name": "vVibe!",
-      "groupId": 1532,
-      "aliasId": 1738
-    },
-    {
-      "artId": 123,
-      "name": "ギミラブ！",
-      "groupId": 2073,
-      "aliasId": 2382
-    },
-    {
-      "artId": 124,
-      "name": "このアイドルはフィクションです。",
-      "groupId": 1684,
-      "aliasId": 1912
-    },
-    {
-      "artId": 125,
-      "name": "Claire♡Dolls",
-      "groupId": 304,
-      "aliasId": 338
-    },
-    {
-      "artId": 126,
-      "name": "Fancy Film*",
-      "groupId": 2887,
-      "aliasId": 7060
-    },
-    {
-      "artId": 127,
-      "name": "プライマリタイズ",
-      "groupId": 6676,
-      "aliasId": 7111
-    },
-    {
-      "artId": 128,
-      "name": "ブルーなままで",
-      "groupId": 2256,
-      "aliasId": 2596
-    },
-    {
-      "artId": 129,
-      "name": "リットクロスxxx",
-      "groupId": 3067,
-      "aliasId": 3434
-    },
-    {
-      "artId": 130,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 131,
-      "name": "Varia Noise.",
-      "groupId": 1275,
-      "aliasId": 1449
-    },
-    {
-      "artId": 132,
-      "name": "Drawry.",
-      "groupId": 368,
-      "aliasId": 404
-    },
-    {
-      "artId": 133,
-      "name": "LOOPARADE",
-      "groupId": 6311,
-      "aliasId": 6736
-    },
-    {
-      "artId": 134,
-      "name": "ミスティア！",
-      "groupId": 3748,
-      "aliasId": 4105
-    },
-    {
-      "artId": 135,
-      "name": "『TryVII 』",
-      "groupId": 1564,
-      "aliasId": 1773
-    },
-    {
-      "artId": 136,
-      "name": "KAMAITACI",
-      "groupId": 587,
-      "aliasId": 664
-    },
-    {
-      "artId": 137,
-      "name": "逆転ねこぱんちっ！",
-      "groupId": 2758,
-      "aliasId": 3197
-    },
-    {
-      "artId": 138,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 139,
       "name": "Y∀KiN",
       "groupId": 1337,
       "aliasId": 1514
     },
     {
-      "artId": 140,
+      "artId": 113,
       "name": "Aivery",
       "groupId": 137,
       "aliasId": 151
     },
     {
-      "artId": 141,
+      "artId": 114,
       "name": "MeluCharm",
       "groupId": 2965,
       "aliasId": 3271
     },
     {
-      "artId": 142,
+      "artId": 115,
       "name": "はぐっと！",
       "groupId": 6370,
       "aliasId": 6795
     },
     {
-      "artId": 143,
+      "artId": 116,
       "name": "きゅ～くる",
       "groupId": 1670,
       "aliasId": 1897
     },
     {
-      "artId": 144,
+      "artId": 117,
       "name": "わたあめびーすたーず",
       "groupId": 1933,
       "aliasId": 2214
     },
     {
-      "artId": 145,
+      "artId": 118,
       "name": "melnoir",
       "groupId": 1460,
       "aliasId": 1657
     },
     {
-      "artId": 146,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 147,
-      "name": "MATE×MATE!",
-      "groupId": 2821,
-      "aliasId": 3272
-    },
-    {
-      "artId": 148,
-      "name": "SAISON",
-      "groupId": 1081,
-      "aliasId": 1228
-    },
-    {
-      "artId": 149,
-      "name": "みことね",
-      "groupId": 3153,
-      "aliasId": 3518
-    },
-    {
-      "artId": 150,
-      "name": "かすみ草とステラ（3期生）",
-      "groupId": 1643,
-      "aliasId": 170844
-    },
-    {
-      "artId": 151,
-      "name": "tune time capsule",
-      "groupId": 3944,
-      "aliasId": 4297
-    },
-    {
-      "artId": 152,
-      "name": "太陽と踊れ月夜に唄え",
-      "groupId": 2492,
-      "aliasId": 2867
-    },
-    {
-      "artId": 153,
-      "name": "Poppin' Parade",
-      "groupId": 978,
-      "aliasId": 1108
-    },
-    {
-      "artId": 154,
-      "name": "Melodys High",
-      "groupId": 784,
-      "aliasId": 890
-    },
-    {
-      "artId": 155,
-      "name": "空想ロマンス",
-      "groupId": 2691,
-      "aliasId": 3118
-    },
-    {
-      "artId": 156,
-      "name": "",
-      "groupId": null,
-      "aliasId": null
-    },
-    {
-      "artId": 157,
-      "name": "あたまのなかは8ビット⁉",
-      "groupId": 1582,
-      "aliasId": 1793
-    },
-    {
-      "artId": 158,
-      "name": "ParaLulu",
-      "groupId": 2971,
-      "aliasId": 3340
-    },
-    {
-      "artId": 159,
-      "name": "すーぱーぷーばぁー!!",
-      "groupId": 1710,
-      "aliasId": 1942
-    },
-    {
-      "artId": 160,
-      "name": "Lollipop♡CHU",
-      "groupId": 692,
-      "aliasId": 788
-    },
-    {
-      "artId": 161,
-      "name": "IWI!",
-      "groupId": 561,
-      "aliasId": 632
-    },
-    {
-      "artId": 162,
-      "name": "MORE*",
-      "groupId": 762,
-      "aliasId": 868
-    },
-    {
-      "artId": 163,
-      "name": "恋に落ちる確率は限りなく低いが0じゃない",
-      "groupId": 2540,
-      "aliasId": 2931
-    },
-    {
-      "artId": 164,
-      "name": "きみはれ。",
-      "groupId": 1656,
-      "aliasId": 1877
-    },
-    {
-      "artId": 165,
-      "name": "Lって何のLですか？",
-      "groupId": 713,
-      "aliasId": 812
-    },
-    {
-      "artId": 166,
-      "name": "ON THE AIR",
-      "groupId": 5973,
-      "aliasId": 6346
-    },
-    {
-      "artId": 167,
-      "name": "PATI PATI CANDY...☆",
-      "groupId": 916,
-      "aliasId": 1041
-    },
-    {
-      "artId": 168,
-      "name": "泡沫パーティーズ",
-      "groupId": 2632,
-      "aliasId": 3044
-    },
-    {
-      "artId": 169,
-      "name": "Aproof",
-      "groupId": 157,
-      "aliasId": 175
-    },
-    {
-      "artId": 170,
-      "name": "neOen",
-      "groupId": 1483,
-      "aliasId": 1682
-    },
-    {
-      "artId": 171,
-      "name": "君と青",
-      "groupId": 2453,
-      "aliasId": 2822
-    },
-    {
-      "artId": 172,
+      "artId": 119,
       "name": "プエラの絶対値",
       "groupId": 2257,
       "aliasId": 2597
     },
     {
-      "artId": 173,
+      "artId": 120,
+      "name": "MATE×MATE!",
+      "groupId": 2821,
+      "aliasId": 3272
+    },
+    {
+      "artId": 121,
+      "name": "SAISON",
+      "groupId": 1081,
+      "aliasId": 1228
+    },
+    {
+      "artId": 122,
+      "name": "みことね",
+      "groupId": 3153,
+      "aliasId": 3518
+    },
+    {
+      "artId": 123,
+      "name": "かすみ草とステラ（3期生）",
+      "groupId": 1643,
+      "aliasId": 170844
+    },
+    {
+      "artId": 124,
+      "name": "tune time capsule",
+      "groupId": 3944,
+      "aliasId": 4297
+    },
+    {
+      "artId": 125,
+      "name": "太陽と踊れ月夜に唄え",
+      "groupId": 2492,
+      "aliasId": 2867
+    },
+    {
+      "artId": 126,
+      "name": "Poppin' Parade",
+      "groupId": 978,
+      "aliasId": 1108
+    },
+    {
+      "artId": 127,
+      "name": "Melodys High",
+      "groupId": 784,
+      "aliasId": 890
+    },
+    {
+      "artId": 128,
+      "name": "空想ロマンス",
+      "groupId": 2691,
+      "aliasId": 3118
+    },
+    {
+      "artId": 129,
       "name": "あいすなっつ",
       "groupId": 1571,
       "aliasId": 1781
     },
     {
-      "artId": 174,
+      "artId": 130,
+      "name": "あたまのなかは8ビット⁉",
+      "groupId": 1582,
+      "aliasId": 1793
+    },
+    {
+      "artId": 131,
+      "name": "ParaLulu",
+      "groupId": 2971,
+      "aliasId": 3340
+    },
+    {
+      "artId": 132,
+      "name": "すーぱーぷーばぁー!!",
+      "groupId": 1710,
+      "aliasId": 1942
+    },
+    {
+      "artId": 133,
+      "name": "Lollipop♡CHU",
+      "groupId": 692,
+      "aliasId": 788
+    },
+    {
+      "artId": 134,
+      "name": "IWI!",
+      "groupId": 561,
+      "aliasId": 632
+    },
+    {
+      "artId": 135,
+      "name": "MORE*",
+      "groupId": 762,
+      "aliasId": 868
+    },
+    {
+      "artId": 136,
+      "name": "恋に落ちる確率は限りなく低いが0じゃない",
+      "groupId": 2540,
+      "aliasId": 2931
+    },
+    {
+      "artId": 137,
+      "name": "HATE and TEARS",
+      "groupId": 495,
+      "aliasId": 558
+    },
+    {
+      "artId": 138,
+      "name": "きみはれ。",
+      "groupId": 1656,
+      "aliasId": 1877
+    },
+    {
+      "artId": 139,
+      "name": "文翠麗",
+      "groupId": 2568,
+      "aliasId": 2963
+    },
+    {
+      "artId": 140,
+      "name": "Cheriecla",
+      "groupId": 297,
+      "aliasId": 330
+    },
+    {
+      "artId": 141,
       "name": "Jewel☆Garden",
       "groupId": 578,
       "aliasId": 655
     },
     {
-      "artId": 175,
+      "artId": 142,
+      "name": "anemoreel",
+      "groupId": 1360,
+      "aliasId": 1543
+    },
+    {
+      "artId": 143,
+      "name": "きゅんﾀﾋに一生を⁉",
+      "groupId": 1668,
+      "aliasId": 1893
+    },
+    {
+      "artId": 144,
+      "name": "玉響storage",
+      "groupId": 2650,
+      "aliasId": 3285
+    },
+    {
+      "artId": 145,
+      "name": "エイアイカ",
+      "groupId": 2017,
+      "aliasId": 2321
+    },
+    {
+      "artId": 146,
+      "name": "CoTei",
+      "groupId": 307,
+      "aliasId": 341
+    },
+    {
+      "artId": 147,
       "name": "永遠のセツナ",
       "groupId": 2630,
       "aliasId": 3042
     },
     {
-      "artId": 176,
+      "artId": 148,
+      "name": "vVibe!",
+      "groupId": 1532,
+      "aliasId": 1738
+    },
+    {
+      "artId": 149,
+      "name": "ギミラブ！",
+      "groupId": 2073,
+      "aliasId": 2382
+    },
+    {
+      "artId": 150,
+      "name": "このアイドルはフィクションです。",
+      "groupId": 1684,
+      "aliasId": 1912
+    },
+    {
+      "artId": 151,
+      "name": "Claire♡Dolls",
+      "groupId": 304,
+      "aliasId": 338
+    },
+    {
+      "artId": 152,
+      "name": "Fancy Film*",
+      "groupId": 2887,
+      "aliasId": 7060
+    },
+    {
+      "artId": 153,
+      "name": "プライマリタイズ",
+      "groupId": 6676,
+      "aliasId": 7111
+    },
+    {
+      "artId": 154,
+      "name": "ブルーなままで",
+      "groupId": 2256,
+      "aliasId": 2596
+    },
+    {
+      "artId": 155,
+      "name": "リットクロスxxx",
+      "groupId": 3067,
+      "aliasId": 3434
+    },
+    {
+      "artId": 156,
       "name": "ミライズ",
       "groupId": 2306,
       "aliasId": 2653
+    },
+    {
+      "artId": 157,
+      "name": "Varia Noise.",
+      "groupId": 1275,
+      "aliasId": 1449
+    },
+    {
+      "artId": 158,
+      "name": "Drawry.",
+      "groupId": 368,
+      "aliasId": 404
+    },
+    {
+      "artId": 159,
+      "name": "LOOPARADE",
+      "groupId": 6311,
+      "aliasId": 6736
+    },
+    {
+      "artId": 160,
+      "name": "ミスティア！",
+      "groupId": 3748,
+      "aliasId": 4105
+    },
+    {
+      "artId": 161,
+      "name": "『TryVII 』",
+      "groupId": 1564,
+      "aliasId": 1773
+    },
+    {
+      "artId": 162,
+      "name": "KAMAITACI",
+      "groupId": 587,
+      "aliasId": 664
+    },
+    {
+      "artId": 163,
+      "name": "逆転ねこぱんちっ！",
+      "groupId": 2758,
+      "aliasId": 3197
+    },
+    {
+      "artId": 164,
+      "name": "君と青",
+      "groupId": 2453,
+      "aliasId": 2822
     }
   ],
   "stageList": [
@@ -1591,7 +1519,7 @@
       "turnId": 0,
       "startTime": "10:00",
       "min": 25,
-      "artId": 40,
+      "artId": 0,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1599,7 +1527,7 @@
       "turnId": 1,
       "startTime": "10:25",
       "min": 25,
-      "artId": 41,
+      "artId": 1,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1607,7 +1535,7 @@
       "turnId": 2,
       "startTime": "10:50",
       "min": 30,
-      "artId": 42,
+      "artId": 2,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1615,7 +1543,7 @@
       "turnId": 3,
       "startTime": "11:20",
       "min": 30,
-      "artId": 43,
+      "artId": 3,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1623,7 +1551,7 @@
       "turnId": 4,
       "startTime": "11:55",
       "min": 15,
-      "artId": 165,
+      "artId": 4,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1631,7 +1559,7 @@
       "turnId": 5,
       "startTime": "12:10",
       "min": 25,
-      "artId": 45,
+      "artId": 5,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1639,7 +1567,7 @@
       "turnId": 6,
       "startTime": "12:35",
       "min": 30,
-      "artId": 46,
+      "artId": 6,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1647,7 +1575,7 @@
       "turnId": 7,
       "startTime": "13:05",
       "min": 25,
-      "artId": 47,
+      "artId": 7,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1655,7 +1583,7 @@
       "turnId": 8,
       "startTime": "13:35",
       "min": 30,
-      "artId": 48,
+      "artId": 8,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1663,7 +1591,7 @@
       "turnId": 9,
       "startTime": "14:05",
       "min": 30,
-      "artId": 49,
+      "artId": 9,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1671,7 +1599,7 @@
       "turnId": 10,
       "startTime": "14:35",
       "min": 30,
-      "artId": 50,
+      "artId": 10,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1679,7 +1607,7 @@
       "turnId": 11,
       "startTime": "15:15",
       "min": 20,
-      "artId": 166,
+      "artId": 11,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1687,7 +1615,7 @@
       "turnId": 12,
       "startTime": "15:35",
       "min": 30,
-      "artId": 52,
+      "artId": 12,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1695,7 +1623,7 @@
       "turnId": 13,
       "startTime": "16:05",
       "min": 30,
-      "artId": 53,
+      "artId": 13,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1703,7 +1631,7 @@
       "turnId": 14,
       "startTime": "16:35",
       "min": 30,
-      "artId": 54,
+      "artId": 14,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1711,7 +1639,7 @@
       "turnId": 15,
       "startTime": "17:10",
       "min": 30,
-      "artId": 55,
+      "artId": 15,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1719,7 +1647,7 @@
       "turnId": 16,
       "startTime": "17:40",
       "min": 30,
-      "artId": 56,
+      "artId": 16,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1727,7 +1655,7 @@
       "turnId": 17,
       "startTime": "18:10",
       "min": 30,
-      "artId": 57,
+      "artId": 17,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1735,7 +1663,7 @@
       "turnId": 18,
       "startTime": "18:45",
       "min": 30,
-      "artId": 58,
+      "artId": 18,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1743,7 +1671,7 @@
       "turnId": 19,
       "startTime": "19:15",
       "min": 30,
-      "artId": 59,
+      "artId": 19,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1751,7 +1679,7 @@
       "turnId": 20,
       "startTime": "19:45",
       "min": 30,
-      "artId": 60,
+      "artId": 20,
       "stageId": 0,
       "type": "ライブ"
     },
@@ -1759,7 +1687,7 @@
       "turnId": 21,
       "startTime": "10:05",
       "min": 25,
-      "artId": 0,
+      "artId": 21,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1767,7 +1695,7 @@
       "turnId": 22,
       "startTime": "10:30",
       "min": 25,
-      "artId": 1,
+      "artId": 22,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1775,7 +1703,7 @@
       "turnId": 23,
       "startTime": "10:55",
       "min": 25,
-      "artId": 2,
+      "artId": 23,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1783,7 +1711,7 @@
       "turnId": 24,
       "startTime": "11:25",
       "min": 25,
-      "artId": 3,
+      "artId": 24,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1791,7 +1719,7 @@
       "turnId": 25,
       "startTime": "11:50",
       "min": 25,
-      "artId": 4,
+      "artId": 25,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1799,7 +1727,7 @@
       "turnId": 26,
       "startTime": "12:15",
       "min": 25,
-      "artId": 5,
+      "artId": 26,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1807,7 +1735,7 @@
       "turnId": 27,
       "startTime": "12:45",
       "min": 25,
-      "artId": 6,
+      "artId": 27,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1815,7 +1743,7 @@
       "turnId": 28,
       "startTime": "13:10",
       "min": 25,
-      "artId": 7,
+      "artId": 28,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1823,7 +1751,7 @@
       "turnId": 29,
       "startTime": "13:35",
       "min": 25,
-      "artId": 8,
+      "artId": 29,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1831,7 +1759,7 @@
       "turnId": 30,
       "startTime": "14:05",
       "min": 25,
-      "artId": 9,
+      "artId": 30,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1839,7 +1767,7 @@
       "turnId": 31,
       "startTime": "14:30",
       "min": 25,
-      "artId": 10,
+      "artId": 31,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1847,7 +1775,7 @@
       "turnId": 32,
       "startTime": "14:55",
       "min": 25,
-      "artId": 11,
+      "artId": 32,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1855,7 +1783,7 @@
       "turnId": 33,
       "startTime": "15:35",
       "min": 25,
-      "artId": 12,
+      "artId": 33,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1863,7 +1791,7 @@
       "turnId": 34,
       "startTime": "16:00",
       "min": 25,
-      "artId": 13,
+      "artId": 34,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1871,7 +1799,7 @@
       "turnId": 35,
       "startTime": "16:25",
       "min": 25,
-      "artId": 14,
+      "artId": 35,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1879,7 +1807,7 @@
       "turnId": 36,
       "startTime": "16:55",
       "min": 25,
-      "artId": 15,
+      "artId": 36,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1887,7 +1815,7 @@
       "turnId": 37,
       "startTime": "17:20",
       "min": 25,
-      "artId": 16,
+      "artId": 37,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1895,7 +1823,7 @@
       "turnId": 38,
       "startTime": "17:45",
       "min": 25,
-      "artId": 17,
+      "artId": 38,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1903,7 +1831,7 @@
       "turnId": 39,
       "startTime": "18:15",
       "min": 30,
-      "artId": 18,
+      "artId": 39,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1911,7 +1839,7 @@
       "turnId": 40,
       "startTime": "18:45",
       "min": 30,
-      "artId": 19,
+      "artId": 40,
       "stageId": 1,
       "type": "ライブ"
     },
@@ -1919,7 +1847,7 @@
       "turnId": 41,
       "startTime": "10:10",
       "min": 25,
-      "artId": 20,
+      "artId": 41,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1927,7 +1855,7 @@
       "turnId": 42,
       "startTime": "10:35",
       "min": 25,
-      "artId": 21,
+      "artId": 42,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1935,7 +1863,7 @@
       "turnId": 43,
       "startTime": "11:00",
       "min": 25,
-      "artId": 22,
+      "artId": 43,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1943,7 +1871,7 @@
       "turnId": 44,
       "startTime": "11:30",
       "min": 25,
-      "artId": 23,
+      "artId": 44,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1951,7 +1879,7 @@
       "turnId": 45,
       "startTime": "11:55",
       "min": 25,
-      "artId": 24,
+      "artId": 45,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1959,7 +1887,7 @@
       "turnId": 46,
       "startTime": "12:20",
       "min": 25,
-      "artId": 25,
+      "artId": 46,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1967,7 +1895,7 @@
       "turnId": 47,
       "startTime": "12:50",
       "min": 25,
-      "artId": 26,
+      "artId": 47,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1975,7 +1903,7 @@
       "turnId": 48,
       "startTime": "13:15",
       "min": 25,
-      "artId": 27,
+      "artId": 48,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1983,7 +1911,7 @@
       "turnId": 49,
       "startTime": "13:40",
       "min": 25,
-      "artId": 28,
+      "artId": 49,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1991,7 +1919,7 @@
       "turnId": 50,
       "startTime": "14:10",
       "min": 25,
-      "artId": 29,
+      "artId": 50,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -1999,7 +1927,7 @@
       "turnId": 51,
       "startTime": "14:35",
       "min": 25,
-      "artId": 30,
+      "artId": 51,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2007,7 +1935,7 @@
       "turnId": 52,
       "startTime": "15:00",
       "min": 25,
-      "artId": 31,
+      "artId": 52,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2015,7 +1943,7 @@
       "turnId": 53,
       "startTime": "15:40",
       "min": 25,
-      "artId": 32,
+      "artId": 53,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2023,7 +1951,7 @@
       "turnId": 54,
       "startTime": "16:05",
       "min": 25,
-      "artId": 33,
+      "artId": 54,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2031,7 +1959,7 @@
       "turnId": 55,
       "startTime": "16:30",
       "min": 25,
-      "artId": 34,
+      "artId": 55,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2039,7 +1967,7 @@
       "turnId": 56,
       "startTime": "17:00",
       "min": 25,
-      "artId": 35,
+      "artId": 56,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2047,7 +1975,7 @@
       "turnId": 57,
       "startTime": "17:25",
       "min": 25,
-      "artId": 36,
+      "artId": 57,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2055,7 +1983,7 @@
       "turnId": 58,
       "startTime": "17:50",
       "min": 25,
-      "artId": 37,
+      "artId": 58,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2063,7 +1991,7 @@
       "turnId": 59,
       "startTime": "18:20",
       "min": 30,
-      "artId": 38,
+      "artId": 59,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2071,7 +1999,7 @@
       "turnId": 60,
       "startTime": "18:50",
       "min": 20,
-      "artId": 39,
+      "artId": 60,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -2135,7 +2063,7 @@
       "turnId": 68,
       "startTime": "12:30",
       "min": 20,
-      "artId": 167,
+      "artId": 68,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -2231,7 +2159,7 @@
       "turnId": 80,
       "startTime": "17:00",
       "min": 20,
-      "artId": 168,
+      "artId": 80,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -2319,7 +2247,7 @@
       "turnId": 91,
       "startTime": "11:35",
       "min": 20,
-      "artId": 169,
+      "artId": 91,
       "stageId": 4,
       "type": "ライブ"
     },
@@ -2439,7 +2367,7 @@
       "turnId": 106,
       "startTime": "17:05",
       "min": 20,
-      "artId": 170,
+      "artId": 106,
       "stageId": 4,
       "type": "ライブ"
     },
@@ -2503,7 +2431,7 @@
       "turnId": 114,
       "startTime": "10:35",
       "min": 15,
-      "artId": 139,
+      "artId": 112,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2511,7 +2439,7 @@
       "turnId": 115,
       "startTime": "10:50",
       "min": 15,
-      "artId": 140,
+      "artId": 113,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2519,7 +2447,7 @@
       "turnId": 116,
       "startTime": "11:05",
       "min": 15,
-      "artId": 141,
+      "artId": 114,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2527,7 +2455,7 @@
       "turnId": 117,
       "startTime": "11:25",
       "min": 15,
-      "artId": 142,
+      "artId": 115,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2535,7 +2463,7 @@
       "turnId": 118,
       "startTime": "11:40",
       "min": 15,
-      "artId": 143,
+      "artId": 116,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2543,7 +2471,7 @@
       "turnId": 119,
       "startTime": "11:55",
       "min": 15,
-      "artId": 144,
+      "artId": 117,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2551,7 +2479,7 @@
       "turnId": 120,
       "startTime": "12:10",
       "min": 15,
-      "artId": 145,
+      "artId": 118,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2559,7 +2487,7 @@
       "turnId": 121,
       "startTime": "12:25",
       "min": 15,
-      "artId": 172,
+      "artId": 119,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2567,7 +2495,7 @@
       "turnId": 122,
       "startTime": "12:45",
       "min": 15,
-      "artId": 147,
+      "artId": 120,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2575,7 +2503,7 @@
       "turnId": 123,
       "startTime": "13:00",
       "min": 15,
-      "artId": 148,
+      "artId": 121,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2583,7 +2511,7 @@
       "turnId": 124,
       "startTime": "13:15",
       "min": 15,
-      "artId": 149,
+      "artId": 122,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2591,7 +2519,7 @@
       "turnId": 125,
       "startTime": "13:30",
       "min": 15,
-      "artId": 150,
+      "artId": 123,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2599,7 +2527,7 @@
       "turnId": 126,
       "startTime": "13:45",
       "min": 15,
-      "artId": 151,
+      "artId": 124,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2607,7 +2535,7 @@
       "turnId": 127,
       "startTime": "14:05",
       "min": 15,
-      "artId": 39,
+      "artId": 60,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2615,7 +2543,7 @@
       "turnId": 128,
       "startTime": "14:20",
       "min": 15,
-      "artId": 16,
+      "artId": 37,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2623,7 +2551,7 @@
       "turnId": 129,
       "startTime": "14:35",
       "min": 15,
-      "artId": 52,
+      "artId": 12,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2631,7 +2559,7 @@
       "turnId": 130,
       "startTime": "14:50",
       "min": 15,
-      "artId": 57,
+      "artId": 17,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2639,7 +2567,7 @@
       "turnId": 131,
       "startTime": "15:05",
       "min": 15,
-      "artId": 60,
+      "artId": 20,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2647,7 +2575,7 @@
       "turnId": 132,
       "startTime": "15:35",
       "min": 15,
-      "artId": 152,
+      "artId": 125,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2655,7 +2583,7 @@
       "turnId": 133,
       "startTime": "15:50",
       "min": 15,
-      "artId": 153,
+      "artId": 126,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2663,7 +2591,7 @@
       "turnId": 134,
       "startTime": "16:05",
       "min": 15,
-      "artId": 154,
+      "artId": 127,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2671,7 +2599,7 @@
       "turnId": 135,
       "startTime": "16:20",
       "min": 15,
-      "artId": 155,
+      "artId": 128,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2679,7 +2607,7 @@
       "turnId": 136,
       "startTime": "16:35",
       "min": 15,
-      "artId": 173,
+      "artId": 129,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2687,7 +2615,7 @@
       "turnId": 137,
       "startTime": "16:55",
       "min": 15,
-      "artId": 157,
+      "artId": 130,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2695,7 +2623,7 @@
       "turnId": 138,
       "startTime": "17:10",
       "min": 15,
-      "artId": 158,
+      "artId": 131,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2703,7 +2631,7 @@
       "turnId": 139,
       "startTime": "17:25",
       "min": 15,
-      "artId": 159,
+      "artId": 132,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2711,7 +2639,7 @@
       "turnId": 140,
       "startTime": "17:40",
       "min": 15,
-      "artId": 160,
+      "artId": 133,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2719,7 +2647,7 @@
       "turnId": 141,
       "startTime": "18:00",
       "min": 15,
-      "artId": 161,
+      "artId": 134,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2727,7 +2655,7 @@
       "turnId": 142,
       "startTime": "18:15",
       "min": 15,
-      "artId": 162,
+      "artId": 135,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2735,7 +2663,7 @@
       "turnId": 143,
       "startTime": "18:30",
       "min": 15,
-      "artId": 163,
+      "artId": 136,
       "stageId": 5,
       "type": "ライブ"
     },
@@ -2743,7 +2671,7 @@
       "turnId": 144,
       "startTime": "10:10",
       "min": 15,
-      "artId": 112,
+      "artId": 137,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2751,7 +2679,7 @@
       "turnId": 145,
       "startTime": "10:25",
       "min": 15,
-      "artId": 164,
+      "artId": 138,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2759,7 +2687,7 @@
       "turnId": 146,
       "startTime": "10:40",
       "min": 15,
-      "artId": 114,
+      "artId": 139,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2767,7 +2695,7 @@
       "turnId": 147,
       "startTime": "10:55",
       "min": 15,
-      "artId": 115,
+      "artId": 140,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2775,7 +2703,7 @@
       "turnId": 148,
       "startTime": "11:10",
       "min": 15,
-      "artId": 174,
+      "artId": 141,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2783,7 +2711,7 @@
       "turnId": 149,
       "startTime": "11:30",
       "min": 15,
-      "artId": 117,
+      "artId": 142,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2791,7 +2719,7 @@
       "turnId": 150,
       "startTime": "11:45",
       "min": 15,
-      "artId": 113,
+      "artId": 143,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2799,7 +2727,7 @@
       "turnId": 151,
       "startTime": "12:00",
       "min": 15,
-      "artId": 118,
+      "artId": 144,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2807,7 +2735,7 @@
       "turnId": 152,
       "startTime": "12:15",
       "min": 15,
-      "artId": 119,
+      "artId": 145,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2815,7 +2743,7 @@
       "turnId": 153,
       "startTime": "12:30",
       "min": 15,
-      "artId": 120,
+      "artId": 146,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2823,7 +2751,7 @@
       "turnId": 154,
       "startTime": "12:50",
       "min": 15,
-      "artId": 175,
+      "artId": 147,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2831,7 +2759,7 @@
       "turnId": 155,
       "startTime": "13:05",
       "min": 15,
-      "artId": 122,
+      "artId": 148,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2839,7 +2767,7 @@
       "turnId": 156,
       "startTime": "13:20",
       "min": 15,
-      "artId": 123,
+      "artId": 149,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2847,7 +2775,7 @@
       "turnId": 157,
       "startTime": "13:35",
       "min": 15,
-      "artId": 124,
+      "artId": 150,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2855,7 +2783,7 @@
       "turnId": 158,
       "startTime": "13:50",
       "min": 15,
-      "artId": 125,
+      "artId": 151,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2863,7 +2791,7 @@
       "turnId": 159,
       "startTime": "14:10",
       "min": 15,
-      "artId": 126,
+      "artId": 152,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2871,7 +2799,7 @@
       "turnId": 160,
       "startTime": "14:25",
       "min": 15,
-      "artId": 127,
+      "artId": 153,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2879,7 +2807,7 @@
       "turnId": 161,
       "startTime": "14:40",
       "min": 15,
-      "artId": 128,
+      "artId": 154,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2887,7 +2815,7 @@
       "turnId": 162,
       "startTime": "14:55",
       "min": 15,
-      "artId": 129,
+      "artId": 155,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2895,7 +2823,7 @@
       "turnId": 163,
       "startTime": "15:10",
       "min": 15,
-      "artId": 176,
+      "artId": 156,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2903,7 +2831,7 @@
       "turnId": 164,
       "startTime": "15:40",
       "min": 15,
-      "artId": 17,
+      "artId": 38,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2911,7 +2839,7 @@
       "turnId": 165,
       "startTime": "15:55",
       "min": 15,
-      "artId": 40,
+      "artId": 0,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2919,7 +2847,7 @@
       "turnId": 166,
       "startTime": "16:10",
       "min": 15,
-      "artId": 3,
+      "artId": 24,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2927,7 +2855,7 @@
       "turnId": 167,
       "startTime": "16:25",
       "min": 15,
-      "artId": 27,
+      "artId": 48,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2935,7 +2863,7 @@
       "turnId": 168,
       "startTime": "16:40",
       "min": 15,
-      "artId": 41,
+      "artId": 1,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2943,7 +2871,7 @@
       "turnId": 169,
       "startTime": "17:00",
       "min": 15,
-      "artId": 131,
+      "artId": 157,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2951,7 +2879,7 @@
       "turnId": 170,
       "startTime": "17:15",
       "min": 15,
-      "artId": 132,
+      "artId": 158,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2959,7 +2887,7 @@
       "turnId": 171,
       "startTime": "17:30",
       "min": 15,
-      "artId": 133,
+      "artId": 159,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2967,7 +2895,7 @@
       "turnId": 172,
       "startTime": "17:45",
       "min": 15,
-      "artId": 134,
+      "artId": 160,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2975,7 +2903,7 @@
       "turnId": 173,
       "startTime": "18:05",
       "min": 15,
-      "artId": 135,
+      "artId": 161,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2983,7 +2911,7 @@
       "turnId": 174,
       "startTime": "18:20",
       "min": 15,
-      "artId": 136,
+      "artId": 162,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2991,7 +2919,7 @@
       "turnId": 175,
       "startTime": "18:35",
       "min": 15,
-      "artId": 137,
+      "artId": 163,
       "stageId": 6,
       "type": "ライブ"
     },
@@ -2999,7 +2927,7 @@
       "turnId": 176,
       "startTime": "10:45",
       "min": 70,
-      "artId": 40,
+      "artId": 0,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3007,7 +2935,7 @@
       "turnId": 177,
       "startTime": "12:10",
       "min": 70,
-      "artId": 43,
+      "artId": 3,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3015,7 +2943,7 @@
       "turnId": 178,
       "startTime": "13:25",
       "min": 70,
-      "artId": 46,
+      "artId": 6,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3023,7 +2951,7 @@
       "turnId": 179,
       "startTime": "14:55",
       "min": 70,
-      "artId": 49,
+      "artId": 9,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3031,7 +2959,7 @@
       "turnId": 180,
       "startTime": "16:25",
       "min": 70,
-      "artId": 52,
+      "artId": 12,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3039,7 +2967,7 @@
       "turnId": 181,
       "startTime": "18:00",
       "min": 70,
-      "artId": 55,
+      "artId": 15,
       "stageId": 7,
       "type": "特典会"
     },
@@ -3047,7 +2975,7 @@
       "turnId": 182,
       "startTime": "11:10",
       "min": 70,
-      "artId": 41,
+      "artId": 1,
       "stageId": 8,
       "type": "特典会"
     },
@@ -3055,7 +2983,7 @@
       "turnId": 183,
       "startTime": "12:30",
       "min": 70,
-      "artId": 165,
+      "artId": 4,
       "stageId": 8,
       "type": "特典会"
     },
@@ -3063,7 +2991,7 @@
       "turnId": 184,
       "startTime": "13:50",
       "min": 70,
-      "artId": 47,
+      "artId": 7,
       "stageId": 8,
       "type": "特典会"
     },
@@ -3071,7 +2999,7 @@
       "turnId": 185,
       "startTime": "15:25",
       "min": 70,
-      "artId": 50,
+      "artId": 10,
       "stageId": 8,
       "type": "特典会"
     },
@@ -3079,7 +3007,7 @@
       "turnId": 186,
       "startTime": "16:55",
       "min": 70,
-      "artId": 53,
+      "artId": 13,
       "stageId": 8,
       "type": "特典会"
     },
@@ -3087,7 +3015,7 @@
       "turnId": 187,
       "startTime": "11:40",
       "min": 70,
-      "artId": 42,
+      "artId": 2,
       "stageId": 9,
       "type": "特典会"
     },
@@ -3095,7 +3023,7 @@
       "turnId": 188,
       "startTime": "15:55",
       "min": 70,
-      "artId": 166,
+      "artId": 11,
       "stageId": 9,
       "type": "特典会"
     },
@@ -3103,11 +3031,11 @@
       "turnId": 189,
       "startTime": "17:25",
       "min": 70,
-      "artId": 54,
+      "artId": 14,
       "stageId": 9,
       "type": "特典会",
       "collabArtList": [
-        54
+        14
       ],
       "title": "販売のみ",
       "isCombineArrTitle": true
@@ -3116,7 +3044,7 @@
       "turnId": 190,
       "startTime": "19:00",
       "min": 70,
-      "artId": 57,
+      "artId": 17,
       "stageId": 9,
       "type": "特典会"
     },
@@ -3124,7 +3052,7 @@
       "turnId": 191,
       "startTime": "12:50",
       "min": 70,
-      "artId": 60,
+      "artId": 20,
       "stageId": 10,
       "type": "特典会"
     },
@@ -3132,7 +3060,7 @@
       "turnId": 192,
       "startTime": "16:00",
       "min": 70,
-      "artId": 59,
+      "artId": 19,
       "stageId": 10,
       "type": "特典会"
     },
@@ -3140,7 +3068,7 @@
       "turnId": 193,
       "startTime": "17:20",
       "min": 70,
-      "artId": 60,
+      "artId": 20,
       "stageId": 10,
       "type": "特典会"
     },
@@ -3148,7 +3076,7 @@
       "turnId": 194,
       "startTime": "10:50",
       "min": 70,
-      "artId": 0,
+      "artId": 21,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3156,7 +3084,7 @@
       "turnId": 195,
       "startTime": "12:10",
       "min": 70,
-      "artId": 3,
+      "artId": 24,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3164,7 +3092,7 @@
       "turnId": 196,
       "startTime": "13:30",
       "min": 70,
-      "artId": 6,
+      "artId": 27,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3172,7 +3100,7 @@
       "turnId": 197,
       "startTime": "14:50",
       "min": 70,
-      "artId": 9,
+      "artId": 30,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3180,7 +3108,7 @@
       "turnId": 198,
       "startTime": "16:20",
       "min": 70,
-      "artId": 12,
+      "artId": 33,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3188,7 +3116,7 @@
       "turnId": 199,
       "startTime": "17:40",
       "min": 70,
-      "artId": 15,
+      "artId": 36,
       "stageId": 11,
       "type": "特典会"
     },
@@ -3196,7 +3124,7 @@
       "turnId": 200,
       "startTime": "11:15",
       "min": 70,
-      "artId": 1,
+      "artId": 22,
       "stageId": 12,
       "type": "特典会"
     },
@@ -3204,7 +3132,7 @@
       "turnId": 201,
       "startTime": "13:55",
       "min": 70,
-      "artId": 7,
+      "artId": 28,
       "stageId": 12,
       "type": "特典会"
     },
@@ -3212,7 +3140,7 @@
       "turnId": 202,
       "startTime": "15:15",
       "min": 70,
-      "artId": 36,
+      "artId": 57,
       "stageId": 12,
       "type": "特典会"
     },
@@ -3220,7 +3148,7 @@
       "turnId": 203,
       "startTime": "16:45",
       "min": 70,
-      "artId": 13,
+      "artId": 34,
       "stageId": 12,
       "type": "特典会"
     },
@@ -3228,7 +3156,7 @@
       "turnId": 204,
       "startTime": "18:05",
       "min": 70,
-      "artId": 16,
+      "artId": 37,
       "stageId": 12,
       "type": "特典会"
     },
@@ -3236,7 +3164,7 @@
       "turnId": 205,
       "startTime": "11:40",
       "min": 70,
-      "artId": 2,
+      "artId": 23,
       "stageId": 13,
       "type": "特典会"
     },
@@ -3244,7 +3172,7 @@
       "turnId": 206,
       "startTime": "13:00",
       "min": 70,
-      "artId": 5,
+      "artId": 26,
       "stageId": 13,
       "type": "特典会"
     },
@@ -3252,7 +3180,7 @@
       "turnId": 207,
       "startTime": "14:20",
       "min": 70,
-      "artId": 8,
+      "artId": 29,
       "stageId": 13,
       "type": "特典会"
     },
@@ -3260,7 +3188,7 @@
       "turnId": 208,
       "startTime": "15:40",
       "min": 70,
-      "artId": 11,
+      "artId": 32,
       "stageId": 13,
       "type": "特典会"
     },
@@ -3268,7 +3196,7 @@
       "turnId": 209,
       "startTime": "18:30",
       "min": 70,
-      "artId": 17,
+      "artId": 38,
       "stageId": 13,
       "type": "特典会"
     },
@@ -3276,7 +3204,7 @@
       "turnId": 210,
       "startTime": "12:20",
       "min": 70,
-      "artId": 52,
+      "artId": 12,
       "stageId": 14,
       "type": "特典会"
     },
@@ -3284,7 +3212,7 @@
       "turnId": 211,
       "startTime": "15:15",
       "min": 70,
-      "artId": 18,
+      "artId": 39,
       "stageId": 14,
       "type": "特典会"
     },
@@ -3292,7 +3220,7 @@
       "turnId": 212,
       "startTime": "16:35",
       "min": 70,
-      "artId": 19,
+      "artId": 40,
       "stageId": 14,
       "type": "特典会"
     },
@@ -3300,7 +3228,7 @@
       "turnId": 213,
       "startTime": "10:55",
       "min": 70,
-      "artId": 20,
+      "artId": 41,
       "stageId": 15,
       "type": "特典会"
     },
@@ -3308,7 +3236,7 @@
       "turnId": 214,
       "startTime": "12:15",
       "min": 70,
-      "artId": 23,
+      "artId": 44,
       "stageId": 15,
       "type": "特典会"
     },
@@ -3316,7 +3244,7 @@
       "turnId": 215,
       "startTime": "13:35",
       "min": 70,
-      "artId": 26,
+      "artId": 47,
       "stageId": 15,
       "type": "特典会"
     },
@@ -3324,7 +3252,7 @@
       "turnId": 216,
       "startTime": "14:55",
       "min": 70,
-      "artId": 29,
+      "artId": 50,
       "stageId": 15,
       "type": "特典会"
     },
@@ -3332,7 +3260,7 @@
       "turnId": 217,
       "startTime": "17:45",
       "min": 70,
-      "artId": 35,
+      "artId": 56,
       "stageId": 15,
       "type": "特典会"
     },
@@ -3340,7 +3268,7 @@
       "turnId": 218,
       "startTime": "12:40",
       "min": 70,
-      "artId": 24,
+      "artId": 45,
       "stageId": 16,
       "type": "特典会"
     },
@@ -3348,7 +3276,7 @@
       "turnId": 219,
       "startTime": "14:00",
       "min": 70,
-      "artId": 27,
+      "artId": 48,
       "stageId": 16,
       "type": "特典会"
     },
@@ -3356,7 +3284,7 @@
       "turnId": 220,
       "startTime": "15:20",
       "min": 70,
-      "artId": 30,
+      "artId": 51,
       "stageId": 16,
       "type": "特典会"
     },
@@ -3364,7 +3292,7 @@
       "turnId": 221,
       "startTime": "16:50",
       "min": 70,
-      "artId": 33,
+      "artId": 54,
       "stageId": 16,
       "type": "特典会"
     },
@@ -3372,7 +3300,7 @@
       "turnId": 222,
       "startTime": "11:45",
       "min": 70,
-      "artId": 22,
+      "artId": 43,
       "stageId": 17,
       "type": "特典会"
     },
@@ -3380,7 +3308,7 @@
       "turnId": 223,
       "startTime": "13:05",
       "min": 70,
-      "artId": 25,
+      "artId": 46,
       "stageId": 17,
       "type": "特典会"
     },
@@ -3388,7 +3316,7 @@
       "turnId": 224,
       "startTime": "14:25",
       "min": 70,
-      "artId": 28,
+      "artId": 49,
       "stageId": 17,
       "type": "特典会"
     },
@@ -3396,7 +3324,7 @@
       "turnId": 225,
       "startTime": "17:15",
       "min": 70,
-      "artId": 34,
+      "artId": 55,
       "stageId": 17,
       "type": "特典会"
     },
@@ -3404,7 +3332,7 @@
       "turnId": 226,
       "startTime": "18:35",
       "min": 70,
-      "artId": 37,
+      "artId": 58,
       "stageId": 17,
       "type": "特典会"
     },
@@ -3412,7 +3340,7 @@
       "turnId": 227,
       "startTime": "13:30",
       "min": 70,
-      "artId": 17,
+      "artId": 38,
       "stageId": 18,
       "type": "特典会"
     },
@@ -3420,7 +3348,7 @@
       "turnId": 228,
       "startTime": "15:30",
       "min": 70,
-      "artId": 38,
+      "artId": 59,
       "stageId": 18,
       "type": "特典会"
     },
@@ -3428,7 +3356,7 @@
       "turnId": 229,
       "startTime": "16:50",
       "min": 70,
-      "artId": 39,
+      "artId": 60,
       "stageId": 18,
       "type": "特典会"
     },
@@ -3564,7 +3492,7 @@
       "turnId": 246,
       "startTime": "13:10",
       "min": 70,
-      "artId": 167,
+      "artId": 68,
       "stageId": 22,
       "type": "特典会"
     },
@@ -3588,7 +3516,7 @@
       "turnId": 249,
       "startTime": "17:40",
       "min": 70,
-      "artId": 168,
+      "artId": 80,
       "stageId": 22,
       "type": "特典会"
     },
@@ -3620,7 +3548,7 @@
       "turnId": 253,
       "startTime": "12:15",
       "min": 70,
-      "artId": 169,
+      "artId": 91,
       "stageId": 24,
       "type": "特典会"
     },
@@ -3788,7 +3716,7 @@
       "turnId": 274,
       "startTime": "17:45",
       "min": 70,
-      "artId": 170,
+      "artId": 106,
       "stageId": 27,
       "type": "特典会"
     },
@@ -3820,7 +3748,7 @@
       "turnId": 278,
       "startTime": "12:00",
       "min": 70,
-      "artId": 142,
+      "artId": 115,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3828,7 +3756,7 @@
       "turnId": 279,
       "startTime": "13:20",
       "min": 70,
-      "artId": 147,
+      "artId": 120,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3836,7 +3764,7 @@
       "turnId": 280,
       "startTime": "14:40",
       "min": 70,
-      "artId": 39,
+      "artId": 60,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3844,7 +3772,7 @@
       "turnId": 281,
       "startTime": "16:25",
       "min": 70,
-      "artId": 153,
+      "artId": 126,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3852,7 +3780,7 @@
       "turnId": 282,
       "startTime": "17:45",
       "min": 70,
-      "artId": 158,
+      "artId": 131,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3860,7 +3788,7 @@
       "turnId": 283,
       "startTime": "19:00",
       "min": 70,
-      "artId": 163,
+      "artId": 136,
       "stageId": 29,
       "type": "特典会"
     },
@@ -3868,7 +3796,7 @@
       "turnId": 284,
       "startTime": "10:55",
       "min": 70,
-      "artId": 171,
+      "artId": 164,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3876,7 +3804,7 @@
       "turnId": 285,
       "startTime": "12:15",
       "min": 70,
-      "artId": 143,
+      "artId": 116,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3884,7 +3812,7 @@
       "turnId": 286,
       "startTime": "13:35",
       "min": 70,
-      "artId": 148,
+      "artId": 121,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3892,7 +3820,7 @@
       "turnId": 287,
       "startTime": "14:55",
       "min": 70,
-      "artId": 16,
+      "artId": 37,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3900,7 +3828,7 @@
       "turnId": 288,
       "startTime": "16:40",
       "min": 70,
-      "artId": 154,
+      "artId": 127,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3908,7 +3836,7 @@
       "turnId": 289,
       "startTime": "18:00",
       "min": 70,
-      "artId": 159,
+      "artId": 132,
       "stageId": 30,
       "type": "特典会"
     },
@@ -3916,7 +3844,7 @@
       "turnId": 290,
       "startTime": "11:10",
       "min": 70,
-      "artId": 139,
+      "artId": 112,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3924,7 +3852,7 @@
       "turnId": 291,
       "startTime": "12:30",
       "min": 70,
-      "artId": 144,
+      "artId": 117,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3932,7 +3860,7 @@
       "turnId": 292,
       "startTime": "13:50",
       "min": 70,
-      "artId": 149,
+      "artId": 122,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3940,7 +3868,7 @@
       "turnId": 293,
       "startTime": "15:25",
       "min": 70,
-      "artId": 57,
+      "artId": 17,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3948,7 +3876,7 @@
       "turnId": 294,
       "startTime": "16:55",
       "min": 70,
-      "artId": 155,
+      "artId": 128,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3956,7 +3884,7 @@
       "turnId": 295,
       "startTime": "18:15",
       "min": 70,
-      "artId": 160,
+      "artId": 133,
       "stageId": 31,
       "type": "特典会"
     },
@@ -3964,7 +3892,7 @@
       "turnId": 296,
       "startTime": "11:25",
       "min": 70,
-      "artId": 140,
+      "artId": 113,
       "stageId": 32,
       "type": "特典会"
     },
@@ -3972,7 +3900,7 @@
       "turnId": 297,
       "startTime": "12:45",
       "min": 70,
-      "artId": 145,
+      "artId": 118,
       "stageId": 32,
       "type": "特典会"
     },
@@ -3988,7 +3916,7 @@
       "turnId": 299,
       "startTime": "17:10",
       "min": 70,
-      "artId": 173,
+      "artId": 129,
       "stageId": 32,
       "type": "特典会"
     },
@@ -3996,7 +3924,7 @@
       "turnId": 300,
       "startTime": "18:30",
       "min": 75,
-      "artId": 161,
+      "artId": 134,
       "stageId": 32,
       "type": "特典会"
     },
@@ -4004,7 +3932,7 @@
       "turnId": 301,
       "startTime": "11:40",
       "min": 70,
-      "artId": 141,
+      "artId": 114,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4012,7 +3940,7 @@
       "turnId": 302,
       "startTime": "13:00",
       "min": 70,
-      "artId": 172,
+      "artId": 119,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4020,7 +3948,7 @@
       "turnId": 303,
       "startTime": "14:20",
       "min": 70,
-      "artId": 151,
+      "artId": 124,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4028,7 +3956,7 @@
       "turnId": 304,
       "startTime": "16:10",
       "min": 70,
-      "artId": 152,
+      "artId": 125,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4036,7 +3964,7 @@
       "turnId": 305,
       "startTime": "17:35",
       "min": 70,
-      "artId": 157,
+      "artId": 130,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4044,7 +3972,7 @@
       "turnId": 306,
       "startTime": "18:55",
       "min": 70,
-      "artId": 162,
+      "artId": 135,
       "stageId": 33,
       "type": "特典会"
     },
@@ -4052,7 +3980,7 @@
       "turnId": 307,
       "startTime": "10:45",
       "min": 70,
-      "artId": 112,
+      "artId": 137,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4060,7 +3988,7 @@
       "turnId": 308,
       "startTime": "12:05",
       "min": 70,
-      "artId": 117,
+      "artId": 142,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4068,7 +3996,7 @@
       "turnId": 309,
       "startTime": "13:25",
       "min": 70,
-      "artId": 175,
+      "artId": 147,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4076,7 +4004,7 @@
       "turnId": 310,
       "startTime": "14:45",
       "min": 70,
-      "artId": 126,
+      "artId": 152,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4092,7 +4020,7 @@
       "turnId": 312,
       "startTime": "17:35",
       "min": 70,
-      "artId": 131,
+      "artId": 157,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4100,7 +4028,7 @@
       "turnId": 313,
       "startTime": "18:55",
       "min": 70,
-      "artId": 136,
+      "artId": 162,
       "stageId": 34,
       "type": "特典会"
     },
@@ -4108,7 +4036,7 @@
       "turnId": 314,
       "startTime": "11:00",
       "min": 70,
-      "artId": 164,
+      "artId": 138,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4116,7 +4044,7 @@
       "turnId": 315,
       "startTime": "12:20",
       "min": 70,
-      "artId": 113,
+      "artId": 143,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4124,7 +4052,7 @@
       "turnId": 316,
       "startTime": "13:40",
       "min": 70,
-      "artId": 122,
+      "artId": 148,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4132,7 +4060,7 @@
       "turnId": 317,
       "startTime": "15:00",
       "min": 70,
-      "artId": 127,
+      "artId": 153,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4140,7 +4068,7 @@
       "turnId": 318,
       "startTime": "16:30",
       "min": 70,
-      "artId": 40,
+      "artId": 0,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4148,7 +4076,7 @@
       "turnId": 319,
       "startTime": "17:50",
       "min": 70,
-      "artId": 132,
+      "artId": 158,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4156,7 +4084,7 @@
       "turnId": 320,
       "startTime": "19:05",
       "min": 70,
-      "artId": 137,
+      "artId": 163,
       "stageId": 35,
       "type": "特典会"
     },
@@ -4164,7 +4092,7 @@
       "turnId": 321,
       "startTime": "11:15",
       "min": 70,
-      "artId": 114,
+      "artId": 139,
       "stageId": 36,
       "type": "特典会"
     },
@@ -4172,7 +4100,7 @@
       "turnId": 322,
       "startTime": "12:35",
       "min": 70,
-      "artId": 118,
+      "artId": 144,
       "stageId": 36,
       "type": "特典会"
     },
@@ -4180,7 +4108,7 @@
       "turnId": 323,
       "startTime": "13:55",
       "min": 70,
-      "artId": 123,
+      "artId": 149,
       "stageId": 36,
       "type": "特典会"
     },
@@ -4188,7 +4116,7 @@
       "turnId": 324,
       "startTime": "15:15",
       "min": 70,
-      "artId": 128,
+      "artId": 154,
       "stageId": 36,
       "type": "特典会"
     },
@@ -4196,7 +4124,7 @@
       "turnId": 325,
       "startTime": "18:05",
       "min": 70,
-      "artId": 133,
+      "artId": 159,
       "stageId": 36,
       "type": "特典会"
     },
@@ -4204,7 +4132,7 @@
       "turnId": 326,
       "startTime": "11:30",
       "min": 70,
-      "artId": 115,
+      "artId": 140,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4212,7 +4140,7 @@
       "turnId": 327,
       "startTime": "12:50",
       "min": 70,
-      "artId": 119,
+      "artId": 145,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4220,7 +4148,7 @@
       "turnId": 328,
       "startTime": "14:10",
       "min": 70,
-      "artId": 124,
+      "artId": 150,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4228,7 +4156,7 @@
       "turnId": 329,
       "startTime": "15:30",
       "min": 70,
-      "artId": 129,
+      "artId": 155,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4236,7 +4164,7 @@
       "turnId": 330,
       "startTime": "17:00",
       "min": 70,
-      "artId": 27,
+      "artId": 48,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4244,7 +4172,7 @@
       "turnId": 331,
       "startTime": "18:20",
       "min": 70,
-      "artId": 134,
+      "artId": 160,
       "stageId": 37,
       "type": "特典会"
     },
@@ -4252,7 +4180,7 @@
       "turnId": 332,
       "startTime": "11:45",
       "min": 70,
-      "artId": 174,
+      "artId": 141,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4260,7 +4188,7 @@
       "turnId": 333,
       "startTime": "13:05",
       "min": 70,
-      "artId": 120,
+      "artId": 146,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4268,7 +4196,7 @@
       "turnId": 334,
       "startTime": "14:25",
       "min": 70,
-      "artId": 125,
+      "artId": 151,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4276,7 +4204,7 @@
       "turnId": 335,
       "startTime": "15:45",
       "min": 70,
-      "artId": 176,
+      "artId": 156,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4284,7 +4212,7 @@
       "turnId": 336,
       "startTime": "17:15",
       "min": 70,
-      "artId": 41,
+      "artId": 1,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4292,7 +4220,7 @@
       "turnId": 337,
       "startTime": "18:40",
       "min": 70,
-      "artId": 135,
+      "artId": 161,
       "stageId": 38,
       "type": "特典会"
     },
@@ -4308,7 +4236,7 @@
       "turnId": 339,
       "startTime": "11:20",
       "min": 70,
-      "artId": 150,
+      "artId": 123,
       "stageId": 18,
       "type": "特典会"
     },
@@ -4316,7 +4244,7 @@
       "turnId": 340,
       "startTime": "12:05",
       "min": 60,
-      "artId": 39,
+      "artId": 60,
       "stageId": 40,
       "type": "特典会"
     },
@@ -4324,7 +4252,7 @@
       "turnId": 341,
       "startTime": "14:10",
       "min": 60,
-      "artId": 3,
+      "artId": 24,
       "stageId": 40,
       "type": "特典会"
     },
@@ -4340,7 +4268,7 @@
       "turnId": 343,
       "startTime": "16:50",
       "min": 60,
-      "artId": 30,
+      "artId": 51,
       "stageId": 40,
       "type": "特典会"
     },
@@ -4348,7 +4276,7 @@
       "turnId": 344,
       "startTime": "18:45",
       "min": 60,
-      "artId": 41,
+      "artId": 1,
       "stageId": 40,
       "type": "特典会"
     },
@@ -4364,7 +4292,7 @@
       "turnId": 346,
       "startTime": "13:10",
       "min": 60,
-      "artId": 42,
+      "artId": 2,
       "stageId": 41,
       "type": "特典会"
     },
@@ -4372,7 +4300,7 @@
       "turnId": 347,
       "startTime": "15:10",
       "min": 60,
-      "artId": 55,
+      "artId": 15,
       "stageId": 41,
       "type": "特典会"
     },
@@ -4380,7 +4308,7 @@
       "turnId": 348,
       "startTime": "16:25",
       "min": 60,
-      "artId": 49,
+      "artId": 9,
       "stageId": 41,
       "type": "特典会"
     },
@@ -4404,7 +4332,7 @@
       "turnId": 351,
       "startTime": "12:20",
       "min": 60,
-      "artId": 16,
+      "artId": 37,
       "stageId": 42,
       "type": "特典会"
     },
@@ -4412,7 +4340,7 @@
       "turnId": 352,
       "startTime": "13:45",
       "min": 60,
-      "artId": 23,
+      "artId": 44,
       "stageId": 42,
       "type": "特典会"
     },
@@ -4420,7 +4348,7 @@
       "turnId": 353,
       "startTime": "14:55",
       "min": 60,
-      "artId": 46,
+      "artId": 6,
       "stageId": 42,
       "type": "特典会"
     },
@@ -4428,7 +4356,7 @@
       "turnId": 354,
       "startTime": "16:00",
       "min": 60,
-      "artId": 161,
+      "artId": 134,
       "stageId": 42,
       "type": "特典会"
     },
@@ -4436,7 +4364,7 @@
       "turnId": 355,
       "startTime": "17:10",
       "min": 60,
-      "artId": 11,
+      "artId": 32,
       "stageId": 42,
       "type": "特典会"
     },
@@ -4452,7 +4380,7 @@
       "turnId": 357,
       "startTime": "11:45",
       "min": 60,
-      "artId": 151,
+      "artId": 124,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4460,7 +4388,7 @@
       "turnId": 358,
       "startTime": "13:00",
       "min": 60,
-      "artId": 36,
+      "artId": 57,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4468,7 +4396,7 @@
       "turnId": 359,
       "startTime": "14:05",
       "min": 60,
-      "artId": 33,
+      "artId": 54,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4476,7 +4404,7 @@
       "turnId": 360,
       "startTime": "15:50",
       "min": 60,
-      "artId": 8,
+      "artId": 29,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4484,7 +4412,7 @@
       "turnId": 361,
       "startTime": "17:40",
       "min": 60,
-      "artId": 152,
+      "artId": 125,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4492,7 +4420,7 @@
       "turnId": 362,
       "startTime": "18:45",
       "min": 60,
-      "artId": 34,
+      "artId": 55,
       "stageId": 43,
       "type": "特典会"
     },
@@ -4500,7 +4428,7 @@
       "turnId": 363,
       "startTime": "11:05",
       "min": 60,
-      "artId": 122,
+      "artId": 148,
       "stageId": 44,
       "type": "特典会"
     },
@@ -4516,7 +4444,7 @@
       "turnId": 365,
       "startTime": "14:00",
       "min": 60,
-      "artId": 38,
+      "artId": 59,
       "stageId": 44,
       "type": "特典会"
     },
@@ -4540,7 +4468,7 @@
       "turnId": 368,
       "startTime": "18:30",
       "min": 60,
-      "artId": 27,
+      "artId": 48,
       "stageId": 44,
       "type": "特典会"
     },
@@ -4548,7 +4476,7 @@
       "turnId": 369,
       "startTime": "10:45",
       "min": 60,
-      "artId": 147,
+      "artId": 120,
       "stageId": 45,
       "type": "特典会"
     },
@@ -4572,7 +4500,7 @@
       "turnId": 372,
       "startTime": "15:10",
       "min": 60,
-      "artId": 158,
+      "artId": 131,
       "stageId": 45,
       "type": "特典会"
     },
@@ -4580,7 +4508,7 @@
       "turnId": 373,
       "startTime": "16:35",
       "min": 60,
-      "artId": 137,
+      "artId": 163,
       "stageId": 45,
       "type": "特典会"
     },
@@ -4596,7 +4524,7 @@
       "turnId": 375,
       "startTime": "11:00",
       "min": 60,
-      "artId": 148,
+      "artId": 121,
       "stageId": 46,
       "type": "特典会"
     },
@@ -4604,7 +4532,7 @@
       "turnId": 376,
       "startTime": "13:00",
       "min": 60,
-      "artId": 115,
+      "artId": 140,
       "stageId": 46,
       "type": "特典会"
     },
@@ -4612,7 +4540,7 @@
       "turnId": 377,
       "startTime": "14:10",
       "min": 60,
-      "artId": 24,
+      "artId": 45,
       "stageId": 46,
       "type": "特典会"
     },
@@ -4628,7 +4556,7 @@
       "turnId": 379,
       "startTime": "16:30",
       "min": 60,
-      "artId": 3,
+      "artId": 24,
       "stageId": 46,
       "type": "特典会"
     },
@@ -4644,7 +4572,7 @@
       "turnId": 381,
       "startTime": "10:30",
       "min": 60,
-      "artId": 120,
+      "artId": 146,
       "stageId": 47,
       "type": "特典会"
     },
@@ -4660,7 +4588,7 @@
       "turnId": 383,
       "startTime": "12:55",
       "min": 60,
-      "artId": 140,
+      "artId": 113,
       "stageId": 47,
       "type": "特典会"
     },
@@ -4676,7 +4604,7 @@
       "turnId": 385,
       "startTime": "15:25",
       "min": 60,
-      "artId": 159,
+      "artId": 132,
       "stageId": 47,
       "type": "特典会"
     },
@@ -4692,7 +4620,7 @@
       "turnId": 387,
       "startTime": "18:25",
       "min": 60,
-      "artId": 155,
+      "artId": 128,
       "stageId": 47,
       "type": "特典会"
     },
@@ -4708,7 +4636,7 @@
       "turnId": 389,
       "startTime": "13:45",
       "min": 60,
-      "artId": 143,
+      "artId": 116,
       "stageId": 48,
       "type": "特典会"
     },
@@ -4716,7 +4644,7 @@
       "turnId": 390,
       "startTime": "15:00",
       "min": 60,
-      "artId": 35,
+      "artId": 56,
       "stageId": 48,
       "type": "特典会"
     },
@@ -4724,7 +4652,7 @@
       "turnId": 391,
       "startTime": "16:20",
       "min": 60,
-      "artId": 136,
+      "artId": 162,
       "stageId": 48,
       "type": "特典会"
     },
@@ -4732,7 +4660,7 @@
       "turnId": 392,
       "startTime": "17:35",
       "min": 60,
-      "artId": 125,
+      "artId": 151,
       "stageId": 48,
       "type": "特典会"
     },
@@ -4740,7 +4668,7 @@
       "turnId": 393,
       "startTime": "12:45",
       "min": 60,
-      "artId": 1,
+      "artId": 22,
       "stageId": 49,
       "type": "特典会"
     },
@@ -4748,7 +4676,7 @@
       "turnId": 394,
       "startTime": "14:00",
       "min": 60,
-      "artId": 144,
+      "artId": 117,
       "stageId": 49,
       "type": "特典会"
     },
@@ -4764,7 +4692,7 @@
       "turnId": 396,
       "startTime": "17:55",
       "min": 60,
-      "artId": 52,
+      "artId": 12,
       "stageId": 49,
       "type": "特典会"
     },
@@ -4772,7 +4700,7 @@
       "turnId": 397,
       "startTime": "19:00",
       "min": 60,
-      "artId": 124,
+      "artId": 150,
       "stageId": 49,
       "type": "特典会"
     },
@@ -4796,7 +4724,7 @@
       "turnId": 400,
       "startTime": "14:55",
       "min": 60,
-      "artId": 157,
+      "artId": 130,
       "stageId": 50,
       "type": "特典会"
     },
@@ -4820,7 +4748,7 @@
       "turnId": 403,
       "startTime": "12:30",
       "min": 60,
-      "artId": 164,
+      "artId": 138,
       "stageId": 51,
       "type": "特典会"
     },
@@ -4828,7 +4756,7 @@
       "turnId": 404,
       "startTime": "13:35",
       "min": 60,
-      "artId": 117,
+      "artId": 142,
       "stageId": 51,
       "type": "特典会"
     },
@@ -4836,7 +4764,7 @@
       "turnId": 405,
       "startTime": "15:00",
       "min": 60,
-      "artId": 131,
+      "artId": 157,
       "stageId": 51,
       "type": "特典会"
     },
@@ -4844,7 +4772,7 @@
       "turnId": 406,
       "startTime": "16:05",
       "min": 60,
-      "artId": 135,
+      "artId": 161,
       "stageId": 51,
       "type": "特典会"
     },
@@ -4852,7 +4780,7 @@
       "turnId": 407,
       "startTime": "18:10",
       "min": 60,
-      "artId": 154,
+      "artId": 127,
       "stageId": 51,
       "type": "特典会"
     },
@@ -4860,7 +4788,7 @@
       "turnId": 408,
       "startTime": "12:25",
       "min": 60,
-      "artId": 20,
+      "artId": 41,
       "stageId": 52,
       "type": "特典会"
     },
@@ -4868,7 +4796,7 @@
       "turnId": 409,
       "startTime": "13:30",
       "min": 60,
-      "artId": 142,
+      "artId": 115,
       "stageId": 52,
       "type": "特典会"
     },
@@ -4876,7 +4804,7 @@
       "turnId": 410,
       "startTime": "15:15",
       "min": 60,
-      "artId": 132,
+      "artId": 158,
       "stageId": 52,
       "type": "特典会"
     },
@@ -4884,7 +4812,7 @@
       "turnId": 411,
       "startTime": "17:00",
       "min": 60,
-      "artId": 129,
+      "artId": 155,
       "stageId": 52,
       "type": "特典会"
     },
@@ -4900,7 +4828,7 @@
       "turnId": 413,
       "startTime": "19:10",
       "min": 60,
-      "artId": 15,
+      "artId": 36,
       "stageId": 52,
       "type": "特典会"
     },
@@ -4924,7 +4852,7 @@
       "turnId": 416,
       "startTime": "15:30",
       "min": 60,
-      "artId": 6,
+      "artId": 27,
       "stageId": 53,
       "type": "特典会"
     },
@@ -4940,7 +4868,7 @@
       "turnId": 418,
       "startTime": "17:55",
       "min": 60,
-      "artId": 153,
+      "artId": 126,
       "stageId": 53,
       "type": "特典会"
     },
@@ -4964,7 +4892,7 @@
       "turnId": 421,
       "startTime": "15:30",
       "min": 60,
-      "artId": 133,
+      "artId": 159,
       "stageId": 54,
       "type": "特典会"
     },
@@ -4972,7 +4900,7 @@
       "turnId": 422,
       "startTime": "16:45",
       "min": 60,
-      "artId": 128,
+      "artId": 154,
       "stageId": 54,
       "type": "特典会"
     },
@@ -4988,7 +4916,7 @@
       "turnId": 424,
       "startTime": "13:15",
       "min": 60,
-      "artId": 112,
+      "artId": 137,
       "stageId": 55,
       "type": "特典会"
     },
@@ -4996,7 +4924,7 @@
       "turnId": 425,
       "startTime": "14:35",
       "min": 60,
-      "artId": 25,
+      "artId": 46,
       "stageId": 55,
       "type": "特典会"
     },
@@ -5004,7 +4932,7 @@
       "turnId": 426,
       "startTime": "15:40",
       "min": 60,
-      "artId": 160,
+      "artId": 133,
       "stageId": 55,
       "type": "特典会"
     },
@@ -5020,7 +4948,7 @@
       "turnId": 428,
       "startTime": "18:15",
       "min": 60,
-      "artId": 150,
+      "artId": 123,
       "stageId": 55,
       "type": "特典会"
     },
@@ -5028,7 +4956,7 @@
       "turnId": 429,
       "startTime": "13:10",
       "min": 60,
-      "artId": 2,
+      "artId": 23,
       "stageId": 56,
       "type": "特典会"
     },
@@ -5036,7 +4964,7 @@
       "turnId": 430,
       "startTime": "14:15",
       "min": 60,
-      "artId": 145,
+      "artId": 118,
       "stageId": 56,
       "type": "特典会"
     },
@@ -5052,7 +4980,7 @@
       "turnId": 432,
       "startTime": "17:00",
       "min": 60,
-      "artId": 123,
+      "artId": 149,
       "stageId": 56,
       "type": "特典会"
     },
@@ -5060,7 +4988,7 @@
       "turnId": 433,
       "startTime": "13:10",
       "min": 60,
-      "artId": 141,
+      "artId": 114,
       "stageId": 57,
       "type": "特典会"
     },
@@ -5068,7 +4996,7 @@
       "turnId": 434,
       "startTime": "14:20",
       "min": 60,
-      "artId": 119,
+      "artId": 145,
       "stageId": 57,
       "type": "特典会"
     },
@@ -5076,7 +5004,7 @@
       "turnId": 435,
       "startTime": "15:45",
       "min": 60,
-      "artId": 134,
+      "artId": 160,
       "stageId": 57,
       "type": "特典会"
     },
@@ -5100,7 +5028,7 @@
       "turnId": 438,
       "startTime": "12:45",
       "min": 60,
-      "artId": 114,
+      "artId": 139,
       "stageId": 58,
       "type": "特典会"
     },
@@ -5116,7 +5044,7 @@
       "turnId": 440,
       "startTime": "15:50",
       "min": 60,
-      "artId": 37,
+      "artId": 58,
       "stageId": 58,
       "type": "特典会"
     },
@@ -5140,7 +5068,7 @@
       "turnId": 443,
       "startTime": "12:40",
       "min": 60,
-      "artId": 139,
+      "artId": 112,
       "stageId": 59,
       "type": "特典会"
     },
@@ -5156,7 +5084,7 @@
       "turnId": 445,
       "startTime": "15:00",
       "min": 60,
-      "artId": 19,
+      "artId": 40,
       "stageId": 59,
       "type": "特典会"
     },
@@ -5172,7 +5100,7 @@
       "turnId": 447,
       "startTime": "17:15",
       "min": 60,
-      "artId": 127,
+      "artId": 153,
       "stageId": 59,
       "type": "特典会"
     },
@@ -5180,7 +5108,7 @@
       "turnId": 448,
       "startTime": "18:20",
       "min": 60,
-      "artId": 9,
+      "artId": 30,
       "stageId": 59,
       "type": "特典会"
     },
@@ -5188,7 +5116,7 @@
       "turnId": 449,
       "startTime": "12:20",
       "min": 60,
-      "artId": 0,
+      "artId": 21,
       "stageId": 60,
       "type": "特典会"
     },
@@ -5204,7 +5132,7 @@
       "turnId": 451,
       "startTime": "15:05",
       "min": 60,
-      "artId": 26,
+      "artId": 47,
       "stageId": 60,
       "type": "特典会"
     },
@@ -5212,7 +5140,7 @@
       "turnId": 452,
       "startTime": "16:15",
       "min": 60,
-      "artId": 162,
+      "artId": 135,
       "stageId": 60,
       "type": "特典会"
     },
@@ -5220,7 +5148,7 @@
       "turnId": 453,
       "startTime": "17:20",
       "min": 60,
-      "artId": 29,
+      "artId": 50,
       "stageId": 60,
       "type": "特典会"
     },
@@ -5228,7 +5156,7 @@
       "turnId": 454,
       "startTime": "18:25",
       "min": 60,
-      "artId": 28,
+      "artId": 49,
       "stageId": 60,
       "type": "特典会"
     },
@@ -5244,7 +5172,7 @@
       "turnId": 456,
       "startTime": "14:05",
       "min": 60,
-      "artId": 118,
+      "artId": 144,
       "stageId": 61,
       "type": "特典会"
     },
@@ -5268,7 +5196,7 @@
       "turnId": 459,
       "startTime": "17:40",
       "min": 60,
-      "artId": 126,
+      "artId": 152,
       "stageId": 61,
       "type": "特典会"
     },
@@ -5284,7 +5212,7 @@
       "turnId": 461,
       "startTime": "11:50",
       "min": 60,
-      "artId": 32,
+      "artId": 53,
       "stageId": 62,
       "type": "特典会"
     },
@@ -5292,7 +5220,7 @@
       "turnId": 462,
       "startTime": "13:00",
       "min": 60,
-      "artId": 4,
+      "artId": 25,
       "stageId": 62,
       "type": "特典会"
     },
@@ -5300,7 +5228,7 @@
       "turnId": 463,
       "startTime": "14:20",
       "min": 60,
-      "artId": 14,
+      "artId": 35,
       "stageId": 62,
       "type": "特典会"
     },
@@ -5308,7 +5236,7 @@
       "turnId": 464,
       "startTime": "15:45",
       "min": 60,
-      "artId": 10,
+      "artId": 31,
       "stageId": 62,
       "type": "特典会"
     },
@@ -5316,7 +5244,7 @@
       "turnId": 465,
       "startTime": "17:00",
       "min": 60,
-      "artId": 58,
+      "artId": 18,
       "stageId": 62,
       "type": "特典会"
     },
@@ -5332,7 +5260,7 @@
       "turnId": 467,
       "startTime": "11:50",
       "min": 60,
-      "artId": 21,
+      "artId": 42,
       "stageId": 63,
       "type": "特典会"
     },
@@ -5340,7 +5268,7 @@
       "turnId": 468,
       "startTime": "13:00",
       "min": 60,
-      "artId": 45,
+      "artId": 5,
       "stageId": 63,
       "type": "特典会"
     },
@@ -5348,7 +5276,7 @@
       "turnId": 469,
       "startTime": "14:20",
       "min": 60,
-      "artId": 48,
+      "artId": 8,
       "stageId": 63,
       "type": "特典会"
     },
@@ -5356,7 +5284,7 @@
       "turnId": 470,
       "startTime": "15:45",
       "min": 60,
-      "artId": 56,
+      "artId": 16,
       "stageId": 63,
       "type": "特典会"
     },
@@ -5372,7 +5300,7 @@
       "turnId": 472,
       "startTime": "15:45",
       "min": 60,
-      "artId": 31,
+      "artId": 52,
       "stageId": 17,
       "type": "特典会"
     },
@@ -5380,7 +5308,7 @@
       "turnId": 473,
       "startTime": "10:10",
       "min": 25,
-      "artId": 171,
+      "artId": 164,
       "stageId": 5,
       "type": "ライブ"
     }
