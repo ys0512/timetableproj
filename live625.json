@@ -1,16 +1,10 @@
 ﻿{
   "liveId": 625,
-  "jsonVersion": 3,
+  "jsonVersion": 5,
   "notificationVersion": "1",
   "notification": "",
   "openTime": "9",
   "closeTime": "23",
-  "setList": {
-    "url": "https://idol-schedule.com/fes-setlist/hngsonic-260725/day2/"
-  },
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
   "artList": [
     {
       "artId": 0,
@@ -26,11 +20,15 @@
     },
     {
       "artId": 2,
-      "name": "Ayumu (Zwei)"
+      "name": "Ayumu (Zwei)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 3,
-      "name": "Ceui"
+      "name": "Ceui",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 4,
@@ -40,7 +38,9 @@
     },
     {
       "artId": 5,
-      "name": "DJシーザー"
+      "name": "DJシーザー",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 6,
@@ -92,11 +92,15 @@
     },
     {
       "artId": 14,
-      "name": "Lily"
+      "name": "Lily",
+      "groupId": 6322,
+      "aliasId": 6747
     },
     {
       "artId": 15,
-      "name": "LiveRevolt (FIREVOLT)"
+      "name": "LiveRevolt (FIREVOLT)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 16,
@@ -142,7 +146,9 @@
     },
     {
       "artId": 23,
-      "name": "RiR!-MAR! from YUM!-TUK!"
+      "name": "RiR!-MAR! from YUM!-TUK!",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 24,
@@ -212,17 +218,21 @@
     },
     {
       "artId": 35,
-      "name": "せいちゅん-SayTune"
+      "name": "せいちゅん-SayTune",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 36,
       "name": "まりえ(45)",
-      "groupId": 3082,
-      "aliasId": 173488
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 37,
-      "name": "まりえ(45) feat 桃菜&せな"
+      "name": "まりえ(45) feat 桃菜&せな",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 38,
@@ -286,7 +296,9 @@
     },
     {
       "artId": 48,
-      "name": "下川みくに"
+      "name": "下川みくに",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 49,
@@ -302,7 +314,9 @@
     },
     {
       "artId": 51,
-      "name": "吉川友"
+      "name": "吉川友",
+      "groupId": 3875,
+      "aliasId": 4231
     },
     {
       "artId": 52,
@@ -312,7 +326,9 @@
     },
     {
       "artId": 53,
-      "name": "工藤真由"
+      "name": "工藤真由",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 54,
@@ -334,7 +350,9 @@
     },
     {
       "artId": 57,
-      "name": "松澤由実"
+      "name": "松澤由実",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 58,
