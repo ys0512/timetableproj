@@ -1,19 +1,14 @@
 ﻿{
   "liveId": 621,
-  "jsonVersion": 22,
-  "notificationVersion": "11",
-  "notification": "SKY STAGEは雨により一部ステージが中止となりました。再開時刻など、公式アナウンスをご確認ください。ユーザーによる遅延時間の投稿も可能です。\n【お願い】セトリの投稿にご協力よろしくお願いします。各出番枠を長押しで「セトリ」ボタンが表示されます。\n（8/1）全168組分の特典会情報を追加しました。",
+  "jsonVersion": 24,
+  "notificationVersion": "10",
+  "notification": "【お願い】セトリの投稿にご協力よろしくお願いします。各出番枠を長押しで「セトリ」ボタンが表示されます。\n（8/1）全168組分の特典会情報を追加しました。",
   "report_type": "community",
-  "restriction_vote": true,
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
   "openTime": "9",
   "closeTime": "23",
-  "hasArtistSns": true,
-  "setList": {
-    "url": "https://idol-schedule.com/fes-setlist/tif2026/day2/"
-  },
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
   "artList": [
     {
       "artId": 0,
@@ -53,7 +48,9 @@
     },
     {
       "artId": 6,
-      "name": "CYBERJAPAN DANCERS"
+      "name": "CYBERJAPAN DANCERS",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 7,
@@ -267,11 +264,15 @@
     },
     {
       "artId": 42,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 43,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 44,
@@ -305,7 +306,9 @@
     },
     {
       "artId": 49,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 50,
@@ -417,7 +420,9 @@
     },
     {
       "artId": 68,
-      "name": "きらら(feelNEO)"
+      "name": "きらら(feelNEO)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 69,
@@ -511,7 +516,9 @@
     },
     {
       "artId": 84,
-      "name": "カフェオーレ（乃木坂46　五百城茉央＆奥田いろは）"
+      "name": "カフェオーレ（乃木坂46　五百城茉央＆奥田いろは）",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 85,
@@ -587,7 +594,9 @@
     },
     {
       "artId": 97,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 98,
@@ -621,7 +630,9 @@
     },
     {
       "artId": 103,
-      "name": "佐藤倫子(Ringwanderung)"
+      "name": "佐藤倫子(Ringwanderung)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 104,
@@ -631,7 +642,9 @@
     },
     {
       "artId": 105,
-      "name": "冨樫優花(タイトル未定)"
+      "name": "冨樫優花(タイトル未定)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 106,
@@ -653,7 +666,9 @@
     },
     {
       "artId": 109,
-      "name": "広瀬みのり(CYNHN)"
+      "name": "広瀬みのり(CYNHN)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 110,
@@ -669,7 +684,9 @@
     },
     {
       "artId": 112,
-      "name": "愛佳(CiON)"
+      "name": "愛佳(CiON)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 113,
@@ -691,11 +708,15 @@
     },
     {
       "artId": 116,
-      "name": "柳美舞(ばってん少女隊)"
+      "name": "柳美舞(ばってん少女隊)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 117,
-      "name": "滝沢ひなの(NEO JAPONISM)"
+      "name": "滝沢ひなの(NEO JAPONISM)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 118,
@@ -717,11 +738,15 @@
     },
     {
       "artId": 121,
-      "name": "西原悠桜(可憐なアイボリー)"
+      "name": "西原悠桜(可憐なアイボリー)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 122,
-      "name": "諸橋沙夏（＝LOVE）"
+      "name": "諸橋沙夏（＝LOVE）",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 123,
@@ -737,11 +762,15 @@
     },
     {
       "artId": 125,
-      "name": "高橋あきほ(Kolokol)"
+      "name": "高橋あきほ(Kolokol)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 126,
-      "name": "黎鮫ワナ(ジエメイ)"
+      "name": "黎鮫ワナ(ジエメイ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 127,
@@ -769,27 +798,39 @@
     },
     {
       "artId": 131,
-      "name": "NATSU(WHITE SCORPION)"
+      "name": "NATSU(WHITE SCORPION)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 132,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 133,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 134,
-      "name": "あやポン(feelNEO)"
+      "name": "あやポン(feelNEO)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 135,
-      "name": "あゆり(feelNEO)"
+      "name": "あゆり(feelNEO)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 136,
-      "name": "ガラスガールpresents アイドルがみんなを救う！ 夏の人生相談2026"
+      "name": "ガラスガールpresents アイドルがみんなを救う！ 夏の人生相談2026",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 137,
@@ -799,89 +840,129 @@
     },
     {
       "artId": 138,
-      "name": "ミスFLASH2027 × TIF2026 コラボステージ"
+      "name": "ミスFLASH2027 × TIF2026 コラボステージ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 139,
-      "name": "七瀬あい(FES☆TIVE)"
+      "name": "七瀬あい(FES☆TIVE)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 140,
-      "name": "与田理央那(FES☆TIVE)"
+      "name": "与田理央那(FES☆TIVE)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 141,
-      "name": "伊吹うに(UtaGe!)"
+      "name": "伊吹うに(UtaGe!)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 142,
-      "name": "佐々木楓菜(ラフ×ラフ)"
+      "name": "佐々木楓菜(ラフ×ラフ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 143,
-      "name": "佐野心音(Peel the Apple)"
+      "name": "佐野心音(Peel the Apple)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 144,
-      "name": "凪咲楓(まねきケチャ)"
+      "name": "凪咲楓(まねきケチャ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 145,
-      "name": "咲乃ゆい(UtaGe!)"
+      "name": "咲乃ゆい(UtaGe!)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 146,
-      "name": "多田萌加(タイトル未定)"
+      "name": "多田萌加(タイトル未定)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 147,
-      "name": "天宮けい(Peel the Apple)"
+      "name": "天宮けい(Peel the Apple)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 148,
-      "name": "宇佐美ことは(UtaGe!)"
+      "name": "宇佐美ことは(UtaGe!)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 149,
-      "name": "平澤芽衣(THE ORCHESTRA TOKYO)"
+      "name": "平澤芽衣(THE ORCHESTRA TOKYO)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 150,
-      "name": "廣川奈々聖(わーすた)"
+      "name": "廣川奈々聖(わーすた)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 151,
-      "name": "恩田つむぎ(ジエメイ)"
+      "name": "恩田つむぎ(ジエメイ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 152,
       "name": "新庄愛(メイビーME)",
-      "groupId": 106871,
-      "aliasId": 171373
+      "groupId": 6798,
+      "aliasId": 7232
     },
     {
       "artId": 153,
-      "name": "早瀬結実(まねきケチャ)"
+      "name": "早瀬結実(まねきケチャ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 154,
-      "name": "春瀬もも(衛星とカラテア)"
+      "name": "春瀬もも(衛星とカラテア)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 155,
-      "name": "森嶋あんり(ジエメイ)"
+      "name": "森嶋あんり(ジエメイ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 156,
-      "name": "楠ろあ(THE ORCHESTRA TOKYO)"
+      "name": "楠ろあ(THE ORCHESTRA TOKYO)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 157,
-      "name": "永堀ゆめ(Appare!)"
+      "name": "永堀ゆめ(Appare!)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 158,
-      "name": "的場華鈴(虹のコンキスタドール)"
+      "name": "的場華鈴(虹のコンキスタドール)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 159,
@@ -891,39 +972,51 @@
     },
     {
       "artId": 160,
-      "name": "豊永阿紀(HKT48)"
+      "name": "豊永阿紀(HKT48)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 161,
-      "name": "隈本茉莉奈(虹のコンキスタドール)"
+      "name": "隈本茉莉奈(虹のコンキスタドール)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 162,
-      "name": "青柳佑芽(アップアップガールズ（仮）)"
+      "name": "青柳佑芽(アップアップガールズ（仮）)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 163,
       "name": "ENA",
-      "groupId": 126977,
-      "aliasId": 153084
+      "groupId": 122500,
+      "aliasId": 147736
     },
     {
       "artId": 164,
-      "name": "KAORI"
+      "name": "KAORI",
+      "groupId": 106593,
+      "aliasId": 127226
     },
     {
       "artId": 165,
-      "name": "RINKA(MAGICAL SPEC)"
+      "name": "RINKA(MAGICAL SPEC)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 166,
-      "name": "Ritsu"
+      "name": "Ritsu",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 167,
       "name": "うたたねゆい(すてねこキャッツ)",
-      "groupId": 3880,
-      "aliasId": 171356
+      "groupId": 6106,
+      "aliasId": 6532
     },
     {
       "artId": 168,
@@ -939,11 +1032,15 @@
     },
     {
       "artId": 170,
-      "name": "すい。"
+      "name": "すい。",
+      "groupId": 128371,
+      "aliasId": 154744
     },
     {
       "artId": 171,
-      "name": "ならく様"
+      "name": "ならく様",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 172,
@@ -953,11 +1050,15 @@
     },
     {
       "artId": 173,
-      "name": "まいかニャーン!"
+      "name": "まいかニャーン!",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 174,
-      "name": "みあん"
+      "name": "みあん",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 175,
@@ -1051,7 +1152,9 @@
     },
     {
       "artId": 190,
-      "name": "宮苑みゆ(As a Cutie Pomeranian)"
+      "name": "宮苑みゆ(As a Cutie Pomeranian)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 191,
@@ -1061,7 +1164,9 @@
     },
     {
       "artId": 192,
-      "name": "小嶋明梨"
+      "name": "小嶋明梨",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 193,
@@ -1077,11 +1182,15 @@
     },
     {
       "artId": 195,
-      "name": "小松花恋"
+      "name": "小松花恋",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 196,
-      "name": "小栗あり(Amairo-Flip)"
+      "name": "小栗あり(Amairo-Flip)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 197,
@@ -1109,7 +1218,9 @@
     },
     {
       "artId": 201,
-      "name": "成瀬かのん(JAPANARIZM)"
+      "name": "成瀬かのん(JAPANARIZM)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 202,
@@ -1125,7 +1236,9 @@
     },
     {
       "artId": 204,
-      "name": "月詩あす(kimikara（きみから）)"
+      "name": "月詩あす(kimikara（きみから）)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 205,
@@ -1213,7 +1326,9 @@
     },
     {
       "artId": 219,
-      "name": "海乃みなみ"
+      "name": "海乃みなみ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 220,
@@ -1223,7 +1338,9 @@
     },
     {
       "artId": 221,
-      "name": "瀬川ましろ(selfish)"
+      "name": "瀬川ましろ(selfish)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 222,
@@ -1239,7 +1356,9 @@
     },
     {
       "artId": 224,
-      "name": "熊田なつ(JAPANARIZM)"
+      "name": "熊田なつ(JAPANARIZM)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 225,
@@ -1249,7 +1368,9 @@
     },
     {
       "artId": 226,
-      "name": "犬乃かりん(すてねこキャッツ)"
+      "name": "犬乃かりん(すてねこキャッツ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 227,
@@ -1319,7 +1440,9 @@
     },
     {
       "artId": 238,
-      "name": "綾葉遙香"
+      "name": "綾葉遙香",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 239,
@@ -1425,7 +1548,9 @@
     },
     {
       "artId": 256,
-      "name": "黒木りな"
+      "name": "黒木りな",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 257,
@@ -1477,47 +1602,69 @@
     },
     {
       "artId": 265,
-      "name": "松永ちとせ(アップアップガールズ（仮）)"
+      "name": "松永ちとせ(アップアップガールズ（仮）)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 266,
-      "name": "ぺいにゃむにゃむ(二丁目の魁カミングアウト)"
+      "name": "ぺいにゃむにゃむ(二丁目の魁カミングアウト)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 267,
-      "name": "筆村栄心(二丁目の魁カミングアウト)"
+      "name": "筆村栄心(二丁目の魁カミングアウト)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 268,
-      "name": "日が紅(二丁目の魁カミングアウト)"
+      "name": "日が紅(二丁目の魁カミングアウト)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 269,
-      "name": "ANNA(MAGICAL SPEC)"
+      "name": "ANNA(MAGICAL SPEC)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 270,
-      "name": "YUYU(MAGICAL SPEC)"
+      "name": "YUYU(MAGICAL SPEC)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 271,
-      "name": "日高里緒(まねきケチャ)"
+      "name": "日高里緒(まねきケチャ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 272,
-      "name": "堀内すず(まねきケチャ)"
+      "name": "堀内すず(まねきケチャ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 273,
-      "name": "日比野芽奈(ラフ×ラフ)"
+      "name": "日比野芽奈(ラフ×ラフ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 274,
-      "name": "上田理子(ばってん少女隊)"
+      "name": "上田理子(ばってん少女隊)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 275,
-      "name": "滝口愛奈(なみだ色の消しごむ)"
+      "name": "滝口愛奈(なみだ色の消しごむ)",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 276,
@@ -1539,7 +1686,9 @@
     },
     {
       "artId": 279,
-      "name": "RINKA(DRAWCY)"
+      "name": "RINKA(DRAWCY)",
+      "groupId": null,
+      "aliasId": null
     }
   ],
   "stageList": [
@@ -2195,7 +2344,7 @@
       "stageId": 81,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 14,
       "type": "特典会"
     },
@@ -2217,8 +2366,8 @@
     },
     {
       "stageId": 84,
-      "stageName": "",
-      "stageNameShort": "",
+      "stageName": "特典会B-6(AOSTARIA)",
+      "stageNameShort": "B-6(AOSTARIA)",
       "colorName": "stage-blueGrey",
       "stageOrder": 27,
       "type": "特典会"
@@ -2235,7 +2384,7 @@
       "stageId": 86,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 33,
       "type": "特典会"
     },
@@ -2355,7 +2504,7 @@
       "stageId": 101,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 63,
       "type": "特典会"
     },
@@ -2379,7 +2528,7 @@
       "stageId": 104,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 69,
       "type": "特典会"
     },
@@ -2387,7 +2536,7 @@
       "stageId": 105,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 70,
       "type": "特典会"
     },
@@ -2395,7 +2544,7 @@
       "stageId": 106,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 71,
       "type": "特典会"
     },
@@ -2451,7 +2600,7 @@
       "stageId": 113,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 85,
       "type": "特典会"
     },
@@ -2483,7 +2632,7 @@
       "stageId": 117,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 105,
       "type": "特典会"
     },
@@ -2491,7 +2640,7 @@
       "stageId": 118,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 106,
       "type": "特典会"
     },
@@ -2499,7 +2648,7 @@
       "stageId": 119,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 109,
       "type": "特典会"
     },
@@ -2507,7 +2656,7 @@
       "stageId": 120,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 110,
       "type": "特典会"
     },
@@ -2555,7 +2704,7 @@
       "stageId": 126,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 119,
       "type": "特典会"
     },
@@ -2563,7 +2712,7 @@
       "stageId": 127,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-blueGrey",
+      "colorName": "stage-grey",
       "stageOrder": 120,
       "type": "特典会"
     },
@@ -5358,8 +5507,8 @@
     },
     {
       "turnId": 273,
-      "startTime": "14:30",
-      "min": 60,
+      "startTime": "14:00",
+      "min": 90,
       "artId": 48,
       "stageId": 33,
       "type": "特典会",
@@ -6511,9 +6660,6 @@
       "artId": 44,
       "stageId": 82,
       "type": "特典会",
-      "collabArtList": [
-        44
-      ],
       "title": "SITUASION"
     },
     {
@@ -7131,6 +7277,30 @@
         39
       ],
       "title": "握手会"
+    },
+    {
+      "turnId": 443,
+      "startTime": "12:30",
+      "min": 60,
+      "artId": 128,
+      "stageId": 84,
+      "type": "特典会",
+      "collabArtList": [
+        128
+      ],
+      "title": "フライヤー配布"
+    },
+    {
+      "turnId": 444,
+      "startTime": "16:30",
+      "min": 90,
+      "artId": 128,
+      "stageId": 84,
+      "type": "特典会",
+      "collabArtList": [
+        128
+      ],
+      "title": "チェキ特典会"
     }
   ]
 }
