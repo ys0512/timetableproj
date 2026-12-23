@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 662,
-  "jsonVersion": 3,
+  "jsonVersion": 4,
   "notificationVersion": "2",
   "notification": "8/24: 公式タイテにて終演後物販がライブ時間と重複している箇所が複数ありましたので、終演後の時間は推測で表示しています。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "13",
   "closeTime": "25",
@@ -235,13 +235,13 @@
       "artId": 37,
       "name": "あたまのなかは8ビット！？",
       "groupId": 1582,
-      "aliasId": 3291
+      "aliasId": 1793
     },
     {
       "artId": 38,
       "name": "STARRY×NIGHT↗",
       "groupId": 1130,
-      "aliasId": 3283
+      "aliasId": 1281
     },
     {
       "artId": 39,
@@ -349,7 +349,7 @@
       "artId": 56,
       "name": "あたまのなかは8ビット!?",
       "groupId": 1582,
-      "aliasId": 3291
+      "aliasId": 1793
     },
     {
       "artId": 57,
