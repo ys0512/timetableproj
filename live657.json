@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 657,
-  "jsonVersion": 2,
+  "jsonVersion": 3,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "11",
   "closeTime": "23",
@@ -318,8 +318,8 @@
     {
       "artId": 51,
       "name": "NMB48（11期生）",
-      "groupId": 6683,
-      "aliasId": 7118
+      "groupId": 3462,
+      "aliasId": 170859
     },
     {
       "artId": 52,
