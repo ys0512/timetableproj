@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 632,
-  "jsonVersion": 5,
+  "jsonVersion": 7,
   "notificationVersion": "5",
   "notification": "セトリの入力にご協力よろしくお願いします。\n（8/7）縁日を最新データに更新しました。\n（7/30）特典会に対応しました。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "9",
   "closeTime": "22",
@@ -77,11 +77,15 @@
     },
     {
       "artId": 11,
-      "name": "DJ cocomelody"
+      "name": "DJ cocomelody",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 12,
-      "name": "DJわらびー"
+      "name": "DJわらびー",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 13,
@@ -349,7 +353,9 @@
     },
     {
       "artId": 57,
-      "name": "anoueo"
+      "name": "anoueo",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 58,
@@ -397,7 +403,7 @@
       "artId": 65,
       "name": "spiralia",
       "groupId": 6372,
-      "aliasId": 173489
+      "aliasId": 6797
     },
     {
       "artId": 66,
@@ -413,7 +419,9 @@
     },
     {
       "artId": 68,
-      "name": "あゆむ"
+      "name": "あゆむ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 69,
@@ -502,8 +510,8 @@
     {
       "artId": 83,
       "name": "ぽめ丸",
-      "groupId": 143821,
-      "aliasId": 171506
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 84,
@@ -513,7 +521,9 @@
     },
     {
       "artId": 85,
-      "name": "みりてん"
+      "name": "みりてん",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 86,
@@ -523,7 +533,9 @@
     },
     {
       "artId": 87,
-      "name": "ゆや"
+      "name": "ゆや",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 88,
@@ -599,7 +611,9 @@
     },
     {
       "artId": 100,
-      "name": "ジョンいお（makojyon/大野ジョンソン×伊音かほ）"
+      "name": "ジョンいお（makojyon/大野ジョンソン×伊音かほ）",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 101,
@@ -621,7 +635,9 @@
     },
     {
       "artId": 104,
-      "name": "ドラゴン"
+      "name": "ドラゴン",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 105,
@@ -782,8 +798,8 @@
     {
       "artId": 131,
       "name": "成澤",
-      "groupId": 143819,
-      "aliasId": 171504
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 132,
@@ -835,7 +851,9 @@
     },
     {
       "artId": 140,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     }
   ],
   "stageList": [

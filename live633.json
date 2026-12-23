@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 633,
-  "jsonVersion": 5,
+  "jsonVersion": 7,
   "notificationVersion": "5",
   "notification": "セトリの入力にご協力よろしくお願いします。\n（8/7）縁日を最新データに更新しました。\n（7/30）特典会に対応しました。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "9",
   "closeTime": "22",
@@ -65,11 +65,15 @@
     },
     {
       "artId": 9,
-      "name": "DJすのもの"
+      "name": "DJすのもの",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 10,
-      "name": "DJカワシマユカ&グリサユちゃんず（パピプペポは難しい）"
+      "name": "DJカワシマユカ&グリサユちゃんず（パピプペポは難しい）",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 11,
@@ -158,8 +162,8 @@
     {
       "artId": 25,
       "name": "MADOROMI-マドロミ-",
-      "groupId": 4231,
-      "aliasId": 171156
+      "groupId": 3817,
+      "aliasId": 4173
     },
     {
       "artId": 26,
@@ -385,7 +389,9 @@
     },
     {
       "artId": 63,
-      "name": "anoueo"
+      "name": "anoueo",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 64,
@@ -419,7 +425,9 @@
     },
     {
       "artId": 69,
-      "name": "makojyon/大野ジョンソン"
+      "name": "makojyon/大野ジョンソン",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 70,
@@ -453,7 +461,9 @@
     },
     {
       "artId": 75,
-      "name": "ありてん"
+      "name": "ありてん",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 76,
@@ -523,7 +533,9 @@
     },
     {
       "artId": 87,
-      "name": "ゆや"
+      "name": "ゆや",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 88,
@@ -588,8 +600,8 @@
     {
       "artId": 98,
       "name": "サークルライチ塾生三期",
-      "groupId": 2096,
-      "aliasId": 173498
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 99,
@@ -755,7 +767,9 @@
     },
     {
       "artId": 126,
-      "name": "伊音かほ"
+      "name": "伊音かほ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 127,
@@ -807,7 +821,9 @@
     },
     {
       "artId": 135,
-      "name": "早川渚沙"
+      "name": "早川渚沙",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 136,
