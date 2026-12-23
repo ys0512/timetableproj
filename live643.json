@@ -1,11 +1,10 @@
 ﻿{
   "liveId": 643,
-  "jsonVersion": 4,
+  "jsonVersion": 5,
   "notificationVersion": "3",
   "notification": "特典会、CAFE企画、FESTIVAL企画のデータに対応しました。\nCAFEとFESTIVALについてはイベント公式の案内と各グループの案内が食い違っているケースが多いため、正しい情報は各グループからの案内を必ずご確認ください。",
-  "report_type": "community",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "10",
   "closeTime": "23",
@@ -602,7 +601,7 @@
       "artId": 98,
       "name": "きゅんﾀﾋに一生を!?",
       "groupId": 1668,
-      "aliasId": 6503
+      "aliasId": 1893
     },
     {
       "artId": 99,
@@ -1224,7 +1223,7 @@
       "stageId": 7,
       "stageName": "",
       "stageNameShort": "",
-      "colorName": "stage-red",
+      "colorName": "stage-grey",
       "stageOrder": 71,
       "type": "ライブ"
     },

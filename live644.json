@@ -1,11 +1,11 @@
 ﻿{
   "liveId": 644,
-  "jsonVersion": 4,
+  "jsonVersion": 5,
   "notificationVersion": "4",
   "notification": "当日7:20時点で公式から発表となった出演キャンセル・追加出演に対応しました。\n特典会・CAFE・FESTIVALについては修正点が把握しきれないためそのままの掲載となっております。各出演者様の公式の案内をご確認ください。\nその他追いきれていない変更が発生しているかもしれませんが、ご了承ください。",
   "report_type": "community",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "10",
   "closeTime": "23",
@@ -578,7 +578,7 @@
       "artId": 94,
       "name": "きゅんﾀﾋに一生を!?",
       "groupId": 1668,
-      "aliasId": 6503
+      "aliasId": 1893
     },
     {
       "artId": 95,
@@ -3530,11 +3530,11 @@
     },
     {
       "turnId": 218,
-      "startTime": "12:45",
-      "min": 80,
-      "artId": 142,
-      "stageId": 11,
-      "type": "特典会"
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 219,
@@ -4634,11 +4634,11 @@
     },
     {
       "turnId": 356,
-      "startTime": "16:00",
-      "min": 80,
-      "artId": 69,
-      "stageId": 11,
-      "type": "特典会"
+      "startTime": "",
+      "min": 0,
+      "artId": 0,
+      "stageId": 0,
+      "type": ""
     },
     {
       "turnId": 357,
