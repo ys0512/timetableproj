@@ -1,16 +1,13 @@
 ﻿{
   "liveId": 631,
-  "jsonVersion": 3,
+  "jsonVersion": 5,
   "notificationVersion": "1",
   "notification": "",
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
   "openTime": "7",
   "closeTime": "24",
-  "setList": {
-    "url": "https://idol-schedule.com/fes-setlist/tgg-6th/day2/"
-  },
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
   "artList": [
     {
       "artId": 0,
@@ -135,8 +132,8 @@
     {
       "artId": 20,
       "name": "MADOROMI-マドロミ-",
-      "groupId": 4231,
-      "aliasId": 171156
+      "groupId": 3817,
+      "aliasId": 4173
     },
     {
       "artId": 21,
