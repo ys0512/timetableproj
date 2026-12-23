@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 681,
-  "jsonVersion": 5,
+  "jsonVersion": 6,
   "notificationVersion": "2",
   "notification": "（10/6）特典会に対応しました。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "11",
   "closeTime": "24",
