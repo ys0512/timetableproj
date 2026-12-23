@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 648,
-  "jsonVersion": 5,
+  "jsonVersion": 6,
   "notificationVersion": "4",
   "notification": "8/29:大運動会の特典会・縁日・UP-Tサイン会・ノンアル手渡し会を追加しました\n8/21: 大運動会・スピジャムを追加しました\n※大運動会の各終了時間は公開されていないため推測で登録しています",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "9",
   "closeTime": "22",
@@ -630,8 +630,8 @@
     {
       "artId": 103,
       "name": "AZの理由",
-      "groupId": null,
-      "aliasId": null
+      "groupId": 119,
+      "aliasId": 132
     },
     {
       "artId": 104,
@@ -648,8 +648,8 @@
     {
       "artId": 106,
       "name": "お願い‼︎フルハウス",
-      "groupId": null,
-      "aliasId": null
+      "groupId": 1640,
+      "aliasId": 1860
     },
     {
       "artId": 107,
