@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 635,
-  "jsonVersion": 5,
-  "notificationVersion": "4",
-  "notification": "なみだ色の消しごむの終演後特典会の場所がRINGに変更になりました。仕様上データ修正できておりませんのでご注意ください。\nセトリの投稿にご協力よろしくお願いします。\n特典会の会場が一部変更になっております。ご注意ください。",
+  "jsonVersion": 7,
+  "notificationVersion": "2",
+  "notification": "（8/4）特典会データに対応しました。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "11",
   "closeTime": "24",
@@ -425,7 +425,9 @@
     },
     {
       "artId": 69,
-      "name": "MilMoon"
+      "name": "MilMoon",
+      "groupId": 3750,
+      "aliasId": 4107
     },
     {
       "artId": 70,
@@ -471,7 +473,9 @@
     },
     {
       "artId": 77,
-      "name": "NEO JAPONISM大好きさんステージ"
+      "name": "NEO JAPONISM大好きさんステージ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 78,
@@ -884,8 +888,8 @@
     {
       "artId": 146,
       "name": "♡めるみみ♡",
-      "groupId": 143705,
-      "aliasId": 171381
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 147,
@@ -1033,7 +1037,9 @@
     },
     {
       "artId": 171,
-      "name": "グランドフィナーレ"
+      "name": "グランドフィナーレ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 172,
@@ -1601,8 +1607,8 @@
     },
     {
       "stageId": 23,
-      "stageName": "特典会12(Veatsロビー)",
-      "stageNameShort": "特典会12(Veatsロビー)",
+      "stageName": "特典会12(シブテナ宇田川町 4F)",
+      "stageNameShort": "特典会12(シブテナ宇田川町 4F)",
       "colorName": "stage-grey",
       "stageOrder": 23,
       "type": "特典会"
