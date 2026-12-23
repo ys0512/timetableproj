@@ -1,16 +1,13 @@
 ﻿{
   "liveId": 619,
-  "jsonVersion": 6,
+  "jsonVersion": 8,
   "notificationVersion": "3",
   "notification": "【FUTURE STAGE】\n大雨の影響により遅延がありましたが、AsIs（16:00〜）より通常タイムテーブルに戻ります。\n最新情報はイベント公式アカウントをご確認ください。",
+  "setListButton": {
+    "url": "https://idol-schedule.com/setlist/events/"
+  },
   "openTime": "10",
   "closeTime": "22",
-  "setList": {
-    "url": "https://idol-schedule.com/fes-setlist/rif2026/day2/"
-  },
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
   "artList": [
     {
       "artId": 0,
@@ -212,11 +209,15 @@
     },
     {
       "artId": 33,
-      "name": ""
+      "name": "",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 34,
-      "name": ""
+      "name": "",
+      "groupId": 1643,
+      "aliasId": 170845
     },
     {
       "artId": 35,
@@ -268,11 +269,15 @@
     },
     {
       "artId": 43,
-      "name": "エンディング"
+      "name": "エンディング",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 44,
-      "name": "オープニング"
+      "name": "オープニング",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 45,
@@ -312,13 +317,15 @@
     },
     {
       "artId": 51,
-      "name": "塩見きら with プロデュースアイドル"
+      "name": "塩見きら with プロデュースアイドル",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 52,
       "name": "山崎夢羽",
-      "groupId": 5971,
-      "aliasId": 171157
+      "groupId": 6642,
+      "aliasId": 7077
     },
     {
       "artId": 53,
@@ -495,6 +502,9 @@
       "artId": 39,
       "stageId": 0,
       "type": "ライブ",
+      "collabArtList": [
+        39
+      ],
       "title": "まねきケチャ OG"
     },
     {
@@ -504,6 +514,9 @@
       "artId": 22,
       "stageId": 0,
       "type": "ライブ",
+      "collabArtList": [
+        22
+      ],
       "title": "SUPER☆GiRLS OG"
     },
     {
@@ -793,6 +806,9 @@
       "artId": 58,
       "stageId": 1,
       "type": "ライブ",
+      "collabArtList": [
+        58
+      ],
       "title": "かすみ草とステラ（1~3期生）"
     },
     {
@@ -842,6 +858,9 @@
       "artId": 58,
       "stageId": 2,
       "type": "ライブ",
+      "collabArtList": [
+        58
+      ],
       "title": "かすみ草とステラ（4期生）"
     },
     {
@@ -1179,6 +1198,9 @@
       "artId": 39,
       "stageId": 6,
       "type": "特典会",
+      "collabArtList": [
+        39
+      ],
       "title": "まねきケチャ OG"
     },
     {
@@ -1188,6 +1210,9 @@
       "artId": 57,
       "stageId": 7,
       "type": "特典会",
+      "collabArtList": [
+        57
+      ],
       "title": "高嶺のなでしこ（物販のみ）"
     },
     {
