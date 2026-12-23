@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 653,
-  "jsonVersion": 5,
+  "jsonVersion": 7,
   "notificationVersion": "3",
   "notification": "Lion theaterとDt.BLD3Fは「カフェレボ!!×IDOL CREAM SODA!!」という連動イベントでチケットは別料金となりますのでご注意ください。\n特典会タイテを追加しました。ONE LAST SHOTはライブと特典会が同時刻開始のためおそらく公式タイテが修正されると思われます。最新の公式情報をご確認ください。",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "13",
   "closeTime": "23",
@@ -18,40 +18,50 @@
     {
       "artId": 1,
       "name": "まりえ(45)",
-      "groupId": 3082,
-      "aliasId": 173488
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 2,
-      "name": "未永香乃"
+      "name": "未永香乃",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 3,
-      "name": "下川みくに"
+      "name": "下川みくに",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 4,
-      "name": "工藤真由"
+      "name": "工藤真由",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 5,
-      "name": "五條真由美"
+      "name": "五條真由美",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 6,
       "name": "榎本温子",
-      "groupId": 2950,
+      "groupId": null,
       "aliasId": null
     },
     {
       "artId": 7,
       "name": "山崎夢羽",
-      "groupId": 5971,
-      "aliasId": 171157
+      "groupId": 6642,
+      "aliasId": 7077
     },
     {
       "artId": 8,
-      "name": "吉川友"
+      "name": "吉川友",
+      "groupId": 3875,
+      "aliasId": 4231
     },
     {
       "artId": 9,
@@ -85,11 +95,15 @@
     },
     {
       "artId": 14,
-      "name": "原田ひとみ"
+      "name": "原田ひとみ",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 15,
-      "name": "愛内里菜"
+      "name": "愛内里菜",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 16,
@@ -153,7 +167,9 @@
     },
     {
       "artId": 26,
-      "name": "きゅぴっと！ほほえみっ♡"
+      "name": "きゅぴっと！ほほえみっ♡",
+      "groupId": null,
+      "aliasId": null
     },
     {
       "artId": 27,
