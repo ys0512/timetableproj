@@ -1,16 +1,10 @@
 ﻿{
   "liveId": 626,
-  "jsonVersion": 3,
+  "jsonVersion": 5,
   "notificationVersion": "1",
   "notification": "",
   "openTime": "10",
   "closeTime": "24",
-  "setList": {
-    "url": "https://idol-schedule.com/fes-setlist/garudera-260725/"
-  },
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
   "artList": [
     {
       "artId": 0,
@@ -183,8 +177,8 @@
     {
       "artId": 28,
       "name": "Re:♡【りらいく】",
-      "groupId": 1049,
-      "aliasId": 171394
+      "groupId": 4272,
+      "aliasId": 4618
     },
     {
       "artId": 29,
