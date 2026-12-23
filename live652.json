@@ -1,13 +1,10 @@
 ﻿{
   "liveId": 652,
-  "jsonVersion": 3,
+  "jsonVersion": 4,
   "notificationVersion": "2",
-  "notification": "特典会データを搭載しました。",
-  "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
-  },
+  "notification": "",
   "openTime": "15",
-  "closeTime": "23",
+  "closeTime": "22",
   "artList": [
     {
       "artId": 0,
@@ -119,69 +116,69 @@
     },
     {
       "artId": 18,
-      "name": "LITTLE*BLUE",
-      "groupId": 636,
-      "aliasId": 724
-    },
-    {
-      "artId": 19,
-      "name": "Crystal☆Neige",
-      "groupId": 3017,
-      "aliasId": 3385
-    },
-    {
-      "artId": 20,
-      "name": "Hello♡DayDream!",
-      "groupId": 523,
-      "aliasId": 589
-    },
-    {
-      "artId": 21,
-      "name": "WONDER*WHITE",
-      "groupId": 1299,
-      "aliasId": 1474
-    },
-    {
-      "artId": 22,
       "name": "BYBBiT",
       "groupId": 208,
       "aliasId": 231
     },
     {
-      "artId": 23,
+      "artId": 19,
+      "name": "WONDER*WHITE",
+      "groupId": 1299,
+      "aliasId": 1474
+    },
+    {
+      "artId": 20,
       "name": "MAGICAL SPEC",
       "groupId": 718,
       "aliasId": 818
     },
     {
-      "artId": 24,
+      "artId": 21,
       "name": "selfish",
       "groupId": 1508,
       "aliasId": 1712
     },
     {
-      "artId": 25,
+      "artId": 22,
       "name": "カラフルスクリーム",
       "groupId": 2037,
       "aliasId": 2342
     },
     {
-      "artId": 26,
+      "artId": 23,
       "name": "feelNEO",
       "groupId": 2841,
       "aliasId": 3320
     },
     {
-      "artId": 27,
+      "artId": 24,
       "name": "CYNHN",
       "groupId": 281,
       "aliasId": 313
     },
     {
-      "artId": 28,
+      "artId": 25,
       "name": "NUANCE",
       "groupId": 857,
       "aliasId": 974
+    },
+    {
+      "artId": 26,
+      "name": "LITTLE*BLUE",
+      "groupId": 636,
+      "aliasId": 724
+    },
+    {
+      "artId": 27,
+      "name": "Crystal☆Neige",
+      "groupId": 3017,
+      "aliasId": 3385
+    },
+    {
+      "artId": 28,
+      "name": "Hello♡DayDream!",
+      "groupId": 523,
+      "aliasId": 589
     }
   ],
   "stageList": [
@@ -219,115 +216,115 @@
     },
     {
       "stageId": 4,
-      "stageName": "特典会A（SYNC north ロビー）",
-      "stageNameShort": "特典会A（SYNC north ロビー）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 4,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 5,
-      "stageName": "特典会B（MASH HALL）",
-      "stageNameShort": "特典会B（MASH HALL）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 5,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 6,
-      "stageName": "特典会C（MASH HALL）",
-      "stageNameShort": "特典会C（MASH HALL）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 6,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 7,
-      "stageName": "特典会D（Sound lab mole）",
-      "stageNameShort": "特典会D（Sound lab mole）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 7,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 8,
-      "stageName": "特典会E（TKPガーデンシティPREMIUM札幌大通 7C）",
-      "stageNameShort": "特典会E（TKPガーデンシティPREMIUM札幌大通 7C）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 8,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 9,
-      "stageName": "特典会F（TKPガーデンシティPREMIUM札幌大通 7C）",
-      "stageNameShort": "特典会F（TKPガーデンシティPREMIUM札幌大通 7C）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 9,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 10,
-      "stageName": "特典会G（TKPガーデンシティPREMIUM札幌大通 7C）",
-      "stageNameShort": "特典会G（TKPガーデンシティPREMIUM札幌大通 7C）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 10,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 11,
-      "stageName": "特典会H（TKPガーデンシティPREMIUM札幌大通 7C）",
-      "stageNameShort": "特典会H（TKPガーデンシティPREMIUM札幌大通 7C）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 11,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 12,
-      "stageName": "特典会I（SPiCE ロビー）",
-      "stageNameShort": "特典会I（SPiCE ロビー）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 12,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 13,
-      "stageName": "特典会J（SPiCE ロビー）",
-      "stageNameShort": "特典会J（SPiCE ロビー）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 13,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 14,
-      "stageName": "終演後（SYNCフロア）",
-      "stageNameShort": "終演後（SYNCフロア）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 14,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 15,
-      "stageName": "終演後（Sound lab moleフロア）",
-      "stageNameShort": "終演後（Sound lab moleフロア）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 15,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 16,
-      "stageName": "終演後（cube gardenフロア）",
-      "stageNameShort": "終演後（cube gardenフロア）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 16,
-      "type": "特典会"
+      "type": ""
     },
     {
       "stageId": 17,
-      "stageName": "終演後（SPiCEフロア）",
-      "stageNameShort": "終演後（SPiCEフロア）",
+      "stageName": "",
+      "stageNameShort": "",
       "colorName": "stage-grey",
       "stageOrder": 17,
-      "type": "特典会"
+      "type": ""
     }
   ],
   "turnList": [
@@ -487,7 +484,7 @@
       "turnId": 19,
       "startTime": "16:00",
       "min": 25,
-      "artId": 22,
+      "artId": 18,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -495,7 +492,7 @@
       "turnId": 20,
       "startTime": "16:25",
       "min": 25,
-      "artId": 21,
+      "artId": 19,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -503,7 +500,7 @@
       "turnId": 21,
       "startTime": "16:50",
       "min": 25,
-      "artId": 23,
+      "artId": 20,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -511,7 +508,7 @@
       "turnId": 22,
       "startTime": "17:20",
       "min": 25,
-      "artId": 24,
+      "artId": 21,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -519,7 +516,7 @@
       "turnId": 23,
       "startTime": "17:45",
       "min": 25,
-      "artId": 25,
+      "artId": 22,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -527,7 +524,7 @@
       "turnId": 24,
       "startTime": "18:10",
       "min": 25,
-      "artId": 26,
+      "artId": 23,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -535,7 +532,7 @@
       "turnId": 25,
       "startTime": "18:35",
       "min": 25,
-      "artId": 27,
+      "artId": 24,
       "stageId": 2,
       "type": "ライブ"
     },
@@ -543,11 +540,11 @@
       "turnId": 26,
       "startTime": "19:05",
       "min": 40,
-      "artId": 28,
+      "artId": 25,
       "stageId": 2,
       "type": "ライブ",
       "collabArtList": [
-        28
+        25
       ],
       "title": "NUANCE TOUR -hike-",
       "isCombineArrTitle": false
@@ -564,7 +561,7 @@
       "turnId": 28,
       "startTime": "17:20",
       "min": 20,
-      "artId": 18,
+      "artId": 26,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -572,7 +569,7 @@
       "turnId": 29,
       "startTime": "17:40",
       "min": 20,
-      "artId": 19,
+      "artId": 27,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -580,7 +577,7 @@
       "turnId": 30,
       "startTime": "18:00",
       "min": 20,
-      "artId": 20,
+      "artId": 28,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -604,7 +601,7 @@
       "turnId": 33,
       "startTime": "19:00",
       "min": 20,
-      "artId": 21,
+      "artId": 19,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -612,7 +609,7 @@
       "turnId": 34,
       "startTime": "19:20",
       "min": 20,
-      "artId": 22,
+      "artId": 18,
       "stageId": 3,
       "type": "ライブ"
     },
@@ -631,212 +628,6 @@
       "artId": 0,
       "stageId": 3,
       "type": "ライブ"
-    },
-    {
-      "turnId": 37,
-      "startTime": "17:55",
-      "min": 70,
-      "artId": 3,
-      "stageId": 4,
-      "type": "特典会"
-    },
-    {
-      "turnId": 38,
-      "startTime": "19:20",
-      "min": 70,
-      "artId": 6,
-      "stageId": 4,
-      "type": "特典会"
-    },
-    {
-      "turnId": 39,
-      "startTime": "20:40",
-      "min": 70,
-      "artId": 7,
-      "stageId": 14,
-      "type": "特典会",
-      "collabArtList": [
-        7,
-        8,
-        9
-      ],
-      "title": "終演後 SYNCフロア"
-    },
-    {
-      "turnId": 40,
-      "startTime": "18:25",
-      "min": 70,
-      "artId": 4,
-      "stageId": 5,
-      "type": "特典会"
-    },
-    {
-      "turnId": 41,
-      "startTime": "20:05",
-      "min": 70,
-      "artId": 16,
-      "stageId": 15,
-      "type": "特典会",
-      "collabArtList": [
-        16,
-        17,
-        1
-      ],
-      "title": "終演後 Sound lab moleフロア"
-    },
-    {
-      "turnId": 42,
-      "startTime": "17:30",
-      "min": 70,
-      "artId": 2,
-      "stageId": 6,
-      "type": "特典会"
-    },
-    {
-      "turnId": 43,
-      "startTime": "18:50",
-      "min": 70,
-      "artId": 5,
-      "stageId": 6,
-      "type": "特典会"
-    },
-    {
-      "turnId": 44,
-      "startTime": "19:55",
-      "min": 70,
-      "artId": 28,
-      "stageId": 16,
-      "type": "特典会",
-      "collabArtList": [
-        28
-      ],
-      "title": "終演後 cube garden フロア"
-    },
-    {
-      "turnId": 45,
-      "startTime": "16:35",
-      "min": 70,
-      "artId": 10,
-      "stageId": 7,
-      "type": "特典会"
-    },
-    {
-      "turnId": 46,
-      "startTime": "18:20",
-      "min": 70,
-      "artId": 14,
-      "stageId": 7,
-      "type": "特典会"
-    },
-    {
-      "turnId": 47,
-      "startTime": "20:30",
-      "min": 70,
-      "artId": 22,
-      "stageId": 17,
-      "type": "特典会",
-      "collabArtList": [
-        22,
-        11,
-        0
-      ],
-      "title": "終演後SPICEフロア"
-    },
-    {
-      "turnId": 48,
-      "startTime": "17:25",
-      "min": 70,
-      "artId": 12,
-      "stageId": 8,
-      "type": "特典会"
-    },
-    {
-      "turnId": 49,
-      "startTime": "18:45",
-      "min": 70,
-      "artId": 15,
-      "stageId": 8,
-      "type": "特典会"
-    },
-    {
-      "turnId": 50,
-      "startTime": "18:10",
-      "min": 70,
-      "artId": 24,
-      "stageId": 9,
-      "type": "特典会"
-    },
-    {
-      "turnId": 51,
-      "startTime": "19:25",
-      "min": 70,
-      "artId": 27,
-      "stageId": 9,
-      "type": "特典会"
-    },
-    {
-      "turnId": 52,
-      "startTime": "17:15",
-      "min": 70,
-      "artId": 21,
-      "stageId": 10,
-      "type": "特典会"
-    },
-    {
-      "turnId": 53,
-      "startTime": "18:35",
-      "min": 70,
-      "artId": 25,
-      "stageId": 10,
-      "type": "特典会"
-    },
-    {
-      "turnId": 54,
-      "startTime": "17:40",
-      "min": 70,
-      "artId": 23,
-      "stageId": 11,
-      "type": "特典会"
-    },
-    {
-      "turnId": 55,
-      "startTime": "19:00",
-      "min": 70,
-      "artId": 26,
-      "stageId": 11,
-      "type": "特典会"
-    },
-    {
-      "turnId": 56,
-      "startTime": "17:40",
-      "min": 70,
-      "artId": 18,
-      "stageId": 12,
-      "type": "特典会"
-    },
-    {
-      "turnId": 57,
-      "startTime": "18:55",
-      "min": 70,
-      "artId": 20,
-      "stageId": 12,
-      "type": "特典会"
-    },
-    {
-      "turnId": 58,
-      "startTime": "18:00",
-      "min": 70,
-      "artId": 19,
-      "stageId": 13,
-      "type": "特典会"
-    },
-    {
-      "turnId": 59,
-      "startTime": "19:10",
-      "min": 70,
-      "artId": 13,
-      "stageId": 13,
-      "type": "特典会"
     }
   ]
 }
