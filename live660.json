@@ -1,10 +1,10 @@
 ﻿{
   "liveId": 660,
-  "jsonVersion": 2,
+  "jsonVersion": 3,
   "notificationVersion": "1",
   "notification": "",
   "setListButton": {
-    "url": "https://idol-schedule.com/fes-setlist/"
+    "url": "https://idol-schedule.com/setlist/events/"
   },
   "openTime": "11",
   "closeTime": "23",
@@ -61,7 +61,7 @@
       "artId": 8,
       "name": "STARRY×NIGHT↗",
       "groupId": 1130,
-      "aliasId": 3283
+      "aliasId": 1281
     },
     {
       "artId": 9,
@@ -109,7 +109,7 @@
       "artId": 16,
       "name": "あたまのなかは8ビット!?",
       "groupId": 1582,
-      "aliasId": 3291
+      "aliasId": 1793
     },
     {
       "artId": 17,
