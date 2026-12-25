@@ -1,6 +1,6 @@
 ﻿{
   "liveId": 669,
-  "jsonVersion": 6,
+  "jsonVersion": 7,
   "notificationVersion": "5",
   "notification": "（9/22）「RiNCENT♯」様が出演キャンセルとなりました。\n（9/21）最新版のタイムテーブルに対応しました。",
   "setListButton": {
@@ -738,8 +738,8 @@
     {
       "artId": 121,
       "name": "恋に落ちる確率は限りなく低いが0じゃない",
-      "groupId": null,
-      "aliasId": null
+      "groupId": 2540,
+      "aliasId": 2931
     },
     {
       "artId": 122,
@@ -2483,8 +2483,7 @@
       "min": 15,
       "artId": 121,
       "stageId": 5,
-      "type": "ライブ",
-      "title": "恋に落ちる確率は限りなく低いが0じゃない"
+      "type": "ライブ"
     },
     {
       "turnId": 128,
@@ -3756,8 +3755,7 @@
       "min": 70,
       "artId": 121,
       "stageId": 29,
-      "type": "特典会",
-      "title": "恋に落ちる確率は限りなく低いが0じゃない"
+      "type": "特典会"
     },
     {
       "turnId": 287,
@@ -5077,8 +5075,7 @@
       "min": 60,
       "artId": 121,
       "stageId": 55,
-      "type": "特典会",
-      "title": "恋に落ちる確率は限りなく低いが0じゃない"
+      "type": "特典会"
     },
     {
       "turnId": 452,
