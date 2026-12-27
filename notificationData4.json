@@ -56,6 +56,16 @@
         "linkUrl": "https://sekigahara-idolwars.net/about",
         "startDate": "2026-01-01",
         "endDate": "2026-05-30"
+      },
+      {
+        "id": "ad003",
+        "sponsorName": "Stella web",
+        "enabled": true,
+        "imageUrlJa": "ad/ad003/ja_305f900265.png",
+        "imageUrlEn": "ad/ad003/en_9fd7dcf6e2.png",
+        "linkUrl": "https://idol-schedule.com/home",
+        "startDate": "2026-12-27",
+        "endDate": "2027-12-31"
       }
     ]
   },
