@@ -1,11 +1,10 @@
 ﻿{
-  "updateVersion": "1.17.4",
-  "updateMessage": "バージョン1.17.4をリリースしました\nアプリStoreにてアップデートをお願いします。\n\nKindly update your app.",
-  "deleteStart": 332,
-  "deleteEnd": 334,
+  "updateVersion": "1.18.1",
+  "updateMessage": "バージョン1.18.1をリリースしました\nアプリStoreにてアップデートをお願いします。\n\nKindly update your app.",
+  "deleteStart": 10,
+  "deleteEnd": 711,
   "eventCode": [
-    "test121",
-    "fukuoka013"
+    "test121"
   ],
   "template": [
     {
