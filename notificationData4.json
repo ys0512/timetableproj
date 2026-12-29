@@ -71,6 +71,15 @@
   "notificationList": [
     {
       "icon": "mdi-alarm-plus",
+      "liveId": [
+        725
+      ],
+      "date": "12/30",
+      "message": "IDOL CONTENT EXPO～新春Premium Circuit LIVE!!!2027～ (1/5 @渋谷 アイドル) に対応しました。",
+      "message_en": "IDOL CONTENT EXPO～新春Premium Circuit LIVE!!!2027～ (1/5 IDOL) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
       "liveId": [],
       "date": "12/25",
       "message": "「ライブアイドル総合アプリStella」として様々機能をリリースしました。先行してWebブラウザ版をリリースしておりますので、詳しくは公式Xをご確認ください。アプリ版への反映は少々お時間をいただきます。",
@@ -532,16 +541,6 @@
       "date": "8/7",
       "message": "@JAM EXPO 2026 (8/29-30 @横浜 アイドル) に対応しました。",
       "message_en": "@JAM EXPO 2026 (8/29-30 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        645,
-        646
-      ],
-      "date": "8/7",
-      "message": "アイドル道場 -真夏ノ音祭- (8/8-9 @新宿 アイドル) に対応しました。",
-      "message_en": "アイドル道場 -真夏ノ音祭- (8/8-9 IDOL) is supported."
     }
   ]
 }
