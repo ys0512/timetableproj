@@ -72,6 +72,16 @@
     {
       "icon": "mdi-alarm-plus",
       "liveId": [
+        726,
+        727
+      ],
+      "date": "12/30",
+      "message": "謹賀新年！アイドル初夢ライブ 2027 supported by @JAM/ダイキサウンド (1/2-3 @お台場 アイドル) に対応しました。",
+      "message_en": "謹賀新年！アイドル初夢ライブ 2027 supported by @JAM/ダイキサウンド (1/2-3 IDOL) is supported."
+    },
+    {
+      "icon": "mdi-alarm-plus",
+      "liveId": [
         725
       ],
       "date": "12/30",
@@ -531,16 +541,6 @@
       "date": "8/8",
       "message": "ドラゴン クイーンズ フェスティバル -木曽三川アイドル夏祭り2026 (8/21-23 @岐阜 アイドル) に対応しました。",
       "message_en": "ドラゴン クイーンズ フェスティバル -木曽三川アイドル夏祭り2026 (8/21-23 IDOL) is supported."
-    },
-    {
-      "icon": "mdi-alarm-plus",
-      "liveId": [
-        647,
-        648
-      ],
-      "date": "8/7",
-      "message": "@JAM EXPO 2026 (8/29-30 @横浜 アイドル) に対応しました。",
-      "message_en": "@JAM EXPO 2026 (8/29-30 IDOL) is supported."
     }
   ]
 }
